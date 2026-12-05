@@ -1,0 +1,1911 @@
+
+### components/twin/WaitScreen.tsx
+- Try again
+- Close
+- Try again
+- Close
+
+### components/twin/WelcomeFlow.tsx
+- Save and finish later
+- Writing Twinny's introduction
+- Your progress is saved
+- Every answer is kept. Next time you sign in, you'll pick up right here.
+- Keep going
+- Sign out
+- Picking up where you left off
+- Picking up where you left off
+- Reading your experience and choosing what to ask
+
+### components/twin/chat/TwinChat.tsx
+- Answered from
+- Twinny wasn't told this
+- Write the answer the way you'd say it. Twinny uses it from now on.
+- Your answer
+- Who can see this
+- Answered from
+- <element:Check></element:Check> Twinny knows this now.
+- Ask again
+- Twinny wasn't told this
+- Write the answer the way you'd say it. Twinny uses it from now on.
+- Your answer
+- Who can see this
+- Answered from
+- <element:Check></element:Check> Twinny knows this now.
+- Ask again
+- Twinny wasn't told this
+- Write the answer the way you'd say it. Twinny uses it from now on.
+- Your answer
+- e.g. "Yes — I'm open to relocating for the right role."
+- Who can see this
+- Only me
+- Anyone can see
+- Teach it
+- Saving…
+- <element:Check></element:Check> Twinny knows this now.
+- Ask again
+- Twinny wasn't told this
+- Write the answer the way you'd say it. Twinny uses it from now on.
+- Your answer
+- e.g. "Yes — I'm open to relocating for the right role."
+- Teach it
+- Saving…
+- <element:Check></element:Check> Twinny knows this now.
+- Ask again
+- Thinking…
+- {firstName}'s Twinny is thinking…
+- Hi, I'm <expression/> Twinny. Ask me about my work, what I've built and what I want next.
+- Send
+- Stop
+- Thinking
+- Hi, I'm <expression/>. Ask me about my work, what I've built and what I want next.
+- Send
+- Stop
+- Thinking
+- Twinny
+- {firstName}'s Twinny
+- Ask me what a recruiter would.
+- Send
+- Stop
+- Enter to send · Shift + Enter for a new line
+- Ask me what a recruiter would.
+- Twinny answers from what you've told it. Try a hard question, then fix anything that sounds off.
+- {firstName}'s Twinny answers from what you've told it. Try a hard question, then fix anything that sounds off.
+- Send
+- Stop
+- Enter to send · Shift + Enter for a new line
+
+### components/twin/dashboard/AddKnowledge.tsx
+- Upload files
+- PDF, Word, slides or images
+- Write a note
+- Projects and answers in your words
+- Add a link
+- Portfolio, articles or a whole site
+- Tell your story
+- A short guided interview
+- Choose files or drop them here
+- PDF, DOC, DOCX, PPTX, TXT, MD, CSV, PNG or JPG · up to 10 MB each
+- Files over 10 MB can't be uploaded. Remove them to continue.
+- Upload files
+- PDF, Word, slides or images
+- Write a note
+- Projects and answers in your words
+- Add a link
+- Portfolio, articles or a whole site
+- Tell your story
+- A short guided interview
+- Title <element:span>(optional)</element:span>
+- e.g. Why I moved into product
+- What should Twinny know?
+- A story, a project write-up, answers to questions you get asked often…
+- Save
+- Link
+- https://your-portfolio.com or a link to a PDF or Google Doc
+- Read the whole website<element:span>Up to 50 pages on the same site, starting from this link.</element:span>
+- Add link
+- Who can see it
+- Cancel
+- Who can see it
+- Cancel
+- Files and links
+- What Twinny knows
+- From your résumé, your interviews and your answers. Edit, hide or remove anything.
+- Questions Twinny couldn't answer
+- Cancel
+- People asked these. Answer one and Twinny uses it from then on.
+- Cancel
+- <element:span>Click to upload</element:span> or drag and drop
+- Drop to add
+- PDF, Word, PowerPoint, text or images · up to 10 MB each
+- Remove
+- Files over 10 MB can't be uploaded. Remove them to continue.
+- Title <element:span>(optional)</element:span>
+- Save note
+- e.g. Why I moved into product
+- What should Twinny know?
+- A story, a project write-up, answers to questions you get asked often…
+- Twinny is reading your files
+- Twinny is reading your file
+- <element:span>Click to upload</element:span> or drag and drop
+- Drop to add
+- PDF, Word, PowerPoint, text or images · up to 10 MB each
+- Upload
+- Upload {files.length} files
+- over 10 MB
+- Remove
+- Files over 10 MB can't be uploaded. Remove them to continue.
+- Twinny is reading what you wrote
+- Title <element:span>(optional)</element:span>
+- Save note
+- e.g. Why I moved into product
+- https://your-portfolio.com
+- What should Twinny know?
+- A story, a project write-up, answers to questions you get asked often…
+- Read the whole website
+- Up to 50 pages on the same site, starting from this link.
+- Twinny is reading your files
+- Twinny is reading your file
+- Twinny is reading your files
+- Twinny is reading your file
+- <element:span>Click to upload</element:span> or drag and drop
+- Drop to add
+- PDF, Word, PowerPoint, text or images · up to 10 MB each
+- Upload
+- Upload {files.length} files
+- over 10 MB
+- Files over 10 MB can't be uploaded. Remove them to continue.
+- <element:span>Click to upload</element:span> or drag and drop
+- Drop to add
+- PDF, Word, PowerPoint, text or images · up to 10 MB each
+- Upload
+- Upload {files.length} files
+- over 10 MB
+- Remove
+- Files over 10 MB can't be uploaded. Remove them to continue.
+- Twinny is reading what you wrote
+- Twinny is reading the link
+- Twinny is reading the site
+- Twinny is reading what you wrote
+- Title <element:span>(optional)</element:span>
+- Save note
+- e.g. Why I moved into product
+- What should Twinny know?
+- A story, a project write-up, answers to questions you get asked often…
+- Title <element:span>(optional)</element:span>
+- Save note
+- e.g. Why I moved into product
+- https://your-portfolio.com
+- What should Twinny know?
+- A story, a project write-up, answers to questions you get asked often…
+- Read the whole website
+- Up to 50 pages on the same site, starting from this link.
+- Twinny is reading the link
+- Twinny is reading the site
+- Twinny is reading the link
+- Twinny is reading the site
+- Link
+- Add link
+- https://your-portfolio.com
+- A web page, an online PDF or a public Google Doc.
+- Read the whole website
+- Up to 50 pages on the same site, starting from this link.
+- Link
+- Add link
+- https://your-portfolio.com
+- A web page, an online PDF or a public Google Doc.
+- Read the whole website
+- Up to 50 pages on the same site, starting from this link.
+- Upload files
+- Twinny reads them and answers from what they say. Email addresses and phone numbers are left out.
+- Write a note
+- Anything you'd like Twinny to know, in your own words.
+- Add a link
+- Twinny reads the page and answers from what it says.
+- <element:Plus></element:Plus> Add knowledge<element:ChevronDown></element:ChevronDown>
+- Add knowledge
+- Upload files
+- Twinny reads them and answers from what they say. Email addresses and phone numbers are left out.
+- Write a note
+- Anything you'd like Twinny to know, in your own words.
+- Add a link
+- Twinny reads the page and answers from what it says.
+- <element:Plus></element:Plus> Add knowledge<element:ChevronDown></element:ChevronDown>
+- Add knowledge
+- Continue your story
+- Reading<expression/>
+- <element:Plus></element:Plus> Add knowledge<element:ChevronDown></element:ChevronDown>
+- Add knowledge
+- Continue your story
+- Reading<expression/>
+- Reading<expression/>
+- What Twinny knows
+- The more you add, the more Twinny answers like you.
+- To answer
+- From your resume
+- Files
+- Notes
+- Links
+- Stories
+- What Twinny knows
+- The more you add, the more Twinny answers like you.
+- To answer
+- From your resume
+- Files
+- Notes
+- Links
+- Stories
+- What Twinny knows
+- The more you add, the more Twinny answers like you.
+- To answer
+- From your resume
+- Files
+- Notes
+- Links
+- Stories
+- Recruiters remember stories, not bullet points
+- A few questions about one role, and Twinny answers like you would in an interview.
+- See the difference <element:ArrowRight></element:ArrowRight>
+- What Twinny knows
+- The more you add, the more Twinny answers like you.
+- To answer
+- From your resume
+- Files
+- Notes
+- Links
+- Stories
+- What Twinny learned from them
+- Recruiters remember stories, not bullet points
+- A few questions about one role, and Twinny answers like you would in an interview.
+- See the difference <element:ArrowRight></element:ArrowRight>
+- What's a story?
+- A story is a short guided chat about one role or project. Twinny learns how you'd tell it, so recruiters hear the problem, what you did and what changed, not just a resume line.
+- Hide
+- What Twinny knows
+- The more you add, the more Twinny answers like you.
+- To answer
+- People asked
+- You skipped
+- Questions Twinny couldn't answer, and ones you skipped
+- From your resume
+- Nothing picked out yet. Twinny still reads your resume when it answers.
+- Picked up from your resume, which Twinny also reads
+- Files
+- No files yet. Upload a portfolio, a case study or a deck.
+- Upload files
+- PDF, Word, slides or images
+- Notes
+- No notes yet. Write about a project, a decision or what you want next.
+- Write a note
+- Projects and answers in your words
+- Links
+- No links yet. Add your portfolio, GitHub or articles you wrote.
+- Add a link
+- Portfolio, articles or a whole site
+- Stories
+- What Twinny learned from them
+- Your path, and a story for each role or project
+- What Twinny knows
+- The more you add, the more Twinny answers like you.
+- To answer
+- People asked
+- You skipped
+- Questions Twinny couldn't answer, and ones you skipped
+- From your resume
+- Nothing picked out yet. Twinny still reads your resume when it answers.
+- Picked up from your resume, which Twinny also reads
+- Files
+- No files yet. Upload a portfolio, a case study or a deck.
+- Upload files
+- PDF, Word, slides or images
+- Notes
+- No notes yet. Write about a project, a decision or what you want next.
+- Write a note
+- Projects and answers in your words
+- Links
+- No links yet. Add your portfolio, GitHub or articles you wrote.
+- Add a link
+- Portfolio, articles or a whole site
+- Stories
+- What Twinny learned from them
+- Your path, and a story for each role or project
+
+### components/twin/dashboard/BackToTwinny.tsx
+- <element:span>Twinny learns from this profile.</element:span> Add your roles, studies and skills, then build it.
+- <element:ArrowLeft></element:ArrowLeft> Back to Twinny
+
+### components/twin/dashboard/ConversationsPanel.tsx
+- <element:ArrowLeft></element:ArrowLeft> All conversations
+- <element:ArrowLeft></element:ArrowLeft> All conversations
+- Not answered · sent to your inbox
+- Answered from <function:m.sources.map/>
+- No conversations yet Once Twinny is live, every chat people have with it shows up here for you to read.
+- No conversations yet
+- <function:plural/> · <function:timeAgo/>
+- Conversation
+- {c.message_count} messages
+- 1 message
+
+### components/twin/dashboard/InboxPanel.tsx
+- Twinny knows this now
+- Twinny knows this now
+- Dismiss
+- Answer
+- For example: 
+- Your answer
+- Answer the way you'd say it. Twinny uses it from now on.
+- Cancel
+- Save answer
+- Dismiss
+- Answer
+- For example: 
+- Your answer
+- Answer the way you'd say it. Twinny uses it from now on.
+- Cancel
+- Save answer
+- Questions you skip in an interview wait here until you answer or dismiss them.
+- No open questions
+- When someone asks Twinny something it wasn't told, the question shows up here. Your answer teaches it.
+- Nothing to answer
+- Asked <expression/> · <function:timeAgo/>
+- {heading} · {list.length}
+- Show <function:Math.min/> more
+- No open questionsQuestions you skip in an interview wait here until you answer or dismiss them.
+- No open questions
+- Nothing to answer When someone asks Twinny something it wasn't told, the question shows up here. Your answer teaches it.
+- Nothing to answer
+- Asked <expression/> · <function:timeAgo/>
+- Asked {q.asked_count} times
+- Asked once
+- About you
+- {heading} · {list.length}
+- Show <function:Math.min/> more
+- No open questionsQuestions you skip in an interview wait here until you answer or dismiss them.
+- Nothing to answer When someone asks Twinny something it wasn't told, the question shows up here. Your answer teaches it.
+- Asked {q.asked_count} times
+- Asked once
+- About you
+- Answer
+- Dismiss
+- For example: 
+- Your answer
+- Answer the way you'd say it. Twinny uses it from now on.
+- Cancel
+- Save answer
+- Twinny knows this now
+- Dismiss
+- Answer
+- For example: 
+- Your answer
+- Answer the way you'd say it. Twinny uses it from now on.
+- Cancel
+- Save answer
+
+### components/twin/dashboard/InstructionsPanel.tsx
+- Friendly
+- Professional
+- Neutral
+- Friendly
+- Professional
+- Neutral
+- Short
+- Standard
+- Detailed
+- Pay expectations
+- e.g. $140–160k base
+- Notice period
+- e.g. 4 weeks, or available now
+- Work permit
+- e.g. US citizen, or need H-1B sponsorship
+- Relocation
+- e.g. Open to New York or San Francisco
+- Pay expectations
+- e.g. $140–160k base
+- Notice period
+- e.g. 4 weeks, or available now
+- Work permit
+- e.g. US citizen, or need H-1B sponsorship
+- Relocation
+- e.g. Open to New York or San Francisco
+- Share
+- Ask me directly
+- Section options
+- <element:Trash2></element:Trash2> Delete section
+- Section options
+- <element:Trash2></element:Trash2> Delete section
+- Section title
+- New section
+- Suggest rules
+- Suggest rules
+- <expression/>.
+- Add a rule…
+- <element:Plus></element:Plus> Add instruction
+- Section options
+- <element:Trash2></element:Trash2> Delete section
+- Section title
+- New section
+- Suggest rules
+- Suggest rules
+- Suggest
+- <expression/>.
+- Add a rule…
+- <element:Plus></element:Plus> Add rule
+- Tone
+- Answer length
+- What Twinny may talk about
+- Off by default. Your email and phone number are never shared.
+- Rules for Twinny
+- Group them by topic, for example “When asked about salary” or “How to describe my work”. They can make Twinny more careful, never less: it still only says what you told it. ✨ suggests rules for a section.
+- <element:Plus></element:Plus> Add section
+- <function:used.toLocaleString/> / <function:LIMIT.toLocaleString/>
+- Save instructions
+- Generate instructions
+- Sections are drafted from your training material. You can review the result before saving.
+- Generate rules
+- Twinny drafts every section from what it knows about you. You review the draft before anything is saved.
+- Anything to steer it? <element:span>(optional)</element:span>
+- e.g. Use a warmer tone, or add rules for screening calls
+- Cancel
+- Cancel
+- <expression/> Generate
+- Section title
+- New section
+- Suggest rules
+- Suggest rules
+- Suggest
+- Add a rule…
+- <element:Plus></element:Plus> Add rule
+- Section options
+- <element:Trash2></element:Trash2> Delete section
+- Generate rules
+- Twinny drafts every section from what it knows about you. You review the draft before anything is saved.
+- Anything to steer it? <element:span>(optional)</element:span>
+- e.g. Use a warmer tone, or add rules for screening calls
+- Cancel
+- Tone
+- Answer length
+- Save instructions
+- What your twin may talk about
+- Off by default. Your email and phone number are never shared.
+- Rules for your twin
+- Group them by topic, for example “When asked about salary” or “How to describe my work”. They can make your twin more careful, never less: it still only says what you told it. Generate drafts every section; ✨ suggests rules for one.
+- <element:Sparkles></element:Sparkles> Generate
+- This is a generated draft. Review it, then save it, or discard it to keep your saved rules.
+- Discard draft
+- <element:Plus></element:Plus> Add section
+- <function:used.toLocaleString/> / <function:LIMIT.toLocaleString/>
+- How Twinny behaves
+- How it sounds, what it may talk about, and the rules it follows.
+- Try it in Preview <element:ArrowRight></element:ArrowRight>
+- <element:Check></element:Check> Saved
+- Save changes
+- You have unsaved changes
+- Discard
+- Save changes
+- How Twinny sounds when it answers.
+- Voice
+- Tone
+- The overall feel of its answers.
+- Tone
+- Answer length
+- How much it says in one reply.
+- Answer length
+- Off by default. Your email and phone number are never shared.
+- Topics
+- Group them by topic, like “When asked about salary”. Rules can make Twinny more careful, never less.
+- Rules
+- <element:Sparkles></element:Sparkles> This is a generated draft. Review it, then save, or discard it to keep your saved rules.
+- Discard draft
+- No rules yet. Twinny follows your tone and topics above.
+- <function:used.toLocaleString/> / <function:LIMIT.toLocaleString/>
+- <element:Sparkles></element:Sparkles> Generate
+- <element:Plus></element:Plus> Add section
+- Section options
+- <element:Trash2></element:Trash2> Delete section
+- Section title
+- New section
+- Suggest rules
+- Suggest rules
+- Suggest
+- Add a rule…
+- <element:Plus></element:Plus> Add rule
+- How Twinny behaves
+- How it sounds, what it may talk about, and the rules it follows.
+- Try it in Preview <element:ArrowRight></element:ArrowRight>
+- <element:Check></element:Check> Saved
+- Save changes
+- You have unsaved changes
+- Discard
+- Save changes
+- How Twinny sounds when it answers.
+- Voice
+- Tone
+- The overall feel of its answers.
+- Tone
+- Answer length
+- How much it says in one reply.
+- Answer length
+- What recruiters ask early. Twinny says only what you write here; nothing is shared until you choose Share.
+- Practical details
+- Links to my profiles
+- Shares the LinkedIn and website links on your profile when someone asks where to find you.
+- Your email and phone number are never shared.
+- Group them by topic, like “When asked about salary”. Rules can make Twinny more careful, never less.
+- Rules
+- <element:Sparkles></element:Sparkles> This is a generated draft. Review it, then save, or discard it to keep your saved rules.
+- Discard draft
+- No rules yet. Twinny follows your tone and topics above.
+- <function:used.toLocaleString/> / <function:LIMIT.toLocaleString/>
+- <element:Sparkles></element:Sparkles> Generate
+- <element:Plus></element:Plus> Add section
+- Section options
+- <element:Trash2></element:Trash2> Delete section
+- Generate rules
+- Twinny drafts every section from what it knows about you. You review the draft before anything is saved.
+- Anything to steer it? <element:span>(optional)</element:span>
+- e.g. Use a warmer tone, or add rules for screening calls
+- Cancel
+- No new suggestions for this section.
+- Couldn't suggest rules. Try again.
+- Section title
+- New section
+- Suggest rules
+- Suggest rules
+- Suggest
+- Add a rule…
+- <element:Plus></element:Plus> Add rule
+- Generate rules
+- Twinny drafts every section from what it knows about you. You review the draft before anything is saved.
+- Anything to steer it? <element:span>(optional)</element:span>
+- e.g. Use a warmer tone, or add rules for screening calls
+- Cancel
+- Generate
+- Drafting…
+- No new suggestions for this section.
+- Couldn't suggest rules. Try again.
+- Section title
+- New section
+- Suggest rules
+- Suggest rules
+- Suggest
+- Add a rule…
+- <element:Plus></element:Plus> Add rule
+- Try your Twinny <element:ArrowRight></element:ArrowRight>
+- <element:Check></element:Check> Saved
+- Save changes
+- You have unsaved changes
+- Discard
+- Save changes
+- How Twinny sounds when it answers.
+- Voice
+- Tone
+- The overall feel of its answers.
+- Tone
+- Answer length
+- How much it says in one reply.
+- Answer length
+- For each one, choose whether Twinny shares it or asks people to talk to you directly.
+- Your answers
+- Links to my profiles
+- Shares the LinkedIn and website links on your profile when someone asks where to find you.
+- Your email and phone number are never shared.
+- Group them by topic, like “When asked about salary”. Rules can make Twinny more careful, never less.
+- Rules
+- <element:Sparkles></element:Sparkles> This is a generated draft. Review it, then save, or discard it to keep your saved rules.
+- Discard draft
+- No rules yet. Twinny follows your tone and answer length above.
+- <function:used.toLocaleString/> / <function:LIMIT.toLocaleString/>
+- <element:Sparkles></element:Sparkles> Generate
+- <element:Plus></element:Plus> Add section
+- Generate rules
+- Twinny drafts every section from what it knows about you. You review the draft before anything is saved.
+- Anything to steer it? <element:span>(optional)</element:span>
+- e.g. Use a warmer tone, or add rules for screening calls
+- Cancel
+- Generate
+- Drafting…
+- Hiring details saved
+- Changes saved
+- Hiring details
+- Customize answers
+- What recruiters ask early. Twinny says only what you write here, and nothing is shared until you choose Share.
+- How Twinny sounds, and the rules it follows when it answers.
+- Try your Twinny <element:ArrowRight></element:ArrowRight>
+- <element:Check></element:Check> Saved
+- Save changes
+- You have unsaved changes
+- Discard
+- Save changes
+- How Twinny sounds when it answers.
+- Voice
+- Tone
+- The overall feel of its answers.
+- Tone
+- Answer length
+- How much it says in one reply.
+- Answer length
+- Voice
+- How Twinny sounds when it answers.
+- For each one, choose whether Twinny shares it or asks people to talk to you directly.
+- Your answers
+- Twinny says you'd rather talk about it directly, and passes the question to you.
+- Add your answer, or Twinny will say it hasn't been told.
+- Twinny gives this exactly as written.
+- Not chosen yet. Twinny says it hasn't been told, and passes the question to you.
+- Not chosen yet. Twinny says it can't speak to this.
+- Links to my profiles
+- Shares the LinkedIn and website links on your profile when someone asks where to find you.
+- Your email and phone number are never shared.
+- Your answers
+- For each one, choose whether Twinny shares it or asks people to talk to you directly.
+- Group them by topic, like “When asked about salary”. Rules can make Twinny more careful, never less.
+- Rules
+- <element:Sparkles></element:Sparkles> This is a generated draft. Review it, then save, or discard it to keep your saved rules.
+- Discard draft
+- No rules yet. Twinny follows your tone and answer length above.
+- <function:used.toLocaleString/> / <function:LIMIT.toLocaleString/>
+- <element:Sparkles></element:Sparkles> Generate
+- <element:Plus></element:Plus> Add section
+- Hiring details saved
+- Changes saved
+- Hiring details
+- Customize answers
+- Hiring details
+- Customize answers
+- What recruiters ask early. Twinny says only what you write here, and nothing is shared until you choose Share.
+- How Twinny sounds, and the rules it follows when it answers.
+- Try your Twinny <element:ArrowRight></element:ArrowRight>
+- <element:Check></element:Check> Saved
+- Save changes
+- You have unsaved changes
+- Discard
+- Save changes
+- Tone
+- The overall feel of its answers.
+- Tone
+- Answer length
+- How much it says in one reply.
+- Answer length
+- Voice
+- How Twinny sounds when it answers.
+- Twinny says you'd rather talk about it directly, and passes the question to you.
+- Add your answer, or Twinny will say it hasn't been told.
+- Twinny gives this exactly as written.
+- Not chosen yet. Twinny says it hasn't been told, and passes the question to you.
+- Not chosen yet. Twinny says it can't speak to this.
+- Links to my profiles
+- Shares the LinkedIn and website links on your profile when someone asks where to find you.
+- Your email and phone number are never shared.
+- Your answers
+- For each one, choose whether Twinny shares it or asks people to talk to you directly.
+- Group them by topic, like “When asked about salary”. Rules can make Twinny more careful, never less.
+- Rules
+- <element:Sparkles></element:Sparkles> This is a generated draft. Review it, then save, or discard it to keep your saved rules.
+- Discard draft
+- No rules yet. Twinny follows your tone and answer length above.
+- <function:used.toLocaleString/> / <function:LIMIT.toLocaleString/>
+- <element:Sparkles></element:Sparkles> Generate
+- <element:Plus></element:Plus> Add section
+
+### components/twin/dashboard/KnowledgePanel.tsx
+- <element:Plus></element:Plus> Add something
+- Tell Twinny something new
+- Cancel
+- Add
+- Answers from your interview and anything you add show up here.
+- Twinny doesn't know anything yet
+- Decision
+- Impact
+- Personal
+- Your answer
+- Motivation
+- How you work
+- Skill in practice
+- Project
+- Education
+- What's next
+- Pay
+- Availability
+- Fact
+- ·
+- Answer to: {question}
+- From resume
+- Twinny also reads your resume itself
+- Edit
+- Remove
+- Remove
+- Remove?
+- Remove
+- Removing…
+- Keep
+- What Twinny knows
+- Cancel
+- Save
+- ·
+- From resume
+- Twinny also reads your resume itself
+- <element:Lock></element:Lock> Only you
+- Edit
+- Edit
+- Remove
+- Remove
+- Remove?
+- Keep
+- Edit
+- Edit
+- Remove
+- Remove
+- Remove?
+- Keep
+- What Twinny knows
+- Cancel
+- Save
+- Fact
+- ·
+- Answer to: {question}
+- From resume
+- Twinny also reads your resume itself
+- <element:Lock></element:Lock> Only you
+- Edit
+- Edit
+- Remove
+- Remove
+- Remove?
+- Remove
+- Removing…
+- Keep
+- What Twinny knows
+- Cancel
+- Save
+- Saved, but Twinny's introduction didn't update. Try again.
+- Saved, but Twinny's introduction didn't update. Try again.
+- Twinny has forgotten it
+- Saved, but Twinny's introduction didn't update. Try again.
+- Twinny has forgotten it
+- Answer to: {fact.question}
+- <element:Lock></element:Lock> Only you
+- What Twinny knows
+- Cancel
+- Save
+- From your résumé, which Twinny also reads
+- Edit
+- Remove
+- Remove it?<element:TextButton>Remove</element:TextButton><element:TextButton>Keep</element:TextButton>
+
+### components/twin/dashboard/LinkEditor.tsx
+- Taken by someone else
+- Used by ResumeUp
+- 3 to 48 letters, numbers or hyphens
+- Your current link stops working once you save a new one.
+- It's yours to take. Your current link stops working once you save.
+- Checking if it's free…
+- Twinny link
+- Save
+- Saving
+- Cancel
+
+### components/twin/dashboard/MyTwin.tsx
+- Publish
+- <element:Copy></element:Copy> Copy link
+- <element:ExternalLink></element:ExternalLink> Open
+- Unpublish
+- <element:Eye></element:Eye> Preview your twin
+- How to train
+- How to train
+- Questions waiting
+- Publish
+- <element:Copy></element:Copy> Copy link
+- <element:ExternalLink></element:ExternalLink> Open
+- Unpublish
+- <element:Eye></element:Eye> Preview Twinny
+- How to train
+- Why Twinny?
+- How to train
+- Questions waiting
+- Knowledge
+- Customize
+- Hiring details
+- Conversations
+- ·
+- Why Twinny?
+- Your resume, but it answers back.
+- Recruiters have questions a page can't answer. Twinny can.
+- Resume
+- Twinny
+- Resume: 
+- Twinny: 
+- Only says what you've told it.
+- Knowledge
+- Customize
+- Hiring details
+- Conversations
+- Only you can talk to Twinny until you publish it.<element:WhyLink></element:WhyLink>
+- Copy link
+- <element:Eye></element:Eye> Preview
+- Publish
+- <element:Eye></element:Eye> Preview
+- Open page <element:ExternalLink></element:ExternalLink>
+- Knowledge
+- Customize
+- Hiring details
+- Conversations
+- Conversations
+- Twinny
+- ·
+- What's Twinny?
+- ·
+- What's Twinny?
+- Only you can talk to Twinny until you publish it.<element:WhyLink></element:WhyLink>
+- Copy link
+- <element:MessageCircle></element:MessageCircle> Try your Twinny
+- Publish
+- <element:MessageCircle></element:MessageCircle> Try your Twinny
+- Open page <element:ExternalLink></element:ExternalLink>
+- ·
+- What's Twinny?
+- Only you can talk to Twinny until you publish it.<element:WhyLink></element:WhyLink>
+- Copy link
+- <element:Eye></element:Eye> Preview
+- Publish
+- <element:Eye></element:Eye> Preview
+- Open page <element:ExternalLink></element:ExternalLink>
+- Conversations
+- Twinny
+- Conversations
+- Twinny
+- Conversations
+- Twinny
+- ·
+- What's Twinny?
+- Couldn't copy the link
+- Your Twinny
+- {name}'s Twinny
+- Draft
+- Live
+- Only you can talk to Twinny until you publish it.<element:WhyLink></element:WhyLink>
+- Copy link
+- <element:MessageCircle></element:MessageCircle> Try your Twinny
+- Publish
+- Unpublish
+- Unpublishing…
+- <element:MessageCircle></element:MessageCircle> Try your Twinny
+- Open page <element:ExternalLink></element:ExternalLink>
+- Conversations
+- Twinny
+- ·
+- What's Twinny?
+- Couldn't copy the link
+- Your Twinny
+- {name}'s Twinny
+- Draft
+- Live
+- Only you can talk to Twinny until you publish it.<element:WhyLink></element:WhyLink>
+- Copy link
+- <element:MessageCircle></element:MessageCircle> Try your Twinny
+- Publish
+- Unpublish
+- Unpublishing…
+- <element:MessageCircle></element:MessageCircle> Try your Twinny
+- Open page <element:ExternalLink></element:ExternalLink>
+- Couldn't copy the link
+- Conversations
+- Twinny
+- Conversations
+- Twinny
+- Conversations
+- Twinny
+- Your Twinny
+- {name}'s Twinny
+- Draft
+- Live
+- Only you can talk to Twinny until you publish it.<element:WhyLink></element:WhyLink>
+- <element:MessageCircle></element:MessageCircle> Try your Twinny
+- Publish
+- Unpublish
+- Unpublishing…
+- <element:MessageCircle></element:MessageCircle> Try your Twinny
+- Open page <element:ExternalLink></element:ExternalLink>
+- Twinny is offline
+- Couldn't take it offline. Try again.
+- Conversations
+- Chats people have with Twinny on its page, newest first.
+- {twin.counts.conversations} chats people had with Twinny on its page, newest first.
+- 1 chat people had with Twinny on its page, newest first.
+- Twinny is live
+- Twinny
+- Conversations
+- Twinny
+- Twinny is offline
+- Couldn't take it offline. Try again.
+- Conversations
+- Chats people have with Twinny on its page, newest first.
+- {twin.counts.conversations} chats people had with Twinny on its page, newest first.
+- 1 chat people had with Twinny on its page, newest first.
+- Twinny is live
+- Twinny
+- Couldn't copy the link
+- Your Twinny
+- {name}'s Twinny
+- Draft
+- Live
+- Only you can talk to Twinny until you publish it.<element:WhyLink></element:WhyLink>
+- Change link
+- Change link
+- <element:MessageCircle></element:MessageCircle> Try your Twinny
+- Publish
+- Unpublish
+- Unpublishing…
+- <element:MessageCircle></element:MessageCircle> Try your Twinny
+- Open page <element:ExternalLink></element:ExternalLink>
+- Twinny is offline
+- Couldn't take it offline. Try again.
+- Conversations
+- Chats people have with Twinny on its page, newest first.
+- {twin.counts.conversations} chats people had with Twinny on its page, newest first.
+- 1 chat people had with Twinny on its page, newest first.
+- Twinny is live
+- Twinny
+
+### components/twin/dashboard/PreviewTwin.tsx
+- Preview Twinny
+- <element:span><element:span></element:span><element:span></element:span></element:span> Preview
+- What visitors see, with your saved instructions. Not saved.
+- Start a new chat
+- Start a new chat
+- Preview Twinny
+- <element:span></element:span> Preview
+- What visitors see, with your saved instructions. Not saved.
+- Start a new chat
+- Start a new chat
+- Preview Twinny
+- You're seeing exactly what anyone with your link sees. This chat isn't saved.
+- <element:ArrowLeft></element:ArrowLeft> Back to training
+- Chat with Twinny
+- Chat history
+- Conversations people had with Twinny on its page.
+
+### components/twin/dashboard/PublishDialog.tsx
+- Check what Twinny will share
+- Anyone with your link can ask Twinny about these, along with your resume. Make anything private or remove it before you publish.
+- Nothing beyond your resume is shared right now.
+- Files and links
+- What it knows
+- Not yet
+- Publish Twinny
+- Couldn't save that. Try again.
+- Hidden
+- Hidden
+- Remove
+- Remove
+- Keep
+- Remove
+- Couldn't save that. Try again.
+- Hidden
+- Remove
+- Remove
+- Remove
+- Remove
+- Keep
+- Remove
+- Check what Twinny will share
+- Anyone with your link can ask about these, along with your resume. Hide or remove anything first.
+- Nothing beyond your resume is shared right now.
+- Files and links
+- What it knows
+- <expression/>You can unpublish anytime.
+- Not yet
+- Publish Twinny
+- {shownCount} things shared
+- 1 thing shared
+- Check what Twinny will share
+- Anyone with your link can ask Twinny about these, and about your resume. Hide anything you'd rather keep to yourself.
+- Nothing beyond your resume is shared right now.
+- Files and links
+- Untitled
+- What it knows
+- General
+- Fact
+- Added by you
+- From a story
+- From resume
+- <element:Lock></element:Lock> You can unpublish anytime.
+- Not yet
+- <element:Globe2></element:Globe2> Publish Twinny
+- {shownCount} things shared
+- 1 thing shared
+- Check what Twinny will share
+- Anyone with your link can ask Twinny about these, and about your resume. Remove anything you'd rather keep to yourself.
+- Nothing beyond your resume is shared right now.
+- Files and links
+- Untitled
+- Untitled
+- What it knows
+- General
+- Fact
+- Added by you
+- From a story
+- From resume
+- Fact
+- Added by you
+- From a story
+- From resume
+- <element:Lock></element:Lock> You can unpublish anytime.
+- Not yet
+- <element:Globe2></element:Globe2> Publish Twinny
+
+### components/twin/dashboard/Readiness.tsx
+- How ready Twinny is
+- How ready Twinny is
+
+### components/twin/dashboard/SetupChecklist.tsx
+- Set up Twinny
+- Set up Twinny
+- {doneCount} of {READY_STEPS.length} done
+- Next: {ITEMS.title}
+- Done
+- Set up Twinny
+- Set up Twinny
+- {doneCount} of {READY_STEPS.length} done
+- Next: {nextTitle}
+- Done
+- Twinny learned your experience
+- It already answers questions about your work.
+- Add what your resume leaves out
+- Tell a story: pick one role, answer a few questions, and Twinny learns how you'd tell it. Files, notes and links work too.
+- 5 min
+- Tell a story
+- Answer what recruiters ask first
+- Pay, notice period, work permit and relocation. For each, choose whether Twinny shares it or asks them to talk to you.
+- 2 min
+- Add hiring details
+- Try it like a recruiter
+- Ask it hard questions. If an answer sounds off, fix it in Customize.
+- 3 min
+- Try your Twinny
+- Publish and share your link
+- Anyone with the link can ask. Questions it can't answer come to you.
+- 1 min
+- Publish
+
+### components/twin/dashboard/ShareStrip.tsx
+- <element:span>Share your link wherever you apply.</element:span> Questions it can't answer come back to you.
+- <element:FaLinkedin></element:FaLinkedin> Share on LinkedIn
+- <element:span>Share your link wherever you apply.</element:span> Questions it can't answer come back to you.
+- <element:FaLinkedin></element:FaLinkedin> Share on LinkedIn
+
+### components/twin/dashboard/SourcesList.tsx
+- ·
+- Couldn't read it
+- <element:Loader2></element:Loader2> Reading…
+- Read it again
+- Read it again
+- Remove
+- Remove
+- Upload a file, write something or add a link, and Twinny reads it in a minute or two.
+- Nothing added yet
+- File
+- Written note
+- Link
+- Whole site
+- That didn't work. Try again.
+- Untitled
+- Couldn't read it
+- ·
+- {source.passages} passages
+- 1 passage
+- Reading
+- Read it again
+- Read it again
+- Remove
+- Remove
+- Remove
+- Remove
+
+### components/twin/dashboard/StoriesPanel.tsx
+- Candidate story
+- Capture the roles you're applying for and what makes you a fit, so Twinny can answer recruiter questions. A few questions, one at a time, based on your résumé and the roles you're looking for.
+- Questions you haven't answered yet
+- From your interviews. Twinny doesn't know these yet; answer any you like.
+
+### components/twin/dashboard/StoryTargets.tsx
+- Recruiters ask most about your path and your latest roles. Each story is three or four quick questions: what it was, what you did, and what came of it.
+- In progress
+- Not told yet
+- {t.stories} stories
+- 1 story
+- {t.facts} things learned
+- 1 thing learned
+- Your career story
+- Tell a story
+- Tell it
+- Add another
+- Continue
+- From your first step to today, and what's next
+
+### components/twin/dashboard/TryTwinny.tsx
+- <element:span></element:span> Try your Twinny
+- Ask what a recruiter would. It uses your saved settings, and nothing here is saved.
+- Start a new chat
+- Start a new chat
+- Close
+- Close
+- Your Twinny
+- {firstName}'s Twinny
+- Try it as a recruiter would. Uses your saved settings, nothing here is saved.
+- <element:RotateCcw></element:RotateCcw> New chat
+- Close
+- Close
+- Your Twinny
+- {firstName}'s Twinny
+- Try it as a recruiter would. Uses your saved settings, nothing here is saved.
+- <element:RotateCcw></element:RotateCcw> New chat
+- Close
+
+### components/twin/dashboard/TwinIntro.tsx
+- An example chat: a recruiter asks Twinny about a project and gets an answer in the person's own words.
+- M
+- Maya's Twinny
+- Product designer · Example
+- What's the biggest project you've led?
+- I led the redesign of checkout at Northwind. Four people, five months. Failed payments dropped by about a third, and it's still the work I'm proudest of.
+- Answered from<element:span>Resume</element:span><element:span>Interview</element:span>
+- Have you worked with Figma variables?
+- I don't know that one yet, so I won't guess. I've saved your question for Maya.
+- Let recruiters ask your resume anything
+- Twinny is an AI version of you. It learns from your resume and your own answers. Then it talks to recruiters about your work, in your words, whenever they ask.
+- See how it works
+- Why build Twinny
+- A recruiter has questions your resume can't answer. Usually they move on. Twinny answers them for you.
+- How it works
+- Common questions
+- +
+
+### components/twin/dashboard/TwinSetup.tsx
+- Building your Twinny
+- Your resume is ready. Now let it talk.
+- Picking out what you've done
+- Want a link that answers back?
+- Writing Twinny's introduction
+- Building your Twinny
+- Picking out what you've done
+- Writing Twinny's introduction
+- {p.roles} roles
+- 1 role
+- {p.projects} projects
+- 1 project
+- {p.schools} schools
+- 1 school
+- {p.skills} skills
+- 1 skill
+- Uploading your resume
+- Reading your resume
+- Filling your profile
+- Building your Twinny
+- {p.roles} roles
+- 1 role
+- {p.projects} projects
+- 1 project
+- {p.schools} schools
+- 1 school
+- {p.skills} skills
+- 1 skill
+- Uploading your resume
+- Reading your resume
+- Filling your profile
+- Building your Twinny
+- Build Twinny to open this
+- An AI version of you that recruiters and AI hiring agents can talk to.
+- Get started <element:ArrowRight></element:ArrowRight>
+- Build Twinny to open this
+- A resume reimagined. Recruiters and AI hiring agents ask it about your work.
+- Get started <element:ArrowRight></element:ArrowRight>
+- <expression/>About a minute. You can keep this open.
+- Add your resume to build Twinny
+- PDF or DOCX, or drop it here. A LinkedIn PDF works too.
+- It also fills your ResumeUp profile, so your next resume takes seconds.
+- No resume? <element:button>Fill in your profile instead</element:button>
+- Learns from your profile:
+- Build my Twinny <element:ArrowRight></element:ArrowRight>
+- <element:ShieldCheck></element:ShieldCheck> Ready in about half a minute. It only says what your profile says.
+- Try again
+- <expression/>About a minute. You can keep this open.
+- Step {stepNumber} of {total}
+- About a minute. You can keep this open.
+- Add your resume to build Twinny
+- PDF or DOCX, or drop it here. A LinkedIn PDF works too.
+- Upload resume
+- It also fills your ResumeUp profile, so your next resume takes seconds.
+- No resume? <element:button>Fill in your profile instead</element:button>
+- Learns from your profile:
+- Build my Twinny <element:ArrowRight></element:ArrowRight>
+- <element:ShieldCheck></element:ShieldCheck> Ready in about half a minute. It only says what your profile says.
+- Try again
+- Step {stepNumber} of {total}
+- About a minute. You can keep this open.
+- Build Twinny to open this
+- A resume reimagined. Recruiters and AI hiring agents ask it about your work.
+- Get started <element:ArrowRight></element:ArrowRight>
+- Build Twinny to open this
+- A resume reimagined. Recruiters and AI hiring agents ask it about your work.
+- Get started <element:ArrowRight></element:ArrowRight>
+- Add your resume to build Twinny
+- PDF or DOCX, or drop it here. A LinkedIn PDF works too.
+- Upload resume
+- It also fills your ResumeUp profile, so your next resume takes seconds.
+- No resume? <element:button>Fill in your profile instead</element:button>
+- Learns from your profile:
+- Build my Twinny <element:ArrowRight></element:ArrowRight>
+- <element:ShieldCheck></element:ShieldCheck> Ready in about half a minute. It only says what your profile says.
+- Try again
+- Build Twinny to open this
+- A resume reimagined. Recruiters and AI hiring agents ask it about your work.
+- Get started <element:ArrowRight></element:ArrowRight>
+- Add your resume to build Twinny
+- PDF or DOCX, or drop it here. A LinkedIn PDF works too.
+- Upload resume
+- <element:FileUp></element:FileUp> Upload your resume
+- It also fills your ResumeUp profile, so your next resume takes seconds.
+- PDF, DOCX or LinkedIn PDF. No resume? <element:button>Fill in your profile instead</element:button>
+- Learns from your profile:
+- Build my Twinny <element:ArrowRight></element:ArrowRight>
+- <element:ShieldCheck></element:ShieldCheck> Ready in about half a minute. It only says what your profile says.
+- Try again
+- <element:FileUp></element:FileUp> Upload your resume
+- PDF, DOCX or LinkedIn PDF. No resume? <element:button>Fill in your profile instead</element:button>
+- Learns from your profile:
+- Build my Twinny <element:ArrowRight></element:ArrowRight>
+- <element:ShieldCheck></element:ShieldCheck> Ready in about half a minute. It only says what your profile says.
+- Try again
+- Your resume is ready. Now let it talk.
+- Want a link that answers back?
+
+### components/twin/dashboard/TwinWelcome.tsx
+- One resume page can't <element:em>say it all.</element:em>
+- Your best work gets squeezed into bullet points. The stories, results and proof behind them get left out.
+- And it can't <element:em>answer like you.</element:em>
+- When a recruiter has a question, your resume stays silent, and they move on to the next candidate.
+- Twinny shows your work, and <element:em>answers like you.</element:em>
+- Recruiters and AI hiring agents ask through one link, and get answers in your words, any time.
+- It learns from <element:em>everything you give it.</element:em>
+- Your resume, the stories you tell it, and the knowledge you add: project files, notes, and links to your portfolio or articles.
+- It never guesses. The rest <element:em>comes to you.</element:em>
+- You choose what it shares, like pay or notice period. Anything it can't answer goes to your inbox.
+- Build my Twinny
+- Ready in about half a minute.
+- Continue setup
+- Create your Twinny
+- Free to start.
+- Start with your resume, and Twinny is ready in about half a minute. Add stories and knowledge later, so it answers like you.
+- Your resume is in. Next, add stories and knowledge, so it answers like you.
+- Start with your resume, and Twinny is ready in about half a minute. Add stories and knowledge later, so it answers like you.
+- Knows <element:span>{sample.known}</element:span> things from <expression/> resume
+- Recruiter
+- Typing
+- From resume
+- <element:Inbox></element:Inbox> Sent to <expression/> inbox
+- Ask {title} anything…
+- Welcome to Twinny
+- Set up Twinny <element:ArrowRight></element:ArrowRight>
+- <element:ShieldCheck></element:ShieldCheck> It only says what you've told it.
+- What you get from ten minutes of setup
+- One resume page can't <element:em>say it all.</element:em>
+- Your best work gets squeezed into bullet points. The stories, results and proof behind them get left out.
+- And it can't <element:em>answer like you.</element:em>
+- When a recruiter has a question, your resume stays silent, and they move on to the next candidate.
+- Twinny shows your work, and <element:em>answers like you.</element:em>
+- Recruiters and AI hiring agents ask through one link, and get answers in your words, any time.
+- It learns from <element:em>everything you give it.</element:em>
+- Your resume, the stories you tell it, and the knowledge you add: project files, notes, and links to your portfolio or articles.
+- It never guesses. The rest <element:em>comes to you.</element:em>
+- You choose what it shares, like pay or notice period. Anything it can't answer goes to your inbox.
+- Knows <element:span>{sample.known}</element:span> things from <expression/> resume
+- Recruiter
+- Typing
+- From resume
+- <element:Inbox></element:Inbox> Sent to <expression/> inbox
+- Ask {title} anything…
+- Build my Twinny
+- Ready in about half a minute.
+- Continue setup
+- Create your Twinny
+- Free to start.
+- Start with your resume, and Twinny is ready in about half a minute. Add stories and knowledge later, so it answers like you.
+- Your resume is in. Next, add stories and knowledge, so it answers like you.
+- Start with your resume, and Twinny is ready in about half a minute. Add stories and knowledge later, so it answers like you.
+- J
+- Typing
+- <element:Inbox></element:Inbox> Sent to <expression/> inbox
+- Ask {title} anything…
+- Jessica's Twinny
+- <element:span></element:span> What is Twinny?
+- Twinny is <element:span>an AI version of you</element:span>
+- Typing
+- <element:Inbox></element:Inbox> Sent to <expression/> inbox
+- Preview
+- <element:span></element:span> Beyond the resume
+- Twinny is <element:span>a resume reimagined</element:span>
+- Jessica_Park_Resume.pdf
+- 12 / 48
+- Jessica Park
+- Built payment APIs used by 40 internal teams.
+- Fraud alerts reached us minutes late, so fraud slipped through. I moved the pipeline to streaming, led four engineers through the switch, and got alerts down to two seconds.
+- Led payments pipeline rebuild.
+- Cut cloud costs by 18%.
+- Software Engineer, Contoso
+- Shipped the merchant onboarding service.
+- Ran on-call for the billing platform.
+- Education
+- B.S. Computer Science, State University
+- Skills
+- Go · Kafka · PostgreSQL · AWS · System design
+- Senior Backend Engineer
+- San Francisco · jessica@park.dev · linkedin.com/in/jessicapark
+- Experience
+- Senior Backend Engineer, Northwind
+- J
+- Two years of work, one line.
+- Without how, why and with whom?
+- Led 4 engineers
+- Minutes → 2 seconds
+- Fraud caught as it happens
+- Jessica's Twinny
+- How big was the impact?
+- Why streaming, and not batch?
+- How did you get the team on board?
+- <element:BriefcaseBusiness></element:BriefcaseBusiness> Recruiter
+- No answer
+- Skipped. On to the next candidate<element:motion.span><element:ArrowRight></element:ArrowRight></element:motion.span>
+- Jessica_Park_Resume.pdf
+- Candidate_13_Resume.pdf
+- <expression/> / 48
+- Jessica Park
+- Built payment APIs used by 40 internal teams.
+- Fraud alerts reached us minutes late, so fraud slipped through. I moved the pipeline to streaming, led four engineers through the switch, and got alerts down to two seconds.
+- Led payments pipeline rebuild.
+- Cut cloud costs by 18%.
+- Software Engineer, Contoso
+- Shipped the merchant onboarding service.
+- Ran on-call for the billing platform.
+- Education
+- B.S. Computer Science, State University
+- Skills
+- Go · Kafka · PostgreSQL · AWS · System design
+- Senior Backend Engineer
+- San Francisco · jessica@park.dev · linkedin.com/in/jessicapark
+- Experience
+- Senior Backend Engineer, Northwind
+- Recruiter
+- AI hiring agent
+- Two years of work, one line.
+- Without how, why and with whom?
+- Led 4 engineers
+- Minutes → 2 seconds
+- Fraud caught as it happens
+- Jessica's Twinny
+- How big was the impact?
+- Why streaming, and not batch?
+- How did you get the team on board?
+- Online · answers any time
+- <element:span>“Led payments pipeline rebuild.”</element:span> How big was the impact?
+- From a work story Fraud alerts used to reach us minutes late. I moved us to streaming and got that down to two seconds, so fraud is caught as it happens.
+- Resume
+- Every role, skill and result
+- Stories
+- How she'd tell her work, in her words
+- Her knowledge
+- Case study.pdf · Notes · Portfolio link
+- <element:BriefcaseBusiness></element:BriefcaseBusiness> Recruiter
+- No answer
+- Learning about Jessica's work
+- Knows <element:span>{known}</element:span> things about her work
+- Next candidate
+- Jessica's resume skipped
+- 13 / 48
+- Recruiter
+- AI hiring agent
+- Online
+- What salary are you expecting?
+- Sent to Jessica's inbox Jessica prefers to talk about pay directly, so I've passed your question on.
+- New question for Jessica
+- She replies once, and Twinny learns it.
+- Jessica's Twinny
+- <element:span></element:span> It's live
+- Resume
+- LinkedIn
+- Job sites
+- Email
+- Answers any time
+- …/twinny/<element:b>jessica-park</element:b>
+- Copy link
+- Copied
+- Add it to
+- Online · answers any time
+- <element:span>“Led payments pipeline rebuild.”</element:span> How big was the impact?
+- From a work story Fraud alerts used to reach us minutes late. I moved us to streaming and got that down to two seconds, so fraud is caught as it happens.
+- Resume
+- Every role, skill and result
+- Stories
+- How she'd tell her work, in her words
+- Her knowledge
+- Case study.pdf · Notes · Portfolio link
+- Learning about Jessica's work
+- Knows <element:span>{known}</element:span> things about her work
+- Online
+- What salary are you expecting?
+- Sent to Jessica's inbox Jessica prefers to talk about pay directly, so I've passed your question on.
+- Got it
+- Your work, <element:em>ready to be asked about.</element:em>
+- Your Twinny is set up. Share your link and let recruiters ask away.
+- What is Twinny?
+- Next <element:ArrowRight></element:ArrowRight>
+- Got it
+- Your work, <element:em>ready to be asked about.</element:em>
+- Your Twinny is set up. Share your link and let recruiters ask away.
+- What is Twinny?
+- Next <element:ArrowRight></element:ArrowRight>
+- New question for Jessica
+- She replies once, and Twinny learns it.
+- <element:span></element:span> It's live
+- Resume
+- LinkedIn
+- Job sites
+- Email
+- Answers any time
+- …/twinny/<element:b>jessica-park</element:b>
+- Copy link
+- Copied
+- Add it to
+- Got it
+- Go to Twinny
+- Your work, <element:em>ready to be asked about.</element:em>
+- Your Twinny is published. Share your link and let recruiters ask away.
+- Got it
+- Go to Twinny
+- Your work, <element:em>ready to be asked about.</element:em>
+- Your Twinny is published. Share your link and let recruiters ask away.
+- What is Twinny?
+- Replay
+- Next <element:ArrowRight></element:ArrowRight>
+- What is Twinny?
+- Replay
+- Next <element:ArrowRight></element:ArrowRight>
+
+### components/twin/dashboard/controls.tsx
+- Who can see this
+- Who can see this
+- Only me
+- Anyone can see
+
+### components/twin/dashboard/timeAgo.tsx
+- just now
+- {minutes} min ago
+- {hours} h ago
+- 1 day ago
+- {days} days ago
+
+### components/twin/interview/FinishReveal.tsx
+- People can ask it things like
+- <expression/> It answers from <expression/> you shared; anything marked private stays with you.
+- Open Twinny
+
+### components/twin/interview/InterviewScreen.tsx
+- Done for now? <element:button><expression/></element:button>
+- Done for now?
+- Save my story
+- Saving…
+- Done for now?
+- Save my story
+- Saving…
+- Answer saved
+- Twinny learned {count} new things
+- Twinny learned something new
+- Skipped
+- Try again
+- Try again
+- Check again
+- · <function:storyName/>
+- Moving on…
+- <element:Lightbulb></element:Lightbulb> Example answer<expression/>
+- Your answer
+- Type your answer…
+- Skip
+- <element:Lightbulb></element:Lightbulb> Example
+- Saving your story
+- Adding what you told it to Twinny.
+- Try again
+- Your next question didn't load
+- Nothing you've done is lost. Try loading it again.
+- Try again
+- Saving your last answer
+- Your next question will be here in a moment.
+- Check again
+- A recruiter might ask
+- Quick follow-up
+- · {aboutLabel}
+- Moving on…
+- <element:Lightbulb></element:Lightbulb> Example answer<expression/>
+- Example answer
+- · fill the blanks with your own
+- Your answer
+- Type your answer…
+- Skip
+- <element:Lightbulb></element:Lightbulb> Example
+- Continue
+- Saving…
+- Answer saved
+- Twinny learned {count} new things
+- Twinny learned something new
+- Skipped
+- Saving your story
+- Adding what you told it to Twinny.
+- Try again
+- Your next question didn't load
+- Nothing you've done is lost. Try loading it again.
+- Try again
+- Saving your last answer
+- Your next question will be here in a moment.
+- Check again
+- A recruiter might ask
+- Quick follow-up
+- · {aboutLabel}
+- Moving on…
+- Example answer
+- · fill the blanks with your own
+- Your answer
+- Type your answer…
+- Skip
+- <element:Lightbulb></element:Lightbulb> Example
+- Continue
+- Saving…
+- Your next question didn't load
+- Nothing you have done is lost. Try loading it again.
+- Try again
+- Saving your last answer
+- Your next question will be here in a moment.
+- Check again
+- Quick follow-up
+- For example: 
+- Your answer
+- Answer the way you'd say it out loud. Numbers, names of tools and what you'd do differently all help.
+- Moving on…
+- Skip this one
+- Continue
+
+### components/twin/interview/ProgressSegments.tsx
+- {current} of {total}
+
+### components/twin/interview/TwinSoFarPanel.tsx
+- Twinny so far
+- Twinny so far
+- Close
+- Your answers will show up here as things Twinny knows about you.
+- <element:Lock></element:Lock> Only you see this
+- Twinny so far
+- Twinny so far
+- What it now knows, in your words.
+
+### components/twin/nudges/TwinLaunch.tsx
+- How big was the impact?
+- Why streaming, not batch?
+- J
+- Jessica's Twinny
+- I led it. Fraud alerts went from minutes to two seconds, so fraud is caught as it happens.
+- From a work story
+- Introducing Twinny
+- Your resume, now it <element:em>answers back.</element:em>
+- One link where recruiters ask about your work, and get answers in your words. Ready in about half a minute.
+- Set up my Twinny <element:ArrowRight></element:ArrowRight>
+- Maybe later
+
+### components/twin/nudges/TwinShareNudge.tsx
+- Twinny link copied
+- Both links copied
+- Couldn't copy. Select the link and copy it instead.
+- Send your Twinny with it
+- Your resume shows one page. Your Twinny answers what's behind it.
+- Copy Twinny link
+- <element:Copy></element:Copy> Copy both links
+- Let recruiters ask your resume questions
+- Your Twinny is ready to share
+- A link shows one page. Twinny answers what's behind it, at any hour, in your own words.
+- Publish it to get a link you can send with this resume.
+- Build Twinny
+- Publish Twinny
+- Not now
+- Let recruiters ask your resume questions
+- A link shows one page. Twinny answers what's behind it, at any hour, in your own words.
+- Build Twinny <element:ArrowRight></element:ArrowRight>
+- Not now
+
+### components/twin/nudges/menuHighlight.tsx
+- <element:span></element:span> New
+- <element:span></element:span> New
+
+### components/twin/onboarding/ResumeStep.tsx
+- Start with your résumé
+- Twinny reads it first, then asks you about the things a résumé can't say.
+- I don't have one, I'll type it in
+
+### components/twin/onboarding/ReviewStep.tsx
+- <element:Trash2></element:Trash2> Remove
+- Done
+- Job title
+- Company
+- From
+- e.g. 2023-06
+- To
+- e.g. Present
+- What you did
+- A line or two is plenty.
+- School
+- Degree
+- Field of study
+- From
+- To
+- Group (optional)
+- e.g. Languages
+- Skills, separated by commas
+- e.g. Python, SQL, Figma
+- Skills
+- Start the interview
+- First name
+- Last name
+- Experience
+- Education
+- Try again
+- Loading your profile…
+
+### components/twin/public/ProfileSections.tsx
+- Ask about this
+- Show {more} more
+- Show less
+- Ask about this <element:ArrowUpRight></element:ArrowUpRight>
+- Skills
+- Skills
+- Ongoing
+- Skills
+- Experience
+- Projects
+- Education
+- Certifications
+- Awards
+- Experience
+- Projects
+- Education
+- Certifications
+- Awards
+- Show {more} more
+- Show less
+
+### components/twin/public/TwinChatPage.tsx
+- Suggested <element:ChevronDown></element:ChevronDown>
+- More suggestions
+- Start a conversation
+- Hey, I'm {firstName}'s Twinny. Ask me about my work, what I've built and what I want next.
+- Send
+- Stop
+- Suggested <element:ChevronDown></element:ChevronDown>
+- More suggestions
+- Loading your conversation…
+- Start a conversation
+- Hey, I'm {firstName}'s Twinny. Ask me about my work, what I've built and what I want next.
+- Start a conversation
+- Hey, I'm {firstName}'s Twinny. Ask me about my work, what I've built and what I want next.
+- Send
+- Stop
+- Send
+- Stop
+
+### components/twin/public/TwinProfilePage.tsx
+- About
+- <element:span></element:span> Twinny is live
+- Ask {firstName}'s Twinny
+- An AI twin that answers using only what {firstName} shared.
+- About
+- About
+
+### components/twin/public/TwinPublicPage.tsx
+- Ask me about: <function:topics.map/>
+- Ask me about
+- Ask me about
+- Hi, I'm {firstName}'s AI twin. Ask me about my work, what I've built and what I want next.
+- Ask me about
+- Follow {firstName} for more…
+- Read more
+- Show less
+- <element:Sparkles></element:Sparkles>{firstName}'s AI twin
+- Hi, I'm {firstName}'s Twinny. Ask me about my work, what I've built and what I want next.
+- Try asking
+- Follow {firstName} for more…
+- <element:Sparkles></element:Sparkles>{firstName}'s AI twin
+- Hi, I'm {firstName}'s Twinny. Ask me about my work, what I've built and what I want next.
+- Try asking
+- Follow {firstName} for more…
+
+### components/twin/public/TwinUnavailable.tsx
+- This Twinny couldn't load right now
+- Please try again in a moment.
+- Try again
+
+### components/twin/public/shared.tsx
+- <element:LogIn></element:LogIn> Sign in
+- Create your twin
+- Create yours
+- <element:Sparkles></element:Sparkles> What is Twinny?
+- <element:LogIn></element:LogIn> Sign in
+- Create your Twinny
+- Create yours
+- An AI twin. It answers only from what {firstName} shared.<expression/>
+- <element:Sparkles></element:Sparkles> What is Twinny?
+- <element:Check></element:Check> Link copied
+- <element:LogIn></element:LogIn> Sign in
+- Create your Twinny
+- Create yours
+- Twinny is an AI. It answers only from what {firstName} shared.<expression/>
+- <element:Sparkles></element:Sparkles> What is Twinny?
+- <element:LogIn></element:LogIn> Sign in
+- Create your Twinny
+- Create yours
+- © <function:Date.getFullYear/> <expression/><expression/><expression/>
+- <element:Check></element:Check> Link copied
+- Twinny is an AI. It answers only from what {firstName} shared.
+- By chatting you agree to the <element:a>Privacy Policy</element:a>.
+- By chatting you agree to the <element:a>Terms</element:a>.
+- By chatting you agree to the <element:a>Terms</element:a> and <element:a>Privacy Policy</element:a>.
+- Ask
+- Ask
+- Twinny is an AI. It answers only from what {firstName} shared.
+- By chatting you agree to the <element:a>Privacy Policy</element:a>.
+- By chatting you agree to the <element:a>Terms</element:a>.
+- By chatting you agree to the <element:a>Terms</element:a> and <element:a>Privacy Policy</element:a>.
+- See {firstName}'s full profile<element:ArrowRight></element:ArrowRight>
+- © <function:Date.getFullYear/> <expression/><expression/><expression/>
+- Share
+- <element:Check></element:Check> Link copied
+- Ask
+- Ask
+- Share
+- <element:Check></element:Check> Link copied
+- See {firstName}'s full profile<element:ArrowRight></element:ArrowRight>
+- © <function:Date.getFullYear/> <expression/>
+- Terms
+- Privacy
+- © <function:Date.getFullYear/> <expression/>
+- Terms
+- Privacy
+- Ask
+- Ask
+- See {firstName}'s full profile<element:ArrowRight></element:ArrowRight>
+- © <function:Date.getFullYear/> <expression/>
+- Terms
+- Privacy
+- Ask
+- Ask
+- See {firstName}'s full profile<element:ArrowRight></element:ArrowRight>
+- Ask
+- Ask
+
+### components/twin/story/StoryCard.tsx
+- Close
+
+### components/twin/story/StoryDialog.tsx
+- Tell your story
+- Tell your story
+- Tell your story
+- Tell your story
+
+### components/twin/story/StoryExample.tsx
+- I built an NLP-based document summarizer for large text and PDF files.
+- From resume
+- Our legal team spent two hours on every 80-page contract. I split each file into chunks, summarized them, then combined the summaries. Review dropped to about 15 minutes, and the team uses it every day.
+- From a story
+- How did you build the document summarizer?
+- <element:BriefcaseBusiness></element:BriefcaseBusiness> From your resume only
+- “I built an NLP-based document summarizer for large text and PDF files.”
+- <element:MessagesSquare></element:MessagesSquare> After a story
+- “Our legal team spent two hours on every 80-page contract. I split each file into chunks, summarized them, then combined the summaries. Review dropped to about 15 minutes, and the team uses it every day.”
+- I built an NLP-based document summarizer for large text and PDF files.
+- From resume
+- Our legal team spent two hours on every 80-page contract. I split each file into chunks, summarized them, then combined the summaries. Review dropped to about 15 minutes, and the team uses it every day.
+- From a story
+- Compare answers
+- With a story
+- Resume only
+- Recruiter
+- How did you build the document summarizer?
+- J
+- Jessica's Twinny
+- Compare answers
+- With a story
+- Resume only
+- J
+- Jessica's Twinny
+- Online · answers any time
+- <element:BriefcaseBusiness></element:BriefcaseBusiness> Recruiter
+- How did you build the document summarizer?
+- J
+- Jessica's Twinny
+
+### components/twin/story/StoryFlow.tsx
+- Situation
+- What I did
+- Result
+- Hard moment
+- Moving on
+- What's next
+- Why
+- Result
+- How I work
+- Back to Twinny
+- Choosing what a recruiter would ask
+- Saving your story
+- Twinny knows your story
+- It can answer recruiters with what you told it. Questions you skipped wait under To answer.
+- Back to Twinny
+- How I started
+- Turning point
+- What ties it together
+- What's next
+- <element:span><element:Check></element:Check></element:span> Saved
+- Back to Twinny
+- Add another story
+- Try asking it
+- Your story
+- Your story · {name}
+- Your career story
+- Twinny didn't pick out anything it can repeat this time. Answers that say what you did and what changed teach it the most.
+- This is how Twinny will tell it to recruiters, in your words.
+- Part <expression/>
+- Only you see this
+- Something off? Edit it under Knowledge → Stories.
+- Stories
+- Start my story
+- Not now
+- Show what your resume can't say
+- A story is a short guided chat about one piece of your work. Twinny learns how you'd tell it, then tells it to recruiters in your words.
+- The same question, before and after a story
+- <element:span><element:Check></element:Check></element:span> Saved
+- Back to Twinny
+- Add another story
+- Try asking it
+- Only you see this
+- Something off? Edit it under Knowledge → Stories.
+- Leave this answer?
+- Leave without sending this answer?
+- Keep writing
+- Leave
+- Leave this answer?
+- Leave without sending this answer?
+- Keep writing
+- Leave
+- Planning your story
+- Saving your story
+- Planning your story
+- A few questions about one piece of work: what it was, what you did, and what came of it. This takes a few seconds.
+- Saving your story
+- Saving your story
+- Adding what you said to Twinny.
+- Leave this answer?
+- Leave without sending this answer?
+- Keep writing
+- Leave
+- Planning your story
+- Saving your story
+
+### components/twin/story/StoryIntro.tsx
+- Pick a role or project
+- Start with your latest role, or your career story.
+- Answer a few questions
+- What it was, what you did, and what changed.
+- See what Twinny learned
+- Edit or remove any of it from Knowledge.
+- Start my story
+- Close
+- Show what your resume <element:span>can't say</element:span>
+- About 5 minutes
+- A short guided chat about one piece of your work. Twinny learns how you'd tell it, then tells recruiters in your words.
+- <element:span></element:span> Stories
+- Show what your resume <element:span>can't say</element:span>
+- About 5 minutes
+- A short guided chat about one piece of your work. Twinny learns how you'd tell it, then tells recruiters in your words.
+- See the difference
+- The same question, before and after a story

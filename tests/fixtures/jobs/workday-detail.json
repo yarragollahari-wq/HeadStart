@@ -1,0 +1,40 @@
+{
+ "jobPostingInfo": {
+  "id": "13bb62e7e55410067dffed2b53bf0000",
+  "title": "Senior System Software Engineer - Integration and Analytics",
+  "jobDescription": "<p>NVIDIA seeks a senior, hands-on system software engineer with customer-facing experience collaborating directly with PC hardware manufacturers.   This role will develop the platform foundation of next-generation Arm-based Windows systems.   You will own critical platform integration decisions and serve as a technical partner to PC OEM engineering teams, bringing new platforms from early enablement to production readiness. Your work will connect firmware and Windows engineering, automated qualification, and deployment, using telemetry, data analytics, and AI-assisted diagnostics to improve reliability and accelerate engineering decisions.</p><br /><p><b>What you\u2019ll be doing:</b></p><ul><li style=\"color:#1d1c1d !important\"><span style=\"color:#1d1c1d\">Build CI/CD pipelines, integration automation, and quality gates across Windows platforms.</span></li><li style=\"color:#1d1c1d !important\"><span style=\"color:#1d1c1d\">Lead technical co-engineering with PC OEMs and internal engineering teams to define integration requirements, enable self-host, support QA validation, and drive debugging through verified resolution.</span></li><li style=\"color:#1d1c1d !important\"><span style=\"color:#1d1c1d\">Automate platform onboarding, staged deployment, configuration tracking, health monitoring, and recovery.</span></li><li style=\"color:#1d1c1d !important\"><span style=\"color:#1d1c1d\">Develop telemetry based diagnostics to separate product regressions from infrastructure or test failures. Translate findings into verified fixes and regression coverage.</span></li><li style=\"color:#1d1c1d !important\"><span style=\"color:#1d1c1d\">Support UEFI integration with component owners, focusing on validation across boot, ACPI, power transitions, updates, and recovery.</span></li><li style=\"color:#1d1c1d !important\"><span style=\"color:#1d1c1d\">Build AI-assisted workflows for automated regression detection, issue reproduction, and bug-fix validation, using platform health metrics to measure reliability and time to resolution.</span></li></ul><br /><p><b>What we need to see:</b></p><ul><li>BS or MS in Computer Engineering, Computer Science, or a related field, or equivalent experience, with 5&#43; years of relevant firmware or system software development experience.</li><li>Deep hands-on expertise in UEFI integration and debugging, including EDK II, with a strong understanding of ACPI, Windows internals, and firmware/driver interactions.</li><li>Strong C/C&#43;&#43; skills and proficiency in Python or PowerShell, with experience building CI pipelines and hardware-based validation for Arm-based platforms.</li><li>Consistent history of analyzing crash dumps, system logs, and telemetry to isolate failures across system layers and measure engineering outcomes.  </li><li>Proven experience owning complex platform work in customer-facing engagements involving PC OEM clients or firmware partners, leading technical decisions across teams while remaining hands-on.  </li></ul><br /><p><b>Ways to stand out from the crowd:</b></p><ul><li>Deep systems expertise and hands-on experience shipping Windows on Arm PCs, with strengths in Windows internals, driver integration, performance, or power management.</li><li>A track record of building shared automation and diagnostic tools that improve platform reliability, accelerate PC OEM enablement, or shorten root-cause analysis.</li><li>Hands-on experience applying AI or machine learning to log analysis, failure clustering, or evidence retrieval, with measurable improvements in accuracy and engineering efficiency. </li></ul><br /><p>With competitive salaries and a generous benefits package, NVIDIA is widely considered to be one of the most desirable employers in the world. We have some of the most brilliant and talented people in the world working for us. If you are creative, autonomous and love a challenge, we want to hear from you. We are an equal opportunity employer and value diversity at our company. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status.</p><p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p>",
+  "location": "Taiwan, Taipei",
+  "additionalLocations": [
+   "Taiwan, Hsinchu",
+   "Taiwan, Remote"
+  ],
+  "postedOn": "Posted Today",
+  "startDate": "2026-11-25",
+  "timeType": "Full time",
+  "jobReqId": "JR2028379",
+  "jobPostingId": "Senior-System-Software-Engineer---Integration-and-Analytics_JR2028379",
+  "jobPostingSiteId": "NVIDIAExternalCareerSite",
+  "country": {
+   "descriptor": "Taiwan",
+   "id": "a4e08b475d6a4176853c9d1cb9854e02"
+  },
+  "canApply": true,
+  "posted": true,
+  "includeResumeParsing": true,
+  "jobRequisitionLocation": {
+   "descriptor": "Taiwan, Taipei",
+   "country": {
+    "descriptor": "Taiwan",
+    "id": "a4e08b475d6a4176853c9d1cb9854e02",
+    "alpha2Code": "TW"
+   }
+  },
+  "externalUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Senior-System-Software-Engineer---Integration-and-Analytics_JR2028379",
+  "questionnaireId": "2f2764b3a82910064296831695150000"
+ },
+ "hiringOrganization": {
+  "name": "TW07 NVIDIA Singapore Development PTE. Ltd. Taiwan Branch",
+  "url": ""
+ },
+ "userAuthenticated": false
+}

@@ -1,0 +1,11 @@
+[project]
+name = "headstart-browser-agent"
+version = "0.1.0"
+description = "Auto-Apply browser worker: drives the employer's form with browser-use"
+requires-python = ">=3.11,<3.14"
+# Pinned to the 0.13 line on purpose. 1.x lets the model write Python that runs as the server's user; 0.13 only has a
+# fixed list of browser actions, which we narrow further in agent.py.
+dependencies = ["browser-use==0.13.14"]
+
+[tool.uv]
+package = false

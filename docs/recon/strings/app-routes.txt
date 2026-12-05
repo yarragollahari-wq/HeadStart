@@ -1,0 +1,298 @@
+
+### libs/lingo.tsx
+- Language selection menu
+- {option.nativeName} (<function:option.code.toUpperCase/>)
+
+### [locale]/cover-letter-builder/[coverLetterId]/page.tsx
+- Edit Template
+- Download
+- Get Unlimited ATS Friendly Downloads with Pro
+- <element:Image></element:Image> Upgrade
+- premium
+
+### [locale]/cover-letter-builder/layout.tsx
+- Cover Letter Builder
+
+### [locale]/dashboard/[tab]/page.tsx
+- Subscription details
+- Plan Type
+- Start Date
+- Plan Began on
+- End Date
+- Plan Ends on
+- Status
+- Current Subscription Status
+- Cancel Subscription
+- Delete Account
+- We're sorry to see you leave. Please confirm your registered email below to delete your account.
+- Email
+- Delete My Account
+- Subscription details
+- Plan Type
+- Start Date
+- Plan Began on
+- End Date
+- Plan Ends on
+- Status
+- Current Subscription Status
+- Cancel Subscription
+- Delete Account
+- We're sorry to see you leave. Please confirm your registered email below to delete your account.
+- Email
+- Delete My Account
+- Subscription details
+- Plan Type
+- Start Date
+- Plan Began on
+- End Date
+- Plan Ends on
+- Status
+- Current Subscription Status
+- Cancel Subscription
+- Delete Account
+- We're sorry to see you leave. Please confirm your registered email below to delete your account.
+- Email
+- Delete My Account
+- Subscription details
+- Plan Type
+- Start Date
+- Plan Began on
+- End Date
+- Plan Ends on
+- Status
+- Current Subscription Status
+- Cancel Subscription
+- Delete Account
+- We're sorry to see you leave. Please confirm your registered email below to delete your account.
+- Email
+- Delete My Account
+- Subscription details
+- Plan Type
+- Start Date
+- Plan Began on
+- End Date
+- Plan Ends on
+- Status
+- Current Subscription Status
+- Cancel Subscription
+- Subscription details
+- We're sorry to see you leave. Please confirm your registered email below to delete your account.
+- Plan Type
+- Start Date
+- Plan Began on
+- End Date
+- Plan Ends on
+- Status
+- Current Subscription Status
+- Cancel Subscription
+- Email
+- Delete My Account
+- Delete Account
+- We're sorry to see you leave. Please confirm your registered email below to delete your account.
+- Email
+- Delete My Account
+- Subscription details
+- Plan Type
+- Start Date
+- Plan Began on
+- End Date
+- Plan Ends on
+- Status
+- Current Subscription Status
+- Cancel Subscription
+- Delete Account
+- We're sorry to see you leave. Please confirm your registered email below to delete your account.
+- Email
+- Delete My Account
+
+### [locale]/dashboard/autopilot/activity/page.tsx
+- Activity
+- Everything autopilot has done, newest first, each row with its reason.
+- Activity
+- Everything autopilot has done, newest first, each row with its reason.
+- Back to matches
+
+### [locale]/dashboard/autopilot/lanes/[laneId]/page.tsx
+- Lane
+- Lane
+- Back to matches
+
+### [locale]/dashboard/autopilot/setup/page.tsx
+- Set up a lane
+- Three choices, then a real preview — the exact jobs this lane would include.
+- Set up a lane
+- Three choices, then a real preview — the exact jobs this lane would include.
+- Back to matches
+
+### [locale]/dashboard/page.tsx
+- Close
+- Close
+- Close
+- Close
+
+### [locale]/dashboard/twinny/page.tsx
+- This page couldn't load
+- Check your connection and try again.
+- Try again
+- This page couldn't load
+- Check your connection and try again.
+- Try again
+- Train your twin
+- Teach it what it should know and how it should answer, then share its link.
+- This page couldn't load
+- Check your connection and try again.
+- Try again
+- Train Twinny
+- Teach it what it should know and how it should answer, then share its link.
+
+### [locale]/job-details/[jobId]/page.tsx
+- Saved
+- Applied
+- Interviewing
+- Negotiating
+- Offer Accepted
+- Saved
+- Applied
+- Interviewing
+- Negotiating
+- Offer Accepted
+- Back
+- Try Again
+- Back
+- Details
+- Interviews
+- Email templates
+- Contacts
+- Fetching Job details
+- Back
+- Try Again
+- Back
+- Details
+- Interviews
+- Email templates
+- Contacts
+- Fetching Job details
+
+### [locale]/resignation-letter-builder/[resignationLetterId]/page.tsx
+- Change template
+- Download
+- Get Unlimited ATS Friendly Downloads with Pro
+- <element:Image></element:Image> Upgrade
+- premium
+
+### [locale]/resume-builder/[resumeId]/page.jsx
+- Download Resume
+- Resume Title
+- Download
+- Share Resume
+- Create a shareable link to easily send your resume:
+- Create Link
+- Share Resume
+- Your resume link is ready! Share it now
+- Open Link
+- Edit Template
+- Download
+- Get Unlimited ATS Friendly Downloads with Pro
+- <element:Image></element:Image> Upgrade
+- premium
+- Download
+- Share
+- More
+- Undo
+- Redo
+- Download Resume
+- Resume Title
+- Download
+- Share Resume
+- Create a shareable link to easily send your resume:
+- Create Link
+- Share Resume
+- Your resume link is ready! Share it now
+- Open Link
+- Edit Template
+- Download
+- Get Unlimited ATS Friendly Downloads with Pro
+- <element:Image></element:Image> Upgrade
+- premium
+- Download
+- Share
+- More
+- Undo
+- Redo
+- Download Resume
+- Resume Title
+- Download
+- Share Resume
+- Create a shareable link to easily send your resume:
+- Create Link
+- Share Resume
+- Your resume link is ready! Share it now
+- Open Link
+- Edit Template
+- Download
+- Get Unlimited ATS Friendly Downloads with Pro
+- <element:Image></element:Image> Upgrade
+- premium
+- Download
+- Share
+- More
+- Undo
+- Redo
+- Download Resume
+- Resume Title
+- Download
+- Share Resume
+- Create a shareable link to easily send your resume:
+- Create Link
+- Share Resume
+- Your resume link is ready! Share it now
+- Open Link
+- Edit Template
+- Download
+- Get Unlimited ATS Friendly Downloads with Pro
+- <element:Image></element:Image> Upgrade
+- premium
+- Download
+- Share
+- More
+- Undo
+- Redo
+- Download Resume
+- Resume Title
+- Download
+- Share Resume
+- Create a shareable link to easily send your resume:
+- Create Link
+- Share Resume
+- Your resume link is ready! Share it now
+- Open Link
+- Edit Template
+- Download
+- Get Unlimited ATS Friendly Downloads with Pro
+- <element:Image></element:Image> Upgrade
+- premium
+- Download
+- Share
+- More
+- Undo
+- Redo
+- Download Resume
+- Resume Title
+- Download
+- Share Resume
+- Create a shareable link to easily send your resume:
+- Create Link
+- Share Resume
+- Your resume link is ready! Share it now
+- Open Link
+- Edit Template
+- Download
+- Download
+- Share
+- More
+- Undo
+- Redo
+
+### [locale]/resume-builder/layout.jsx
+- ATS score features work best in English. Some checks may not work for other languages. Full language support coming soon!
+- Resume Builder

@@ -1,0 +1,38 @@
+
+### components/dashboard/contacts/display/ContactCard.tsx
+- Email not added yet
+- Phone not added yet
+
+### components/dashboard/contacts/display/DashboardContacts.tsx
+- LinkedIn Profile
+- Add new contact
+- <element:svg><element:path></element:path></element:svg> Add first contact
+- No contact added yet
+- Add your contact for better communcation
+- Fetching your contacts...
+
+### components/dashboard/contacts/flow-pop-screens/ContactsPopScreenFirst.tsx
+- Add new contact
+- Edit contact
+- Contact Name
+- Enter contact name
+- Cancel
+- Delete Contact
+- Save
+- Update Changes
+- Phone 
+- +1
+- Enter phone number
+- Email
+- Enter email address
+- Position
+- Choose or type position
+- No matches found - you can type a custom position
+- Notes
+- Add any additional notes about this contact
+
+### components/dashboard/contacts/flow-pop-screens/ContactsPopScreenSecond.tsx
+- Are you sure want to delete the contact?
+- No
+- Yes
+- Deleting contact...

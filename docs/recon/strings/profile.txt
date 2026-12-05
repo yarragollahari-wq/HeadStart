@@ -1,0 +1,325 @@
+
+### components/dashboard/profile/ProfileActionsPanel.tsx
+- Upload & Refill Profile
+- Clear Profile
+- Build your Resume
+- New Section
+- Add New Sections
+- Cancel
+- Add Sections
+- Clear Profile
+- Upload & Refill Profile
+- Clear Profile
+- Build your Resume
+- New Section
+- Add New Sections
+- Cancel
+- Add Sections
+- Clear Profile
+- Update from resume
+- More profile actions
+- More
+- More profile actions
+- <element:LuFileText></element:LuFileText> Build your resume
+- <element:LuPlus></element:LuPlus> New section
+- <element:LuTrash2></element:LuTrash2> Clear profile
+- Clear Profile
+- Add New Sections
+- Cancel
+- Add Sections
+
+### components/dashboard/profile/ProfileEditDrawer.tsx
+- Close
+
+### components/dashboard/profile/ProfileExtraFieldsManager.tsx
+- Add more fields(DOB, Nationality etc)
+
+### components/dashboard/profile/ProfileSectionView.tsx
+- Nothing added yet.
+- <element:LuPlus></element:LuPlus> Add details
+- Nothing added yet.
+- <element:LuPlus></element:LuPlus> Add details
+- Add your name
+- <element:FaLinkedin></element:FaLinkedin> LinkedIn
+- <element:LuGlobe></element:LuGlobe> Website
+- Add your details
+- Edit profile
+- Add your details
+- Edit profile
+- <element:LuPencil></element:LuPencil> Edit
+
+### components/dashboard/profile/ProfileSidebar.tsx
+- Open main menu
+- Close menu
+- Go to Dashboard
+- Upload & Refill Profile
+- Clear Profile
+- Build your Resume
+- New Section
+- Clear Profile
+- New Section
+- Go to Dashboard
+- Upload & Refill Profile
+- Clear Profile
+- Build your Resume
+- Add New Sections
+- Cancel
+- Add Sections
+
+### components/dashboard/profile/ProfileSubSection.tsx
+- Category (Programming, Web etc)
+- Save
+- Remove
+- Remove
+- Drag to reorder
+- Category (Programming, Web etc)
+- Save
+- Remove
+- Remove
+
+### components/dashboard/profile/ProfileTabsHeader.tsx
+- Profile sections
+- Profile sections
+- Profile sections
+
+### components/dashboard/profile/SimpleSelection.tsx
+- Add Category
+- Previous
+- Save
+- Build Resume
+- Save & Next
+- Previous
+- Save
+- Build Resume
+- Save & Next
+- Add Category
+- Add Category
+- Previous
+- Save
+- Build Resume
+- Save & Next
+- Previous
+- Save
+- Build Resume
+- Save & Next
+- Previous
+- Save
+- Build Resume
+- Save & Next
+- Previous
+- Save
+- Build Resume
+- Save & Next
+- ✕
+- Skill (Python, Java, etc.)
+- Save
+- Add Skill
+- Present
+- Click to upload photo
+- Uploading...
+- profile picture
+- Edit
+- ✕
+- Skill (Python, Java, etc.)
+- Save
+- Add Skill
+- Present
+- Click to upload photo
+- Uploading...
+- profile picture
+- Edit
+
+### components/dashboard/profile/settings-components/DeleteAccountAdminModal.tsx
+- Confirm Account Deletion
+- You are about to delete the account <element:span>'{email}'</element:span>. Please confirm.
+- Cancel
+- Delete
+- Deleting account...
+
+### components/dashboard/profile/settings-components/General.tsx
+- My Account
+- user-profile
+- Profile Picture
+- Profile Picture
+- user-profile
+- Display name
+- Email address
+- Update Password
+
+### components/dashboard/profile/settings-components/Other.tsx
+- Delete Account
+- We're sorry to see you leave. Please confirm your registered email below to delete your account.
+- Email 
+- Delete My Account
+
+### components/dashboard/profile/settings-components/Referrals.tsx
+- Verified
+- Awaiting verification
+- Not eligible
+- Referrals
+- Friends who joined
+- {details.friends_joined} verified
+- No friends have joined yet. Share your referral link to get started.
+- Signup details aren't available yet. Your reward total is up to date.
+- Referrals aren't available for this account.
+- Couldn't load your referrals. <element:button>Try again</element:button>
+- Loading referrals
+
+### components/dashboard/profile/settings-components/Settings.tsx
+- General
+- Subscription
+- Others
+- Delete Account
+- DealFuel Admin
+- Settings
+- <element:ArrowLongLeftIcon></element:ArrowLongLeftIcon> Logout
+- <element:ArrowLongLeftIcon></element:ArrowLongLeftIcon> Logout
+
+### components/dashboard/profile/settings-components/SubscriptionDetails.tsx
+- Subscription
+- Plan:
+- Free
+- Amount:
+- 0.00 USD
+- Plan:
+- Billing:
+- Amount:
+- Lifetime
+- Not Active
+- <function:humanizeLabel/>:
+- To cancel your subscription, please reach out to us at
+- Cancel Subscription
+
+### components/dashboard/profile/settings-components/TwinnyEmails.tsx
+- New questions for you
+- When someone asks your Twinny something it can't answer. At most one email a day.
+- Emails off
+- Emails on
+- Twinny emails
+- Which emails Twinny may send you. Your Twinny itself is not affected.
+- New questions for you
+
+### components/dashboard/profile/twinny/TwinnyPending.tsx
+- Your Twinny is being built from your profile. This opens in about half a minute.
+- Loading your Twinny…
+- Twinny couldn't be built just now.
+- Try again
+- Add a role, project or school to your profile. Your Twinny is then built and published by itself, and this opens.
+
+### components/dashboard/profile/twinny/TwinnyRail.tsx
+- Not live
+- Offline
+- Live
+- Just published
+- Offline
+- Updating
+- Live
+- Just published
+- Publishing
+- Building
+- Chats
+- Facts known
+- Unanswered
+- Your Twinny
+- What's Twinny?
+- Manage Twinny <element:LuArrowRight></element:LuArrowRight>
+- Open public page
+- Open public page
+- Your Twinny
+- Your AI clone, built from this profile.
+- Add a role, project or school on the left. Your Twinny is then built and goes live by itself.
+- <element:LuLoaderCircle></element:LuLoaderCircle> Learning from your profile. About half a minute.
+- <element:LuLoaderCircle></element:LuLoaderCircle> Updating from your latest profile changes.
+- Try again
+- Try asking
+- Only you can see it until you publish it.
+- Publish
+- Publishing…
+- Try again
+- Ask your Twinny anything…
+- Try asking
+- Only you can see it until you publish it.
+- Publish
+- Publishing…
+- Ask your Twinny anything…
+- Couldn't answer yet
+- Answer
+- Not live
+- Offline
+- Live
+- Just published
+- Updating
+- Publishing
+- Building
+- Chats
+- Facts known
+- Unanswered
+- Your Twinny
+- What's Twinny?
+- Manage Twinny <element:LuArrowRight></element:LuArrowRight>
+- Open public page
+- Open public page
+- Your Twinny
+- Your AI clone, built from this profile.
+- Add a role, project or school on the left. Your Twinny is then built and goes live by itself.
+- <element:LuLoaderCircle></element:LuLoaderCircle> Learning from your profile. About half a minute.
+- <element:LuLoaderCircle></element:LuLoaderCircle> Updating from your latest profile changes.
+- Try again
+- Try asking
+- Only you can see it until you publish it.
+- Publish
+- Publishing…
+- Ask your Twinny anything…
+- Couldn't answer yet
+- Answer
+
+### components/dashboard/profile/twinny/TwinnyStatusCard.tsx
+- Not live
+- Offline
+- Only you can see it until you publish it again.
+- Publish again
+- Publishing…
+- Live
+- Just published
+- Copy link
+- Open page <element:LuArrowUpRight></element:LuArrowUpRight>
+- Unpublish
+- Unpublishing…
+- Publishing
+- Building
+- Built from your profile. About half a minute.
+- Goes live by itself once your profile has a role, project or school.
+- Not live
+- Try again
+- Twinny
+
+### components/dashboard/profile/twinny/TwinnyTools.tsx
+- Add a role, project or school to your profile, and your Twinny is built and published by itself.
+- Got it
+- Add a role, project or school to your profile, and your Twinny is built and published by itself.
+- Got it
+- Go to Twinny <element:ArrowRight></element:ArrowRight>
+
+### components/dashboard/profile/twinny/TwinnyView.tsx
+- Knowledge
+- Customize
+- Hiring details
+- Conversations
+- Twinny
+- Conversations
+- Chats people have with Twinny on its page, newest first.
+- {twin.counts.conversations} chats people had with Twinny on its page, newest first.
+- 1 chat people had with Twinny on its page, newest first.
+- Twinny is offline
+- Couldn't take it offline. Try again.
+
+### components/dashboard/profile/twinny/sections.tsx
+- Knowledge for your Twinny
+- Customize your Twinny
+- Hiring details
+- Hiring details
+- ·
+- Profile
+- Twinny
+- Profile or Twinny
+- What's Twinny?

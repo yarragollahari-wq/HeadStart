@@ -1,0 +1,101 @@
+
+### components/common/PaidInfoPopup.tsx
+- Supercharge your content using AI ✨
+- Your credits are about to run out. Upgrade to Pro for unlimited access ⚡
+- 😔 Oops! You are out of your free credits.
+- premium
+- <expression/>/<expression/> left
+- <element:Image></element:Image> Upgrade
+- premium
+- ({creditsCost} credits)
+- <element:Image></element:Image> Upgrade
+- premium
+
+### components/common/ProgressSteps.tsx
+- START RESUME
+- START
+- JOB DETAILS
+- JOB
+- TEMPLATES
+- TEMPLATES
+
+### components/common/ProgressStepsCoverLetter.tsx
+- TEMPLATES
+- RESUME SELECTION
+- JOB DESCRIPTION
+- TEMPLATES
+- JD
+- RESUME
+
+### components/common/ReferralDownloadOption.tsx
+- Loading...
+- Get Unlimited ATS Friendly Downloads with Pro
+- <element:Image></element:Image> Upgrade
+- Continue to download
+- <element:span></element:span>or<element:span></element:span>
+- Referral rewards couldn't load. <element:button>Try again</element:button>
+
+### components/common/ReferralRewardCard.tsx
+- View referrals
+- Refer {needed} friends
+- Your Premium week is ready
+- Get {days} days of Premium
+- Activate your {days} days of Premium
+- {progress}/{needed}
+- Your referral link
+- Activate {days} days of Premium
+- Activating...
+- How referrals work
+- View referrals
+- Invite friends, enjoy Premium
+- Your Premium week is ready
+- Your Premium week is active
+- Progress toward your next Premium week
+- {progress}/{needed}
+- Your next Premium week
+- <expression/> more <expression/> to unlock {days} days of Premium
+- Refer {needed} friends and unlock {days} days of Premium.
+- Premium until <function:Date.toLocaleDateString/>. Keep inviting friends for your next week.
+- {weeks} <expression/> saved. Activate your next week after your current membership ends.
+- Activate {days} days of Premium
+- Activating...
+- Your referral link
+
+### components/common/ReferralRulesDialog.tsx
+- Share your link
+- Send it to friends who are new to ResumeUp.
+- They join
+- They sign up through your link, verify their email and sign in.
+- Activate Premium
+- Every {needed} friends unlock {days} days. Activate it in Account settings, Referrals.
+- You get <element:strong>{days} days of Premium</element:strong> for every {needed} friends who join.
+- Premium starts when you activate it. Extra referrals are saved for later.
+- Your friend gets a free ResumeUp account.
+- Your own other emails, including Gmail dots or +tags.
+- Disposable or temporary email addresses.
+- The same friend twice. Each friend counts once.
+- Refer & Earn
+- How referrals <element:em>work</element:em>
+- Invite friends who are new to ResumeUp. Every {needed} who join get you {days} days of Premium.
+- Rewards
+- Doesn’t count
+- Close
+
+### components/common/StripePricingCards.tsx
+- Sign in to purchase
+- Upgrade to Lifetime Plan
+- Upgrade to Monthly Plan
+- Upgrade to Yearly Plan
+- you'll get access to all the features—no need to worry, we've got everything covered 😉
+- You're an Admin
+- You are logged in as an admin and already have full access to all features.
+- If you need to manage your subscription, please contact support.
+- Contact your Admin
+- As a member of your organization, you need admin approval to upgrade to Pro.
+- Please contact your administrator to process the payment and upgrade your account to access Pro features.
+
+### components/common/UpgradePlanCards.tsx
+- Your plan now:
+- Upgrade to {plan.name}
+- Opening the payment page…
+- You pay the full price of the new plan today. Your current plan ends at once, with no refund for the days left on it, and the new plan starts with a fresh month.

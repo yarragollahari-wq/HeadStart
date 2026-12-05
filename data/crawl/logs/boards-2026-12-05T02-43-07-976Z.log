@@ -1,0 +1,77 @@
+2026-12-05 08:13:08 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-12-05 08:13:08 [scrapy.utils.log] INFO: Scrapy 2.20.0 started (bot: hs_crawler)
+2026-12-05 08:13:08 [scrapy.utils.log] INFO: Versions:
+{'lxml': '6.2.1',
+ 'libxml2': '2.14.6',
+ 'cssselect': '1.6.0',
+ 'parsel': '1.12.1',
+ 'w3lib': '2.6.0',
+ 'Twisted': '26.10.0',
+ 'Python': '3.12.13 (main, Mar 25 2026, 03:16:06) [Clang 22.1.1 ]',
+ 'pyOpenSSL': '26.5.1 (OpenSSL 4.1.1 1 Dec 2026)',
+ 'cryptography': '51.0.0',
+ 'Platform': 'macOS-27.2.1-arm64-arm-64bit'}
+2026-12-05 08:13:09 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.logcount.LogCount',
+ 'scrapy.extensions.memusage.MemoryUsage',
+ 'scrapy.extensions.logstats.LogStats',
+ 'scrapy.extensions.throttle.AutoThrottle',
+ 'scrapy.extensions.event_loop_lag.EventLoopLagMonitor']
+2026-12-05 08:13:09 [scrapy.crawler] INFO: Overridden settings:
+{'AUTOTHROTTLE_ENABLED': True,
+ 'AUTOTHROTTLE_MAX_DELAY': 30,
+ 'AUTOTHROTTLE_START_DELAY': 0.5,
+ 'AUTOTHROTTLE_TARGET_CONCURRENCY': 2.0,
+ 'BOT_NAME': 'hs_crawler',
+ 'CONCURRENT_REQUESTS': 48,
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 2,
+ 'COOKIES_ENABLED': False,
+ 'DOWNLOAD_DELAY': 0.25,
+ 'DOWNLOAD_MAXSIZE': 83886080,
+ 'DOWNLOAD_TIMEOUT': 45,
+ 'DOWNLOAD_WARNSIZE': 41943040,
+ 'LOGSTATS_INTERVAL': 30,
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'hs_crawler.spiders',
+ 'REACTOR_THREADPOOL_MAXSIZE': 20,
+ 'REDIRECT_MAX_TIMES': 3,
+ 'REMOTE_CONTROL_ENABLED': False,
+ 'RETRY_HTTP_CODES': [500, 502, 503, 504, 520, 521, 522, 524, 408],
+ 'SPIDER_MODULES': ['hs_crawler.spiders'],
+ 'TELNETCONSOLE_ENABLED': False,
+ 'USER_AGENT': 'HeadstartBot/1.0'}
+2026-12-05 08:13:09 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.uriuserinfo.UriUserInfoMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-12-05 08:13:09 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware',
+ 'scrapy.spidermiddlewares.metacopy.MetaCopyDetectionMiddleware']
+2026-12-05 08:13:09 [scrapy.middleware] INFO: Enabled item pipelines:
+['hs_crawler.pipelines.JsonLinesPipeline']
+2026-12-05 08:13:09 [scrapy.core.engine] INFO: Spider opened
+2026-12-05 08:13:09 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-12-05 08:13:21 [scrapy.core.downloader] INFO: Pausing request processing: the active response size (5022485 B) has reached RESPONSE_MAX_ACTIVE_SIZE (5000000 B). See https://docs.scrapy.org/en/latest/topics/settings.html#response-max-active-size and the request_backout_seconds/response_max_active_size stat. This message is only logged once.
+2026-12-05 08:13:39 [scrapy.extensions.logstats] INFO: Crawled 73 pages (at 146 pages/min), scraped 25 items (at 50 items/min)
+2026-12-05 08:14:04 [scrapy.core.downloader] WARNING: Letting a request through RESPONSE_MAX_ACTIVE_SIZE: responses, e.g. <200 https://api.smartrecruiters.com/v1/companies/GroupementMousquetaires3/postings?limit=100&offset=0>, <200 https://api.smartrecruiters.com/v1/companies/AceliAfrica/postings?limit=100&offset=0>, <200 https://api.smartrecruiters.com/v1/companies/Trigo/postings?limit=100&offset=0> (+45 more), have used 6414334 B for at least 5 seconds with no request being downloaded, and garbage collection did not release them. If your code keeps responses, e.g. in the meta or cb_kwargs of scheduled requests, release them. See https://docs.scrapy.org/en/latest/topics/settings.html#response-max-active-size and the response_max_active_size/bypass_count stat. This message is only logged once.
+2026-12-05 08:14:09 [scrapy.extensions.logstats] INFO: Crawled 75 pages (at 4 pages/min), scraped 27 items (at 4 items/min)
+2026-12-05 08:14:39 [scrapy.extensions.logstats] INFO: Crawled 76 pages (at 2 pages/min), scraped 28 items (at 2 items/min)
+2026-12-05 08:15:09 [scrapy.extensions.logstats] INFO: Crawled 77 pages (at 2 pages/min), scraped 29 items (at 2 items/min)
+2026-12-05 08:15:39 [scrapy.extensions.logstats] INFO: Crawled 79 pages (at 4 pages/min), scraped 31 items (at 4 items/min)
+2026-12-05 08:16:09 [scrapy.extensions.logstats] INFO: Crawled 80 pages (at 2 pages/min), scraped 32 items (at 2 items/min)
+2026-12-05 08:16:39 [scrapy.extensions.logstats] INFO: Crawled 82 pages (at 4 pages/min), scraped 34 items (at 4 items/min)

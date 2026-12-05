@@ -1,0 +1,165 @@
+2026-12-03 23:25:17 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-12-03 23:25:17 [scrapy.utils.log] INFO: Scrapy 2.20.0 started (bot: hs_crawler)
+2026-12-03 23:25:17 [scrapy.utils.log] INFO: Versions:
+{'lxml': '6.2.1',
+ 'libxml2': '2.14.6',
+ 'cssselect': '1.6.0',
+ 'parsel': '1.12.1',
+ 'w3lib': '2.6.0',
+ 'Twisted': '26.10.0',
+ 'Python': '3.12.13 (main, Mar 25 2026, 03:16:06) [Clang 22.1.1 ]',
+ 'pyOpenSSL': '26.5.1 (OpenSSL 4.1.1 1 Dec 2026)',
+ 'cryptography': '51.0.0',
+ 'Platform': 'macOS-26.3.1-arm64-arm-64bit'}
+2026-12-03 23:25:17 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.logcount.LogCount',
+ 'scrapy.extensions.memusage.MemoryUsage',
+ 'scrapy.extensions.logstats.LogStats',
+ 'scrapy.extensions.throttle.AutoThrottle',
+ 'scrapy.extensions.remote_control.RemoteControl',
+ 'scrapy.extensions.event_loop_lag.EventLoopLagMonitor']
+2026-12-03 23:25:17 [scrapy.crawler] INFO: Overridden settings:
+{'AUTOTHROTTLE_ENABLED': True,
+ 'AUTOTHROTTLE_MAX_DELAY': 30,
+ 'AUTOTHROTTLE_START_DELAY': 0.5,
+ 'AUTOTHROTTLE_TARGET_CONCURRENCY': 2.0,
+ 'BOT_NAME': 'hs_crawler',
+ 'CONCURRENT_REQUESTS': 48,
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 2,
+ 'COOKIES_ENABLED': False,
+ 'DOWNLOAD_DELAY': 0.25,
+ 'DOWNLOAD_MAXSIZE': 83886080,
+ 'DOWNLOAD_TIMEOUT': 30,
+ 'DOWNLOAD_WARNSIZE': 41943040,
+ 'LOGSTATS_INTERVAL': 30,
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'hs_crawler.spiders',
+ 'REACTOR_THREADPOOL_MAXSIZE': 20,
+ 'REDIRECT_ENABLED': False,
+ 'REDIRECT_MAX_TIMES': 3,
+ 'RETRY_HTTP_CODES': [500, 502, 503, 504, 520, 521, 522, 524, 408],
+ 'RETRY_TIMES': 1,
+ 'SPIDER_MODULES': ['hs_crawler.spiders'],
+ 'TELNETCONSOLE_ENABLED': False,
+ 'USER_AGENT': 'HeadstartBot/1.0'}
+2026-12-03 23:25:17 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.uriuserinfo.UriUserInfoMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-12-03 23:25:17 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware',
+ 'scrapy.spidermiddlewares.metacopy.MetaCopyDetectionMiddleware']
+2026-12-03 23:25:17 [scrapy.middleware] INFO: Enabled item pipelines:
+['hs_crawler.pipelines.JsonLinesPipeline']
+2026-12-03 23:25:17 [scrapy.core.engine] INFO: Spider opened
+2026-12-03 23:25:17 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-12-03 23:25:17 [scrapy.extensions.remote_control] INFO: Remote control HTTP server listening on port 51422 (job 2182-f59b0558765a40cb9506a2b660cf4d13)
+2026-12-03 23:25:47 [scrapy.extensions.logstats] INFO: Crawled 615 pages (at 1230 pages/min), scraped 184 items (at 368 items/min)
+2026-12-03 23:26:17 [scrapy.extensions.logstats] INFO: Crawled 911 pages (at 592 pages/min), scraped 399 items (at 430 items/min)
+2026-12-03 23:26:47 [scrapy.extensions.logstats] INFO: Crawled 1098 pages (at 374 pages/min), scraped 586 items (at 374 items/min)
+2026-12-03 23:27:17 [scrapy.extensions.logstats] INFO: Crawled 1292 pages (at 388 pages/min), scraped 780 items (at 388 items/min)
+2026-12-03 23:27:47 [scrapy.extensions.logstats] INFO: Crawled 1488 pages (at 392 pages/min), scraped 976 items (at 392 items/min)
+2026-12-03 23:28:17 [scrapy.extensions.logstats] INFO: Crawled 1681 pages (at 386 pages/min), scraped 1169 items (at 386 items/min)
+2026-12-03 23:28:47 [scrapy.extensions.logstats] INFO: Crawled 1880 pages (at 398 pages/min), scraped 1368 items (at 398 items/min)
+2026-12-03 23:29:17 [scrapy.extensions.logstats] INFO: Crawled 2077 pages (at 394 pages/min), scraped 1565 items (at 394 items/min)
+2026-12-03 23:29:47 [scrapy.extensions.logstats] INFO: Crawled 2269 pages (at 384 pages/min), scraped 1757 items (at 384 items/min)
+2026-12-03 23:30:17 [scrapy.extensions.logstats] INFO: Crawled 2456 pages (at 374 pages/min), scraped 1944 items (at 374 items/min)
+2026-12-03 23:30:47 [scrapy.extensions.logstats] INFO: Crawled 2552 pages (at 192 pages/min), scraped 2040 items (at 192 items/min)
+2026-12-03 23:31:17 [scrapy.extensions.logstats] INFO: Crawled 2643 pages (at 182 pages/min), scraped 2131 items (at 182 items/min)
+2026-12-03 23:31:47 [scrapy.extensions.logstats] INFO: Crawled 2736 pages (at 186 pages/min), scraped 2224 items (at 186 items/min)
+2026-12-03 23:32:17 [scrapy.extensions.logstats] INFO: Crawled 2830 pages (at 188 pages/min), scraped 2318 items (at 188 items/min)
+2026-12-03 23:32:47 [scrapy.extensions.logstats] INFO: Crawled 2926 pages (at 192 pages/min), scraped 2414 items (at 192 items/min)
+2026-12-03 23:33:17 [scrapy.extensions.logstats] INFO: Crawled 3023 pages (at 194 pages/min), scraped 2511 items (at 194 items/min)
+2026-12-03 23:33:47 [scrapy.extensions.logstats] INFO: Crawled 3118 pages (at 190 pages/min), scraped 2606 items (at 190 items/min)
+2026-12-03 23:34:17 [scrapy.extensions.logstats] INFO: Crawled 3210 pages (at 184 pages/min), scraped 2698 items (at 184 items/min)
+2026-12-03 23:34:47 [scrapy.extensions.logstats] INFO: Crawled 3308 pages (at 196 pages/min), scraped 2796 items (at 196 items/min)
+2026-12-03 23:35:17 [scrapy.extensions.logstats] INFO: Crawled 3406 pages (at 196 pages/min), scraped 2894 items (at 196 items/min)
+2026-12-03 23:35:47 [scrapy.extensions.logstats] INFO: Crawled 3503 pages (at 194 pages/min), scraped 2991 items (at 194 items/min)
+2026-12-03 23:36:17 [scrapy.extensions.logstats] INFO: Crawled 3600 pages (at 194 pages/min), scraped 3088 items (at 194 items/min)
+2026-12-03 23:36:47 [scrapy.extensions.logstats] INFO: Crawled 3695 pages (at 190 pages/min), scraped 3183 items (at 190 items/min)
+2026-12-03 23:37:17 [scrapy.extensions.logstats] INFO: Crawled 3787 pages (at 184 pages/min), scraped 3275 items (at 184 items/min)
+2026-12-03 23:37:47 [scrapy.extensions.logstats] INFO: Crawled 3885 pages (at 196 pages/min), scraped 3372 items (at 194 items/min)
+2026-12-03 23:38:17 [scrapy.extensions.logstats] INFO: Crawled 3980 pages (at 190 pages/min), scraped 3468 items (at 192 items/min)
+2026-12-03 23:38:47 [scrapy.extensions.logstats] INFO: Crawled 4078 pages (at 196 pages/min), scraped 3566 items (at 196 items/min)
+2026-12-03 23:39:17 [scrapy.extensions.logstats] INFO: Crawled 4174 pages (at 192 pages/min), scraped 3662 items (at 192 items/min)
+2026-12-03 23:39:47 [scrapy.extensions.logstats] INFO: Crawled 4271 pages (at 194 pages/min), scraped 3759 items (at 194 items/min)
+2026-12-03 23:40:17 [scrapy.extensions.logstats] INFO: Crawled 4369 pages (at 196 pages/min), scraped 3857 items (at 196 items/min)
+2026-12-03 23:40:47 [scrapy.extensions.logstats] INFO: Crawled 4469 pages (at 200 pages/min), scraped 3957 items (at 200 items/min)
+2026-12-03 23:41:17 [scrapy.extensions.logstats] INFO: Crawled 4566 pages (at 194 pages/min), scraped 4054 items (at 194 items/min)
+2026-12-03 23:41:47 [scrapy.extensions.logstats] INFO: Crawled 4662 pages (at 192 pages/min), scraped 4150 items (at 192 items/min)
+2026-12-03 23:42:17 [scrapy.extensions.logstats] INFO: Crawled 4755 pages (at 186 pages/min), scraped 4243 items (at 186 items/min)
+2026-12-03 23:42:47 [scrapy.extensions.logstats] INFO: Crawled 4852 pages (at 194 pages/min), scraped 4340 items (at 194 items/min)
+2026-12-03 23:43:17 [scrapy.extensions.logstats] INFO: Crawled 4950 pages (at 196 pages/min), scraped 4438 items (at 196 items/min)
+2026-12-03 23:43:47 [scrapy.extensions.logstats] INFO: Crawled 5049 pages (at 198 pages/min), scraped 4537 items (at 198 items/min)
+2026-12-03 23:44:17 [scrapy.extensions.logstats] INFO: Crawled 5146 pages (at 194 pages/min), scraped 4634 items (at 194 items/min)
+2026-12-03 23:44:47 [scrapy.extensions.logstats] INFO: Crawled 5245 pages (at 198 pages/min), scraped 4733 items (at 198 items/min)
+2026-12-03 23:45:17 [scrapy.extensions.logstats] INFO: Crawled 5340 pages (at 190 pages/min), scraped 4828 items (at 190 items/min)
+2026-12-03 23:45:47 [scrapy.extensions.logstats] INFO: Crawled 5437 pages (at 194 pages/min), scraped 4925 items (at 194 items/min)
+2026-12-03 23:46:17 [scrapy.extensions.logstats] INFO: Crawled 5471 pages (at 68 pages/min), scraped 4959 items (at 68 items/min)
+2026-12-03 23:46:47 [scrapy.extensions.logstats] INFO: Crawled 5534 pages (at 126 pages/min), scraped 5022 items (at 126 items/min)
+2026-12-03 23:47:17 [scrapy.extensions.logstats] INFO: Crawled 5630 pages (at 192 pages/min), scraped 5118 items (at 192 items/min)
+2026-12-03 23:47:47 [scrapy.extensions.logstats] INFO: Crawled 5727 pages (at 194 pages/min), scraped 5215 items (at 194 items/min)
+2026-12-03 23:48:17 [scrapy.extensions.logstats] INFO: Crawled 5833 pages (at 212 pages/min), scraped 5321 items (at 212 items/min)
+2026-12-03 23:48:47 [scrapy.extensions.logstats] INFO: Crawled 5931 pages (at 196 pages/min), scraped 5419 items (at 196 items/min)
+2026-12-03 23:49:08 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-12-03 23:49:08 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/exception_count': 1,
+ 'downloader/exception_type_count/scrapy.exceptions.DownloadTimeoutError': 1,
+ 'downloader/request_bytes': 1339036,
+ 'downloader/request_count': 6001,
+ 'downloader/request_method_count/GET': 6001,
+ 'downloader/response_bytes': 22410772,
+ 'downloader/response_count': 6000,
+ 'downloader/response_status_count/200': 4662,
+ 'downloader/response_status_count/302': 2,
+ 'downloader/response_status_count/400': 1,
+ 'downloader/response_status_count/401': 1,
+ 'downloader/response_status_count/403': 1,
+ 'downloader/response_status_count/404': 821,
+ 'downloader/response_status_count/429': 512,
+ 'elapsed_time_seconds': 1431.3297085840022,
+ 'finish_reason': 'finished',
+ 'finish_reason_error': False,
+ 'finish_time': datetime.datetime(2026, 12, 3, 18, 19, 8, 869912, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 158551555,
+ 'httpcompression/response_count': 5451,
+ 'item_scraped_count': 5488,
+ 'items_per_minute': 230.104821802935,
+ 'log_count/INFO': 50,
+ 'memusage/max': 228868096,
+ 'memusage/startup': 81412096,
+ 'request_backout_seconds/concurrency': 1416.0366071645403,
+ 'request_backout_seconds/total': 1416.0366071645403,
+ 'response_received_count': 6000,
+ 'responses_per_minute': 251.57232704402514,
+ 'retry/count': 1,
+ 'retry/reason_count/scrapy.exceptions.DownloadTimeoutError': 1,
+ 'scheduler/dequeued': 6001,
+ 'scheduler/dequeued/memory': 6001,
+ 'scheduler/enqueued': 6001,
+ 'scheduler/enqueued/memory': 6001,
+ 'start_time': datetime.datetime(2026, 12, 3, 17, 55, 17, 539969, tzinfo=datetime.timezone.utc),
+ 'verify/http_200': 4662,
+ 'verify/http_302': 2,
+ 'verify/http_400': 1,
+ 'verify/http_401': 1,
+ 'verify/http_403': 1,
+ 'verify/http_404': 821,
+ 'verify/http_429': 512,
+ 'verify/ok': 4226,
+ 'verify/retry_later': 512}
+2026-12-03 23:49:08 [scrapy.core.engine] INFO: Spider closed (finished)

@@ -1,0 +1,95 @@
+2026-12-03 23:22:47 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-12-03 23:22:47 [scrapy.utils.log] INFO: Scrapy 2.20.0 started (bot: hs_crawler)
+2026-12-03 23:22:47 [scrapy.utils.log] INFO: Versions:
+{'lxml': '6.2.1',
+ 'libxml2': '2.14.6',
+ 'cssselect': '1.6.0',
+ 'parsel': '1.12.1',
+ 'w3lib': '2.6.0',
+ 'Twisted': '26.10.0',
+ 'Python': '3.12.13 (main, Mar 25 2026, 03:16:06) [Clang 22.1.1 ]',
+ 'pyOpenSSL': '26.5.1 (OpenSSL 4.1.1 1 Dec 2026)',
+ 'cryptography': '51.0.0',
+ 'Platform': 'macOS-26.3.1-arm64-arm-64bit'}
+2026-12-03 23:22:47 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.logcount.LogCount',
+ 'scrapy.extensions.memusage.MemoryUsage',
+ 'scrapy.extensions.logstats.LogStats',
+ 'scrapy.extensions.throttle.AutoThrottle',
+ 'scrapy.extensions.remote_control.RemoteControl',
+ 'scrapy.extensions.event_loop_lag.EventLoopLagMonitor']
+2026-12-03 23:22:47 [scrapy.crawler] INFO: Overridden settings:
+{'AUTOTHROTTLE_ENABLED': True,
+ 'AUTOTHROTTLE_MAX_DELAY': 30,
+ 'AUTOTHROTTLE_START_DELAY': 0.5,
+ 'AUTOTHROTTLE_TARGET_CONCURRENCY': 2.0,
+ 'BOT_NAME': 'hs_crawler',
+ 'CONCURRENT_REQUESTS': 48,
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 2,
+ 'COOKIES_ENABLED': False,
+ 'DOWNLOAD_DELAY': 0.25,
+ 'DOWNLOAD_MAXSIZE': 83886080,
+ 'DOWNLOAD_TIMEOUT': 45,
+ 'DOWNLOAD_WARNSIZE': 41943040,
+ 'LOGSTATS_INTERVAL': 30,
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'hs_crawler.spiders',
+ 'REACTOR_THREADPOOL_MAXSIZE': 20,
+ 'REDIRECT_MAX_TIMES': 3,
+ 'RETRY_HTTP_CODES': [500, 502, 503, 504, 520, 521, 522, 524, 408],
+ 'SPIDER_MODULES': ['hs_crawler.spiders'],
+ 'TELNETCONSOLE_ENABLED': False,
+ 'USER_AGENT': 'HeadstartBot/1.0'}
+2026-12-03 23:22:47 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.uriuserinfo.UriUserInfoMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-12-03 23:22:47 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware',
+ 'scrapy.spidermiddlewares.metacopy.MetaCopyDetectionMiddleware']
+2026-12-03 23:22:47 [scrapy.middleware] INFO: Enabled item pipelines:
+['hs_crawler.pipelines.JsonLinesPipeline']
+2026-12-03 23:22:47 [scrapy.core.engine] INFO: Spider opened
+2026-12-03 23:22:47 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-12-03 23:22:47 [scrapy.extensions.remote_control] INFO: Remote control HTTP server listening on port 51286 (job 1522-7fad060ffb2643e3b8d0d0b1d07dc3d0)
+2026-12-03 23:22:59 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-12-03 23:23:00 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'boards/not_modified': 8,
+ 'downloader/request_bytes': 2413,
+ 'downloader/request_count': 8,
+ 'downloader/request_method_count/GET': 8,
+ 'downloader/response_bytes': 4960,
+ 'downloader/response_count': 8,
+ 'downloader/response_status_count/304': 8,
+ 'elapsed_time_seconds': 13.387245167046785,
+ 'finish_reason': 'finished',
+ 'finish_reason_error': False,
+ 'finish_time': datetime.datetime(2026, 12, 3, 17, 53, 0, 692115, tzinfo=datetime.timezone.utc),
+ 'item_scraped_count': 8,
+ 'items_per_minute': 36.92307692307692,
+ 'log_count/INFO': 3,
+ 'memusage/max': 81461248,
+ 'memusage/startup': 81461248,
+ 'response_received_count': 8,
+ 'responses_per_minute': 36.92307692307692,
+ 'scheduler/dequeued': 8,
+ 'scheduler/dequeued/memory': 8,
+ 'scheduler/enqueued': 8,
+ 'scheduler/enqueued/memory': 8,
+ 'start_time': datetime.datetime(2026, 12, 3, 17, 52, 47, 304916, tzinfo=datetime.timezone.utc)}
+2026-12-03 23:23:00 [scrapy.core.engine] INFO: Spider closed (finished)

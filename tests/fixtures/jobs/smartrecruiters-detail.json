@@ -1,0 +1,164 @@
+{
+ "id": "744000163561789",
+ "name": "FX Artist - Hybride VFX ",
+ "uuid": "3215d861-d224-4f1f-a98f-20d85dceb3f6",
+ "jobId": "d8dbcbbd-ed7c-47d7-bd3f-d2079d208aa5",
+ "jobAdId": "a66a5caf-a012-42ec-a651-8389b7e86780",
+ "defaultJobAd": false,
+ "refNumber": "REF31649X",
+ "company": {
+  "name": "Ubisoft",
+  "identifier": "Ubisoft2"
+ },
+ "location": {
+  "city": "Montreal",
+  "region": "QC",
+  "country": "ca",
+  "remote": false,
+  "hybrid": true,
+  "latitude": "45.5018869",
+  "longitude": "-73.56739189999999",
+  "fullLocation": "Montreal, QC, Canada"
+ },
+ "customField": [
+  {
+   "fieldId": "56c253c2e4b0cabf01d19d37",
+   "fieldLabel": "Organizational Unit",
+   "valueId": "31119fb6-549f-4bcd-9174-4c662c712736",
+   "valueLabel": "Hybride studio"
+  },
+  {
+   "fieldId": "56c2539de4b0cabf01d19d36",
+   "fieldLabel": "Recruitment Programs",
+   "valueId": "cb9660da-dde8-48ec-ba09-d33d9bb77edc",
+   "valueLabel": "N/A"
+  },
+  {
+   "fieldId": "5bb3995c6d8bc56bc081b87d",
+   "fieldLabel": "Contract",
+   "valueId": "13fc9592-054a-487d-9188-bae103fb70af",
+   "valueLabel": "Fixed Term"
+  },
+  {
+   "fieldId": "6ada082b6ae170d3b7d5b0cc",
+   "fieldLabel": "MU/zone work location",
+   "valueId": "3af4aecb-6242-4c3a-b822-5582a2c95d50",
+   "valueLabel": "Any Canadian Ubisoft Location"
+  },
+  {
+   "fieldId": "68e4ce369c52964c7125078a",
+   "fieldLabel": "Job Family",
+   "valueId": "f0fbddbb-5538-41ec-a9ea-849548505b2d",
+   "valueLabel": "Art"
+  },
+  {
+   "fieldId": "56d1aa7ae4b0a07f777a4ef4",
+   "fieldLabel": "Brands",
+   "valueId": "default",
+   "valueLabel": "Ubisoft"
+  },
+  {
+   "fieldId": "6904811aa8fa2db78e2ee2ed",
+   "fieldLabel": "Job  Function",
+   "valueId": "8fddd904-710a-4cec-b785-ac7e313a2844",
+   "valueLabel": "Visual Art"
+  },
+  {
+   "fieldId": "691ca2ee342dfb96e5364508",
+   "fieldLabel": "Reference Job",
+   "valueId": "8c49ba40-4787-4e5b-bd16-8a2ab6d0a6dc",
+   "valueLabel": "Artist"
+  },
+  {
+   "fieldId": "6a158e3c77b1f5657b57af9d",
+   "fieldLabel": "Management Unit L0&1 (New)",
+   "valueId": "f0bd3708-c5ff-47b1-9104-b83a1b4071d2",
+   "valueLabel": "UBISOFT"
+  },
+  {
+   "fieldId": "58b7e4d0e4b09a6d37a0cd8b",
+   "fieldLabel": "Department",
+   "valueId": "13847731",
+   "valueLabel": "Ubisoft"
+  },
+  {
+   "fieldId": "COUNTRY",
+   "fieldLabel": "Country/Region",
+   "valueId": "ca",
+   "valueLabel": "Canada"
+  },
+  {
+   "fieldId": "6904797c56f594d5ed50988d",
+   "fieldLabel": "Work flexibility",
+   "valueId": "adb94eae-8cd3-4e16-8fe3-83940095adbc",
+   "valueLabel": "Hybrid"
+  },
+  {
+   "fieldId": "5def94650389ad3cc4be9d17",
+   "fieldLabel": "OU sub location (select when applicable)",
+   "valueId": "ac8ae7ad-70a6-491d-b848-4625c10b9609",
+   "valueLabel": "N/A"
+  }
+ ],
+ "releasedDate": "2026-11-25T00:16:29.589Z",
+ "creator": {
+  "name": "",
+  "avatarUrl": ""
+ },
+ "postingUrl": "https://jobs.smartrecruiters.com/Ubisoft2/744000163561789-fx-artist-hybride-vfx-",
+ "applyUrl": "https://jobs.smartrecruiters.com/Ubisoft2/744000163561789-fx-artist-hybride-vfx-?oga=true",
+ "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/Ubisoft2/publication/3215d861-d224-4f1f-a98f-20d85dceb3f6?dcr_ci=Ubisoft2",
+ "jobAd": {
+  "sections": {
+   "companyDescription": {
+    "title": "Company Description",
+    "text": "<p>Founded in 1991, Hybride is Quebec's first digital visual effects studio. For over 30 years, the Hybride team has been reinventing the visual effects industry, one project at a time.&#xa0;</p>"
+   },
+   "jobDescription": {
+    "title": "Job Description",
+    "text": "<p>Design and create realistic simulations of visual effects such as fire, smoke, water, hair, cloth, fur, muscles and destruction.</p><p><strong>What You'll Do</strong></p><ul><li>Own complex simulations from start to finish, from initial design and timing through to final cache and/or render</li><li>Work with your lead or supervisor to find the best approach for each shot</li><li>Collaborate closely with other departments (modeling, animation, rigging, etc.) as needed</li><li>Use particle systems, dynamics, expressions, soft and rigid bodies, and cloth dynamics</li><li>Favor procedural approaches wherever possible</li><li>Help develop tools and scripts to improve productivity</li><li>Learn and apply studio FX standards and tools while gaining experience with our pipeline workflows</li></ul>"
+   },
+   "qualifications": {
+    "title": "Qualifications",
+    "text": "<ul><li>5+ years of experience in the film and visual effects industry</li><li>A highly creative mind, with the ability to envision complex FX scenes for feature films</li><li>Strong experience simulating fluids, soft and rigid bodies, hair, cloth, fur and muscles</li><li>Excellent knowledge of Houdini</li><li>Excellent problem-solving skills</li><li>Autonomous and proactive</li></ul><p><em><strong>Assets</strong></em></p><ul><li>Programming skills (Python, etc.), a strong asset</li><li>Experience with machine learning</li><li>Knowledge of Arnold</li><li><strong>Crowd simulation:</strong> experience with agent-based systems and crowd workflows</li><li><strong>Creature FX:</strong> proven track record with complex character setups, including cloth, muscle dynamics and hair/grooming</li><li><strong>Grooming:</strong> familiarity with digital hair and fur pipeline</li></ul>"
+   },
+   "additionalInformation": {
+    "title": "Additional Information",
+    "text": "<p>Our passion for innovation and our team\u2019s creativity are recognized throughout the industry and remain the cornerstone of our work philosophy. Our team is comprised of over 200 highly qualified creators working in two creative spaces located in Piedmont, in the Laurentians, and in the Mile-End district of Montreal.</p><p>Our repertoire holds prestigious titles such as 300, Avatar, Hunger Games and Jurassic World, as well as in the last 6 instalments of the Star Wars franchise and the new Disney+ high-end TV series, The Mandalorian, The Book of Boba Fett, Obi Wan Kenobi and Andor.</p><p>At Hybride, first and foremost, we are good human beings, who value well-being and solidarity. We\u2019re committed to fostering a work environment that is inclusive and respectful of all differences.</p><p><strong>At Hybride, you can come as you are. We embrace diversity in all its forms. We\u2019re committed to fostering a work environment that is inclusive and respectful of all differences.&#xa0;</strong></p>"
+   },
+   "videos": {
+    "title": "Videos To Watch",
+    "urls": [
+     "https://www.youtube.com/watch?v=jNBn-wkyzD0"
+    ]
+   }
+  }
+ },
+ "active": true,
+ "visibility": "PUBLIC",
+ "industry": {
+  "id": "entertainment",
+  "label": "Entertainment"
+ },
+ "function": {
+  "id": "art_creative",
+  "label": "Art/Creative"
+ },
+ "department": {
+  "id": 13847731,
+  "label": "Ubisoft"
+ },
+ "experienceLevel": {
+  "id": "mid_senior_level",
+  "label": "Mid-Senior Level"
+ },
+ "typeOfEmployment": {
+  "id": "permanent",
+  "label": "Full-time"
+ },
+ "language": {
+  "code": "en",
+  "label": "English",
+  "labelNative": "English (US)"
+ }
+}

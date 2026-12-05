@@ -1,0 +1,196 @@
+
+### components/dashboard/cover-letters/builder/ButtonPopCustomCoverletter.tsx
+- Choose 
+-  Description
+
+### components/dashboard/cover-letters/builder/CoverLetterAdditionalSections.jsx
+- <element:FaPlus></element:FaPlus> Add New Section
+
+### components/dashboard/cover-letters/builder/CoverLetterAnalyzationCard.tsx
+- Your cover letter hasn't been analyzed yet
+- Get detailed insights and suggestions to improve your cover letter's effectiveness and increase your chances of landing interviews.
+- Analyze My Cover Letter
+- Analyzing...
+- Cover Letter Score
+- Re-analyse
+
+### components/dashboard/cover-letters/builder/CoverLetterBuilderSection.jsx
+- Styled Signature
+- Drag to reorder
+- Done
+
+### components/dashboard/cover-letters/builder/CoverLetterBuilderSubSection.jsx
+- Remove
+
+### components/dashboard/cover-letters/builder/CoverLetterHeader.jsx
+- Back
+- Dashboard
+- Back to Dashboard
+- Score
+- Re-analyse
+- Analyzing...
+
+### components/dashboard/cover-letters/builder/CoverLetterReport.jsx
+- Cover Letter Analysis
+- Summary
+- ATS Keywords Found
+- These keywords were identified in your cover letter and may help with Applicant Tracking System (ATS) compatibility.
+- Strengths
+- No strengths identified yet.
+- Areas for Improvement
+- No improvement areas identified yet.
+
+### components/dashboard/cover-letters/builder/CoverLetterTabs.tsx
+- scrollable auto tabs example
+- Editor
+- Preview
+- ResumeGPT
+- Report
+
+### components/dashboard/cover-letters/builder/CoverletterSectionFormModal.tsx
+- Remove
+- Add More
+- Cancel
+- Save
+- Saving...
+- Delete Section
+- Enter section name
+- Save
+- Cancel
+
+### components/dashboard/cover-letters/builder/DateInputWithCheckboxCoverLetter.jsx
+- Present
+
+### components/dashboard/cover-letters/builder/InputScreenCoverletter.tsx
+- Instructions
+- Optional: You can provide any instructions you'd like the AI to follow when generating the summary.
+- Language
+- Add measurable results (numbers, percentages, or achievements) to your bullet points.
+- Generate With AI
+- Supercharge Your 
+-  Using AI ✨
+- 😔 Oops! You are out of your free credits.
+- premium
+- {credits.credit_balance}/{credits.total_credits}<expression/>
+- Your credits are about to run out. Upgrade to Pro for unlimited access ⚡
+- <element:Image></element:Image> Upgrade
+- premium
+- <element:Image></element:Image> Upgrade
+- premium
+
+### components/dashboard/cover-letters/builder/JobDescriptionCoverletter.tsx
+- Job Icon
+- Add the job description for accurate suggestions to improve your cover letter...
+- Job description:
+- Edit Icon
+- Done
+
+### components/dashboard/cover-letters/builder/JobDescriptionReport.tsx
+- Job Description
+- Job description required!
+- 90% of Qualified Candidates Get Rejected by ATS: Your cover letter may look perfect but still fail keyword matching. Add the job description now to reveal what the ATS is secretly searching for in your application!
+- Add job description
+- Cancel
+- Save
+- Update Job Description
+
+### components/dashboard/cover-letters/builder/ResultScreenCoverletter.tsx
+- <element:svg><element:path></element:path></element:svg> Back
+- premium
+-  left
+- Crafting great content for you...
+- <element:Image></element:Image> Upgrade
+- premium
+- Use
+
+### components/dashboard/cover-letters/display/DashboardCoverLetterButtonPop.jsx
+- ...
+- <element:FiDownload></element:FiDownload> Download
+- <element:IoDuplicateOutline></element:IoDuplicateOutline> Duplicate
+- <element:GoPencil></element:GoPencil> Rename
+- <element:MdDeleteOutline></element:MdDeleteOutline> Delete
+- Get Unlimited ATS Friendly Downloads with Pro
+- <element:Image></element:Image> Upgrade
+- premium
+
+### components/dashboard/cover-letters/display/DashboardCoverLetterCard.tsx
+- premium
+- Pro ⚡ users can access this template for Free
+- Edit
+- Done
+- Updated <expression/>
+
+### components/dashboard/cover-letters/display/DashboardCoverLetterDeleteModel.jsx
+- Are you sure want to delete the cover letter "
+- "
+- Yes
+- Deleting resume...
+
+### components/dashboard/cover-letters/display/DashboardCoverLetters.tsx
+- Build a new cover letter
+- We'll guide you through each section
+- <element:svg><element:path></element:path></element:svg> New Cover Letter
+- No cover letters found
+- Get started by creating a new rcover letter.
+- Fetching your Cover Letters...
+
+### components/dashboard/cover-letters/display/DuplicateModelCoverLetter.jsx
+- Duplicate Cover Letter
+- Name
+- Enter name
+- Duplicate
+- Duplicating cover letter...
+
+### components/dashboard/cover-letters/flow-pop-screens/CoverLetterPopScreenFirst.tsx
+- Choose Template
+- premium
+- Pro ⚡ users can access this template for Free
+- Use Template
+
+### components/dashboard/cover-letters/flow-pop-screens/CoverLetterPopScreenSecond.tsx
+- Add Job Description
+- Review & Edit Job Description
+- Job Description
+- Paste the job description here to help AI generate a personalized cover letter...
+- Generate Cover Letter
+- Please try again after sometime or reach out to us through chat or at <element:span>help@<expression/></element:span>
+- Close
+- Home
+- Supercharge your resume using AI ✨
+- 😔 Oops! You are out of your free credits.
+- premium
+-  left
+- Your credits are about to run out. Upgrade to Pro for unlimited access ⚡
+- <element:Image></element:Image> Upgrade
+- premium
+- Build with AI <element:span><expression/></element:span>
+- <element:Image></element:Image> Upgrade
+- premium
+- How do you want to create?
+- Scroll left
+- Scroll right
+- Click to upload<element:br></element:br>or drag & drop
+- .pdf, .docx (max 2MB)
+- Processing...
+- Select
+- Selected
+- Build from scratch
+- Or
+- Proceed
+
+### components/dashboard/cover-letters/preview/CoverLetterChangeTemplatePopModel.tsx
+- Choose template
+- Confirm
+- premium
+- Pro ⚡ users can access this template for Free
+- Template change is not confirmed, Are you sure to exit?
+- No
+- Yes
+- premium
+- Pro ⚡ users can access this template for Free
+- Selected
+
+### components/dashboard/cover-letters/preview/CoverLetterDownloadPopModel.tsx
+- Download Your Cover Letter
+- Cover Letter Name
+- Download Now

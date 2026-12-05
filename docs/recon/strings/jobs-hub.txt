@@ -1,0 +1,23 @@
+
+### components/dashboard/jobs-hub/JobsHub.tsx
+- Add new job
+- Add new job
+- Add new job
+
+### components/dashboard/jobs-hub/JobsTabsHeader.tsx
+- Recommended
+- Tracker
+- Auto Apply
+- Recommended
+- Tracker
+- Auto Apply
+- {count} tracked jobs
+- {count} applications
+- {count} tracked jobs
+- {count} applications
+- Jobs
+- Jobs sections
+- Jobs
+- Jobs sections
+- Jobs
+- Jobs sections

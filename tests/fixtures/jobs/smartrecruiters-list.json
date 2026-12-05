@@ -1,0 +1,267 @@
+{
+ "offset": 0,
+ "limit": 2,
+ "totalFound": 221,
+ "content": [
+  {
+   "id": "744000163561789",
+   "name": "FX Artist - Hybride VFX ",
+   "uuid": "3215d861-d224-4f1f-a98f-20d85dceb3f6",
+   "jobAdId": "a66a5caf-a012-42ec-a651-8389b7e86780",
+   "defaultJobAd": false,
+   "refNumber": "REF31649X",
+   "company": {
+    "identifier": "Ubisoft2",
+    "name": "Ubisoft"
+   },
+   "releasedDate": "2026-11-25T00:16:29.589Z",
+   "location": {
+    "city": "Montreal",
+    "region": "QC",
+    "country": "ca",
+    "remote": false,
+    "hybrid": true,
+    "latitude": "45.5018869",
+    "longitude": "-73.56739189999999",
+    "fullLocation": "Montreal, QC, Canada"
+   },
+   "industry": {
+    "id": "entertainment",
+    "label": "Entertainment"
+   },
+   "department": {
+    "id": "13847731",
+    "label": "Ubisoft"
+   },
+   "function": {
+    "id": "art_creative",
+    "label": "Art/Creative"
+   },
+   "typeOfEmployment": {
+    "id": "permanent",
+    "label": "Full-time"
+   },
+   "experienceLevel": {
+    "id": "mid_senior_level",
+    "label": "Mid-Senior Level"
+   },
+   "customField": [
+    {
+     "fieldId": "56c253c2e4b0cabf01d19d37",
+     "fieldLabel": "Organizational Unit",
+     "valueId": "31119fb6-549f-4bcd-9174-4c662c712736",
+     "valueLabel": "Hybride studio"
+    },
+    {
+     "fieldId": "56c2539de4b0cabf01d19d36",
+     "fieldLabel": "Recruitment Programs",
+     "valueId": "cb9660da-dde8-48ec-ba09-d33d9bb77edc",
+     "valueLabel": "N/A"
+    },
+    {
+     "fieldId": "5bb3995c6d8bc56bc081b87d",
+     "fieldLabel": "Contract",
+     "valueId": "13fc9592-054a-487d-9188-bae103fb70af",
+     "valueLabel": "Fixed Term"
+    },
+    {
+     "fieldId": "6ada082b6ae170d3b7d5b0cc",
+     "fieldLabel": "MU/zone work location",
+     "valueId": "3af4aecb-6242-4c3a-b822-5582a2c95d50",
+     "valueLabel": "Any Canadian Ubisoft Location"
+    },
+    {
+     "fieldId": "68e4ce369c52964c7125078a",
+     "fieldLabel": "Job Family",
+     "valueId": "f0fbddbb-5538-41ec-a9ea-849548505b2d",
+     "valueLabel": "Art"
+    },
+    {
+     "fieldId": "56d1aa7ae4b0a07f777a4ef4",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Ubisoft"
+    },
+    {
+     "fieldId": "6904811aa8fa2db78e2ee2ed",
+     "fieldLabel": "Job  Function",
+     "valueId": "8fddd904-710a-4cec-b785-ac7e313a2844",
+     "valueLabel": "Visual Art"
+    },
+    {
+     "fieldId": "691ca2ee342dfb96e5364508",
+     "fieldLabel": "Reference Job",
+     "valueId": "8c49ba40-4787-4e5b-bd16-8a2ab6d0a6dc",
+     "valueLabel": "Artist"
+    },
+    {
+     "fieldId": "6a158e3c77b1f5657b57af9d",
+     "fieldLabel": "Management Unit L0&1 (New)",
+     "valueId": "f0bd3708-c5ff-47b1-9104-b83a1b4071d2",
+     "valueLabel": "UBISOFT"
+    },
+    {
+     "fieldId": "58b7e4d0e4b09a6d37a0cd8b",
+     "fieldLabel": "Department",
+     "valueId": "13847731",
+     "valueLabel": "Ubisoft"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "ca",
+     "valueLabel": "Canada"
+    },
+    {
+     "fieldId": "6904797c56f594d5ed50988d",
+     "fieldLabel": "Work flexibility",
+     "valueId": "adb94eae-8cd3-4e16-8fe3-83940095adbc",
+     "valueLabel": "Hybrid"
+    },
+    {
+     "fieldId": "5def94650389ad3cc4be9d17",
+     "fieldLabel": "OU sub location (select when applicable)",
+     "valueId": "ac8ae7ad-70a6-491d-b848-4625c10b9609",
+     "valueLabel": "N/A"
+    }
+   ],
+   "visibility": "PUBLIC",
+   "ref": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings/744000163561789",
+   "language": {
+    "code": "en",
+    "label": "English",
+    "labelNative": "English (US)"
+   }
+  },
+  {
+   "id": "744000163561649",
+   "name": "Artiste FX  - Hybride VFX",
+   "uuid": "91e5de4d-8e27-43f1-8b2e-79f977364cfe",
+   "jobAdId": "ea1241d9-b3b8-4980-a352-c06fe70f71db",
+   "defaultJobAd": true,
+   "refNumber": "REF31649X",
+   "company": {
+    "identifier": "Ubisoft2",
+    "name": "Ubisoft"
+   },
+   "releasedDate": "2026-11-25T00:13:24.423Z",
+   "location": {
+    "city": "Montreal",
+    "region": "QC",
+    "country": "ca",
+    "remote": false,
+    "hybrid": true,
+    "latitude": "45.5018869",
+    "longitude": "-73.56739189999999",
+    "fullLocation": "Montreal, QC, Canada"
+   },
+   "industry": {
+    "id": "entertainment",
+    "label": "Entertainment"
+   },
+   "department": {
+    "id": "13847731",
+    "label": "Ubisoft"
+   },
+   "function": {
+    "id": "art_creative",
+    "label": "Art/Creative"
+   },
+   "typeOfEmployment": {
+    "id": "permanent",
+    "label": "Full-time"
+   },
+   "experienceLevel": {
+    "id": "mid_senior_level",
+    "label": "Mid-Senior Level"
+   },
+   "customField": [
+    {
+     "fieldId": "56c253c2e4b0cabf01d19d37",
+     "fieldLabel": "Organizational Unit",
+     "valueId": "31119fb6-549f-4bcd-9174-4c662c712736",
+     "valueLabel": "Hybride studio"
+    },
+    {
+     "fieldId": "56c2539de4b0cabf01d19d36",
+     "fieldLabel": "Recruitment Programs",
+     "valueId": "cb9660da-dde8-48ec-ba09-d33d9bb77edc",
+     "valueLabel": "N/A"
+    },
+    {
+     "fieldId": "5bb3995c6d8bc56bc081b87d",
+     "fieldLabel": "Contract",
+     "valueId": "13fc9592-054a-487d-9188-bae103fb70af",
+     "valueLabel": "Fixed Term"
+    },
+    {
+     "fieldId": "6ada082b6ae170d3b7d5b0cc",
+     "fieldLabel": "MU/zone work location",
+     "valueId": "3af4aecb-6242-4c3a-b822-5582a2c95d50",
+     "valueLabel": "Any Canadian Ubisoft Location"
+    },
+    {
+     "fieldId": "68e4ce369c52964c7125078a",
+     "fieldLabel": "Job Family",
+     "valueId": "f0fbddbb-5538-41ec-a9ea-849548505b2d",
+     "valueLabel": "Art"
+    },
+    {
+     "fieldId": "56d1aa7ae4b0a07f777a4ef4",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Ubisoft"
+    },
+    {
+     "fieldId": "6904811aa8fa2db78e2ee2ed",
+     "fieldLabel": "Job  Function",
+     "valueId": "8fddd904-710a-4cec-b785-ac7e313a2844",
+     "valueLabel": "Visual Art"
+    },
+    {
+     "fieldId": "691ca2ee342dfb96e5364508",
+     "fieldLabel": "Reference Job",
+     "valueId": "8c49ba40-4787-4e5b-bd16-8a2ab6d0a6dc",
+     "valueLabel": "Artist"
+    },
+    {
+     "fieldId": "6a158e3c77b1f5657b57af9d",
+     "fieldLabel": "Management Unit L0&1 (New)",
+     "valueId": "f0bd3708-c5ff-47b1-9104-b83a1b4071d2",
+     "valueLabel": "UBISOFT"
+    },
+    {
+     "fieldId": "58b7e4d0e4b09a6d37a0cd8b",
+     "fieldLabel": "Department",
+     "valueId": "13847731",
+     "valueLabel": "Ubisoft"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "ca",
+     "valueLabel": "Canada"
+    },
+    {
+     "fieldId": "6904797c56f594d5ed50988d",
+     "fieldLabel": "Work flexibility",
+     "valueId": "adb94eae-8cd3-4e16-8fe3-83940095adbc",
+     "valueLabel": "Hybrid"
+    },
+    {
+     "fieldId": "5def94650389ad3cc4be9d17",
+     "fieldLabel": "OU sub location (select when applicable)",
+     "valueId": "ac8ae7ad-70a6-491d-b848-4625c10b9609",
+     "valueLabel": "N/A"
+    }
+   ],
+   "visibility": "PUBLIC",
+   "ref": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings/744000163561649",
+   "language": {
+    "code": "fr-CA",
+    "label": "French (Canada)",
+    "labelNative": "fran\u00e7ais (Canada)"
+   }
+  }
+ ]
+}

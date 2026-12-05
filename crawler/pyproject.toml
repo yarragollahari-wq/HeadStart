@@ -1,0 +1,9 @@
+[project]
+name = "headstart-crawler"
+version = "0.1.0"
+description = "Scrapy crawler: finds employers' public job boards, verifies them and reads them for the Headstart job index."
+requires-python = ">=3.12,<3.13"
+dependencies = ["scrapy==2.20.0"]
+
+[tool.uv]
+package = false

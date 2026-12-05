@@ -1,0 +1,107 @@
+{
+ "code": 0,
+ "seconds": 203,
+ "log": "/Users/hariprasad/dev/hiringnow-rebuild/data/crawl/logs/discover-2026-12-03T17-52-30-501Z.log",
+ "stats": {
+  "discover/ashby": 3214,
+  "discover/blocks": 219,
+  "discover/greenhouse": 6479,
+  "discover/lever": 355,
+  "discover/recruitee": 1374,
+  "discover/smartrecruiters": 1449,
+  "discover/workable": 11017,
+  "discover/workday": 5083,
+  "downloader/request_bytes": 74731,
+  "downloader/request_count": 223,
+  "downloader/request_method_count/GET": 223,
+  "downloader/response_bytes": 379106766,
+  "downloader/response_count": 223,
+  "downloader/response_status_count/200": 4,
+  "downloader/response_status_count/206": 219,
+  "elapsed_time_seconds": 200.98160266701598,
+  "item_scraped_count": 28971,
+  "log_count/INFO": 13,
+  "memusage/max": 371326976,
+  "memusage/startup": 81264640,
+  "request_backout_seconds/concurrency": 22.705754620896187,
+  "request_backout_seconds/response_max_active_size": 3.761859668069519,
+  "request_backout_seconds/total": 26.467614288965706,
+  "scheduler/dequeued": 223,
+  "scheduler/dequeued/memory": 223,
+  "scheduler/enqueued": 223,
+  "scheduler/enqueued/memory": 223
+ },
+ "candidates": 28971
+}
+{
+ "engine": "scrapy",
+ "installed": true,
+ "free_disk_gb": 16.3,
+ "candidates": 28971,
+ "checked": 243,
+ "live": 193,
+ "sources": [
+  {
+   "origin": "seed",
+   "status": "active",
+   "n": 150,
+   "open": 14496
+  },
+  {
+   "origin": "seed",
+   "status": "failing",
+   "n": 159,
+   "open": 22960
+  },
+  {
+   "origin": "seed",
+   "status": "not_found",
+   "n": 3,
+   "open": 384
+  }
+ ],
+ "by_vendor": [
+  {
+   "vendor": "greenhouse",
+   "boards": 183,
+   "open": 27274
+  },
+  {
+   "vendor": "ashby",
+   "boards": 74,
+   "open": 5882
+  },
+  {
+   "vendor": "lever",
+   "boards": 23,
+   "open": 2413
+  },
+  {
+   "vendor": "smartrecruiters",
+   "boards": 14,
+   "open": 1736
+  },
+  {
+   "vendor": "workday",
+   "boards": 7,
+   "open": 38
+  },
+  {
+   "vendor": "recruitee",
+   "boards": 5,
+   "open": 94
+  },
+  {
+   "vendor": "workable",
+   "boards": 3,
+   "open": 19
+  }
+ ],
+ "due_now": 41,
+ "read_last_24h": 302,
+ "jobs": {
+  "open": 37686,
+  "closed": 1523,
+  "new_24h": 4248
+ }
+}

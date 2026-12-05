@@ -1,0 +1,53 @@
+
+### components/dashboard/mcp-server/McpServerScreen.tsx
+- (Recommended)
+- Copy
+- Copy
+- macOS: <element:code>~/Library/Application Support/Claude/claude_desktop_config.json</element:code>
+- Windows: <element:code>%APPDATA%\Claude\claude_desktop_config.json</element:code>
+- Cursor and VS Code use the same block in a <element:code>.mcp.json</element:code> file at your project root.
+- Open <element:code>claude_desktop_config.json</element:code>:{macWinPaths}
+- Paste the block below. If <element:code>mcpServers</element:code> already exists, merge the <element:code>resumeup</element:code> entry into it instead of replacing the whole block.
+- Fully quit and reopen Claude Desktop, then sign in when the window opens.
+- Open a terminal.
+- Run the command below.
+- Run <element:code>/mcp</element:code> in Claude Code and complete the sign-in.
+- Open Settings → Connectors → Add custom connector.
+- Paste the <element:strong>Server URL</element:strong> above as the remote MCP server URL.
+- Click Add, then sign in to ResumeUp when the window opens.
+- Create your link above first, then swap <element:code>{TOKEN_PLACEHOLDER}</element:code> for the real value.
+- Open <element:code>claude_desktop_config.json</element:code>:{macWinPaths}
+- Paste the block below. If <element:code>mcpServers</element:code> already exists, merge the <element:code>resumeup</element:code> entry into it instead of replacing the whole block.
+- Fully quit and reopen Claude Desktop.
+- Open a terminal.
+- Run the command below.
+- Restart Claude Code and run <element:code>/mcp</element:code> to confirm the connection.
+- Open Settings → Connectors → Add custom connector.
+- Paste <element:strong>your private link</element:strong> above as the server URL (leave any sign-in fields blank).
+- Click Add — the link connects you, so there's no sign-in step.
+- ResumeUp MCP Server
+- Give ChatGPT, Claude, and your other AI assistants access to your resumes — so you can find, tailor, and update them just by asking.
+- Disconnect all assistants?
+- <element:span>Link updated.</element:span> Your previous link no longer works — update any assistant that was still using the old one.
+- Dismiss
+- Connect your AI assistant
+- OAuth Sign-in
+- Access Link
+- Your connection details aren't ready yet — refresh the page in a moment.
+- Server URL
+- Paste this into your assistant's connector settings, then sign in with your ResumeUp account when it asks. That's all. Nothing to copy or keep secret.
+- Setup guide
+- This link was set up before we could show it here, so we can't display it now. It still works — regenerate to see and copy a fresh one. Your old link stops working the moment you do.
+- Your private link
+- Anyone with this link can reach your resumes, so keep it to yourself. Paste it into assistants that can't sign in. Shared it by mistake? Regenerate to switch the old one off.
+- Created
+- Last used
+- <element:RefreshCw></element:RefreshCw> Regenerate
+- <element:Loader2></element:Loader2> Regenerating…
+- Disconnect
+- No link yet
+- For assistants that can't sign in, create a private link that connects them in one paste. If yours can sign in, OAuth Sign-in is simpler.
+- <element:LinkIcon></element:LinkIcon> Create link
+- <element:Loader2></element:Loader2> Creating…
+- Setup guide
+- Create a new link?

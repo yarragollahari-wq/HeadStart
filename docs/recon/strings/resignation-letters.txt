@@ -1,0 +1,104 @@
+
+### components/dashboard/resignation-letters/builder/DateInputWithCheckboxResignationLetter.jsx
+- Present
+
+### components/dashboard/resignation-letters/builder/ResignationLetterAdditionalSections.jsx
+- <element:FaPlus></element:FaPlus> Add New Section
+
+### components/dashboard/resignation-letters/builder/ResignationLetterBuilderContainer.jsx
+- Dashboard
+- Resignation Letter Builder
+
+### components/dashboard/resignation-letters/builder/ResignationLetterBuilderSection.jsx
+- Styled Signature
+- Drag to reorder
+- Done
+
+### components/dashboard/resignation-letters/builder/ResignationLetterBuilderSubSection.jsx
+- Remove
+
+### components/dashboard/resignation-letters/display/DashboardResignationLetterButtonPop.jsx
+- ...
+- <element:FiDownload></element:FiDownload> Download
+- <element:IoDuplicateOutline></element:IoDuplicateOutline> Duplicate
+- <element:GoPencil></element:GoPencil> Rename
+- <element:MdDeleteOutline></element:MdDeleteOutline> Delete
+- Get Unlimited ATS Friendly Downloads with Pro
+- <element:Image></element:Image> Upgrade
+- premium
+
+### components/dashboard/resignation-letters/display/DashboardResignationLetterCard.tsx
+- premium
+- Pro ⚡ users can access this template for Free
+- Edit
+- Done
+- Updated <function:dateFormat/>
+
+### components/dashboard/resignation-letters/display/DashboardResignationLetterDeleteModel.jsx
+- Are you sure want to delete the resignation letter "<expression/>"
+- Yes
+- Deleting resume...
+
+### components/dashboard/resignation-letters/display/DashboardResignationLetters.tsx
+- Build a new resignation letter
+- We'll guide you through each section
+- <element:svg><element:path></element:path></element:svg> New Resignation Letter
+- No resignation letters found
+- Get started by creating a new resignation letter.
+- Fetching your Resignation Letters...
+
+### components/dashboard/resignation-letters/display/DuplicateModelResignationLetter.jsx
+- Duplicate Resignation Letter
+- Name
+- Enter name
+- Duplicate
+- Duplicating resignation letter...
+
+### components/dashboard/resignation-letters/flow-pop-screens/ResignationLetterPopScreenFirst.tsx
+- Choose Template
+- premium
+- Pro ⚡ users can access this template for Free
+- Use Template
+
+### components/dashboard/resignation-letters/flow-pop-screens/ResignationLetterPopScreenSecond.tsx
+-  Back
+- How do you want to start?
+- Industry
+- Industry
+- Job Title
+- Job Title
+- Leaving Reason
+- Leaving Reason
+- Build from scratch
+- Or
+- Build with AI
+- Supercharge your resume using AI ✨
+- 😔 Oops! You are out of your free credits.
+- premium
+-  left
+- Your credits are about to run out. Upgrade to Pro for unlimited access ⚡
+- <element:Image></element:Image> Upgrade
+- premium
+- Build with AI
+- <element:Image></element:Image> Upgrade
+- premium
+- Please try again after sometime or reach out to us through chat or at <element:span>help@<expression/></element:span>
+- Close
+- Home
+
+### components/dashboard/resignation-letters/preview/ResignationLetterChangeTemplatePopModel.tsx
+- Choose template
+- Confirm
+- premium
+- Pro ⚡ users can access this template for Free
+- Template change is not confirmed, Are you sure to exit?
+- No
+- Yes
+- premium
+- Pro ⚡ users can access this template for Free
+- Selected
+
+### components/dashboard/resignation-letters/preview/ResignationLetterDownloadPopModel.tsx
+- Download Your Resignation Letter
+- Resignation Letter Name
+- Download Now

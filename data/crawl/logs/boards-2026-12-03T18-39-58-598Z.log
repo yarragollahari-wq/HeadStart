@@ -1,0 +1,149 @@
+2026-12-04 00:09:59 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-12-04 00:09:59 [scrapy.utils.log] INFO: Scrapy 2.20.0 started (bot: hs_crawler)
+2026-12-04 00:09:59 [scrapy.utils.log] INFO: Versions:
+{'lxml': '6.2.1',
+ 'libxml2': '2.14.6',
+ 'cssselect': '1.6.0',
+ 'parsel': '1.12.1',
+ 'w3lib': '2.6.0',
+ 'Twisted': '26.10.0',
+ 'Python': '3.12.13 (main, Mar 25 2026, 03:16:06) [Clang 22.1.1 ]',
+ 'pyOpenSSL': '26.5.1 (OpenSSL 4.1.1 1 Dec 2026)',
+ 'cryptography': '51.0.0',
+ 'Platform': 'macOS-26.3.1-arm64-arm-64bit'}
+2026-12-04 00:09:59 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.logcount.LogCount',
+ 'scrapy.extensions.memusage.MemoryUsage',
+ 'scrapy.extensions.logstats.LogStats',
+ 'scrapy.extensions.throttle.AutoThrottle',
+ 'scrapy.extensions.event_loop_lag.EventLoopLagMonitor']
+2026-12-04 00:09:59 [scrapy.crawler] INFO: Overridden settings:
+{'AUTOTHROTTLE_ENABLED': True,
+ 'AUTOTHROTTLE_MAX_DELAY': 30,
+ 'AUTOTHROTTLE_START_DELAY': 0.5,
+ 'AUTOTHROTTLE_TARGET_CONCURRENCY': 2.0,
+ 'BOT_NAME': 'hs_crawler',
+ 'CONCURRENT_REQUESTS': 48,
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 2,
+ 'COOKIES_ENABLED': False,
+ 'DOWNLOAD_DELAY': 0.25,
+ 'DOWNLOAD_MAXSIZE': 83886080,
+ 'DOWNLOAD_TIMEOUT': 45,
+ 'DOWNLOAD_WARNSIZE': 41943040,
+ 'LOGSTATS_INTERVAL': 30,
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'hs_crawler.spiders',
+ 'REACTOR_THREADPOOL_MAXSIZE': 20,
+ 'REDIRECT_MAX_TIMES': 3,
+ 'REMOTE_CONTROL_ENABLED': False,
+ 'RETRY_HTTP_CODES': [500, 502, 503, 504, 520, 521, 522, 524, 408],
+ 'SPIDER_MODULES': ['hs_crawler.spiders'],
+ 'TELNETCONSOLE_ENABLED': False,
+ 'USER_AGENT': 'HeadstartBot/1.0'}
+2026-12-04 00:09:59 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.uriuserinfo.UriUserInfoMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-12-04 00:09:59 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware',
+ 'scrapy.spidermiddlewares.metacopy.MetaCopyDetectionMiddleware']
+2026-12-04 00:09:59 [scrapy.middleware] INFO: Enabled item pipelines:
+['hs_crawler.pipelines.JsonLinesPipeline']
+2026-12-04 00:09:59 [scrapy.core.engine] INFO: Spider opened
+2026-12-04 00:09:59 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-12-04 00:10:03 [scrapy.core.downloader] INFO: Pausing request processing: the active response size (5679102 B) has reached RESPONSE_MAX_ACTIVE_SIZE (5000000 B). See https://docs.scrapy.org/en/latest/topics/settings.html#response-max-active-size and the request_backout_seconds/response_max_active_size stat. This message is only logged once.
+2026-12-04 00:10:29 [scrapy.extensions.logstats] INFO: Crawled 82 pages (at 164 pages/min), scraped 34 items (at 68 items/min)
+2026-12-04 00:10:39 [scrapy.core.downloader] WARNING: Letting a request through RESPONSE_MAX_ACTIVE_SIZE: responses, e.g. <200 https://api.smartrecruiters.com/v1/companies/Trigo/postings?limit=100&offset=0>, <200 https://api.smartrecruiters.com/v1/companies/VERBUNDAG/postings?limit=100&offset=0>, <200 https://api.smartrecruiters.com/v1/companies/TechSurSolutions/postings?limit=100&offset=0> (+45 more), have used 6411825 B for at least 5 seconds with no request being downloaded, and garbage collection did not release them. If your code keeps responses, e.g. in the meta or cb_kwargs of scheduled requests, release them. See https://docs.scrapy.org/en/latest/topics/settings.html#response-max-active-size and the response_max_active_size/bypass_count stat. This message is only logged once.
+2026-12-04 00:10:59 [scrapy.extensions.logstats] INFO: Crawled 83 pages (at 2 pages/min), scraped 35 items (at 2 items/min)
+2026-12-04 00:11:29 [scrapy.extensions.logstats] INFO: Crawled 85 pages (at 4 pages/min), scraped 37 items (at 4 items/min)
+2026-12-04 00:11:59 [scrapy.extensions.logstats] INFO: Crawled 86 pages (at 2 pages/min), scraped 38 items (at 2 items/min)
+2026-12-04 00:12:29 [scrapy.extensions.logstats] INFO: Crawled 87 pages (at 2 pages/min), scraped 39 items (at 2 items/min)
+2026-12-04 00:12:59 [scrapy.extensions.logstats] INFO: Crawled 89 pages (at 4 pages/min), scraped 41 items (at 4 items/min)
+2026-12-04 00:13:29 [scrapy.extensions.logstats] INFO: Crawled 90 pages (at 2 pages/min), scraped 42 items (at 2 items/min)
+2026-12-04 00:13:59 [scrapy.extensions.logstats] INFO: Crawled 91 pages (at 2 pages/min), scraped 43 items (at 2 items/min)
+2026-12-04 00:14:29 [scrapy.extensions.logstats] INFO: Crawled 93 pages (at 4 pages/min), scraped 45 items (at 4 items/min)
+2026-12-04 00:14:59 [scrapy.extensions.logstats] INFO: Crawled 94 pages (at 2 pages/min), scraped 46 items (at 2 items/min)
+2026-12-04 00:15:29 [scrapy.extensions.logstats] INFO: Crawled 95 pages (at 2 pages/min), scraped 47 items (at 2 items/min)
+2026-12-04 00:15:59 [scrapy.extensions.logstats] INFO: Crawled 97 pages (at 4 pages/min), scraped 49 items (at 4 items/min)
+2026-12-04 00:16:29 [scrapy.extensions.logstats] INFO: Crawled 98 pages (at 2 pages/min), scraped 50 items (at 2 items/min)
+2026-12-04 00:16:59 [scrapy.extensions.logstats] INFO: Crawled 99 pages (at 2 pages/min), scraped 51 items (at 2 items/min)
+2026-12-04 00:17:29 [scrapy.extensions.logstats] INFO: Crawled 101 pages (at 4 pages/min), scraped 53 items (at 4 items/min)
+2026-12-04 00:17:59 [scrapy.extensions.logstats] INFO: Crawled 102 pages (at 2 pages/min), scraped 54 items (at 2 items/min)
+2026-12-04 00:18:29 [scrapy.extensions.logstats] INFO: Crawled 104 pages (at 4 pages/min), scraped 56 items (at 4 items/min)
+2026-12-04 00:18:59 [scrapy.extensions.logstats] INFO: Crawled 105 pages (at 2 pages/min), scraped 57 items (at 2 items/min)
+2026-12-04 00:19:29 [scrapy.extensions.logstats] INFO: Crawled 106 pages (at 2 pages/min), scraped 58 items (at 2 items/min)
+2026-12-04 00:19:59 [scrapy.extensions.logstats] INFO: Crawled 108 pages (at 4 pages/min), scraped 60 items (at 4 items/min)
+2026-12-04 00:20:29 [scrapy.extensions.logstats] INFO: Crawled 109 pages (at 2 pages/min), scraped 61 items (at 2 items/min)
+2026-12-04 00:20:59 [scrapy.extensions.logstats] INFO: Crawled 110 pages (at 2 pages/min), scraped 62 items (at 2 items/min)
+2026-12-04 00:21:29 [scrapy.extensions.logstats] INFO: Crawled 111 pages (at 2 pages/min), scraped 63 items (at 2 items/min)
+2026-12-04 00:21:59 [scrapy.extensions.logstats] INFO: Crawled 113 pages (at 4 pages/min), scraped 65 items (at 4 items/min)
+2026-12-04 00:22:29 [scrapy.extensions.logstats] INFO: Crawled 114 pages (at 2 pages/min), scraped 66 items (at 2 items/min)
+2026-12-04 00:22:59 [scrapy.extensions.logstats] INFO: Crawled 116 pages (at 4 pages/min), scraped 68 items (at 4 items/min)
+2026-12-04 00:23:29 [scrapy.extensions.logstats] INFO: Crawled 117 pages (at 2 pages/min), scraped 69 items (at 2 items/min)
+2026-12-04 00:23:59 [scrapy.extensions.logstats] INFO: Crawled 118 pages (at 2 pages/min), scraped 70 items (at 2 items/min)
+2026-12-04 00:24:29 [scrapy.extensions.logstats] INFO: Crawled 119 pages (at 2 pages/min), scraped 71 items (at 2 items/min)
+2026-12-04 00:24:59 [scrapy.extensions.logstats] INFO: Crawled 121 pages (at 4 pages/min), scraped 73 items (at 4 items/min)
+2026-12-04 00:25:29 [scrapy.extensions.logstats] INFO: Crawled 122 pages (at 2 pages/min), scraped 74 items (at 2 items/min)
+2026-12-04 00:25:59 [scrapy.extensions.logstats] INFO: Crawled 123 pages (at 2 pages/min), scraped 75 items (at 2 items/min)
+2026-12-04 00:26:29 [scrapy.extensions.logstats] INFO: Crawled 125 pages (at 4 pages/min), scraped 77 items (at 4 items/min)
+2026-12-04 00:26:59 [scrapy.extensions.logstats] INFO: Crawled 126 pages (at 2 pages/min), scraped 78 items (at 2 items/min)
+2026-12-04 00:27:29 [scrapy.extensions.logstats] INFO: Crawled 127 pages (at 2 pages/min), scraped 79 items (at 2 items/min)
+2026-12-04 00:27:59 [scrapy.extensions.logstats] INFO: Crawled 129 pages (at 4 pages/min), scraped 81 items (at 4 items/min)
+2026-12-04 00:28:29 [scrapy.extensions.logstats] INFO: Crawled 130 pages (at 2 pages/min), scraped 82 items (at 2 items/min)
+2026-12-04 00:28:59 [scrapy.extensions.logstats] INFO: Crawled 132 pages (at 4 pages/min), scraped 84 items (at 4 items/min)
+2026-12-04 00:29:29 [scrapy.extensions.logstats] INFO: Crawled 133 pages (at 2 pages/min), scraped 85 items (at 2 items/min)
+2026-12-04 00:29:59 [scrapy.extensions.logstats] INFO: Crawled 134 pages (at 2 pages/min), scraped 86 items (at 2 items/min)
+2026-12-04 00:30:29 [scrapy.extensions.logstats] INFO: Crawled 136 pages (at 4 pages/min), scraped 88 items (at 4 items/min)
+2026-12-04 00:30:59 [scrapy.extensions.logstats] INFO: Crawled 137 pages (at 2 pages/min), scraped 89 items (at 2 items/min)
+2026-12-04 00:31:29 [scrapy.extensions.logstats] INFO: Crawled 139 pages (at 4 pages/min), scraped 91 items (at 4 items/min)
+2026-12-04 00:31:59 [scrapy.extensions.logstats] INFO: Crawled 140 pages (at 2 pages/min), scraped 92 items (at 2 items/min)
+2026-12-04 00:32:29 [scrapy.extensions.logstats] INFO: Crawled 141 pages (at 2 pages/min), scraped 93 items (at 2 items/min)
+2026-12-04 00:32:59 [scrapy.extensions.logstats] INFO: Crawled 143 pages (at 4 pages/min), scraped 95 items (at 4 items/min)
+2026-12-04 00:33:29 [scrapy.extensions.logstats] INFO: Crawled 143 pages (at 0 pages/min), scraped 95 items (at 0 items/min)
+2026-12-04 00:33:59 [scrapy.extensions.logstats] INFO: Crawled 143 pages (at 0 pages/min), scraped 95 items (at 0 items/min)
+2026-12-04 00:34:29 [scrapy.extensions.logstats] INFO: Crawled 143 pages (at 0 pages/min), scraped 95 items (at 0 items/min)
+2026-12-04 00:34:59 [scrapy.extensions.logstats] INFO: Crawled 143 pages (at 0 pages/min), scraped 95 items (at 0 items/min)
+2026-12-04 00:35:29 [scrapy.extensions.logstats] INFO: Crawled 143 pages (at 0 pages/min), scraped 95 items (at 0 items/min)
+2026-12-04 00:35:59 [scrapy.extensions.logstats] INFO: Crawled 143 pages (at 0 pages/min), scraped 95 items (at 0 items/min)
+2026-12-04 00:36:29 [scrapy.extensions.logstats] INFO: Crawled 143 pages (at 0 pages/min), scraped 95 items (at 0 items/min)
+2026-12-04 00:36:59 [scrapy.extensions.logstats] INFO: Crawled 143 pages (at 0 pages/min), scraped 95 items (at 0 items/min)
+2026-12-04 00:36:59 [scrapy.downloadermiddlewares.retry] ERROR: Gave up retrying <GET https://apply.workable.com/api/v1/widget/accounts/blueground?details=true> (failed 3 times): No route to host: 51: Network is unreachable.
+2026-12-04 00:37:29 [scrapy.extensions.logstats] INFO: Crawled 143 pages (at 0 pages/min), scraped 96 items (at 2 items/min)
+2026-12-04 00:37:49 [scrapy.downloadermiddlewares.retry] ERROR: Gave up retrying <GET https://apply.workable.com/api/v1/widget/accounts/skroutz?details=true> (failed 3 times): No route to host: 51: Network is unreachable.
+2026-12-04 00:37:59 [scrapy.extensions.logstats] INFO: Crawled 143 pages (at 0 pages/min), scraped 97 items (at 2 items/min)
+2026-12-04 00:38:29 [scrapy.extensions.logstats] INFO: Crawled 143 pages (at 0 pages/min), scraped 97 items (at 0 items/min)
+2026-12-04 00:38:59 [scrapy.extensions.logstats] INFO: Crawled 143 pages (at 0 pages/min), scraped 97 items (at 0 items/min)
+2026-12-04 00:39:29 [scrapy.extensions.logstats] INFO: Crawled 143 pages (at 0 pages/min), scraped 97 items (at 0 items/min)
+2026-12-04 00:39:59 [scrapy.extensions.logstats] INFO: Crawled 143 pages (at 0 pages/min), scraped 97 items (at 0 items/min)
+2026-12-04 00:40:29 [scrapy.extensions.logstats] INFO: Crawled 143 pages (at 0 pages/min), scraped 97 items (at 0 items/min)
+2026-12-04 00:40:59 [scrapy.extensions.logstats] INFO: Crawled 143 pages (at 0 pages/min), scraped 97 items (at 0 items/min)
+2026-12-04 00:41:29 [scrapy.extensions.logstats] INFO: Crawled 143 pages (at 0 pages/min), scraped 97 items (at 0 items/min)
+2026-12-04 00:41:59 [scrapy.extensions.logstats] INFO: Crawled 143 pages (at 0 pages/min), scraped 97 items (at 0 items/min)
+2026-12-04 00:42:29 [scrapy.extensions.logstats] INFO: Crawled 143 pages (at 0 pages/min), scraped 97 items (at 0 items/min)
+2026-12-04 00:42:59 [scrapy.extensions.logstats] INFO: Crawled 143 pages (at 0 pages/min), scraped 97 items (at 0 items/min)
+2026-12-04 00:43:29 [scrapy.extensions.logstats] INFO: Crawled 143 pages (at 0 pages/min), scraped 97 items (at 0 items/min)
+2026-12-04 00:43:39 [scrapy.downloadermiddlewares.retry] ERROR: Gave up retrying <GET https://api.lever.co/v0/postings/jumpcloud?mode=json> (failed 3 times): DNS lookup failed: no results for hostname lookup: api.lever.co.
+2026-12-04 00:43:59 [scrapy.extensions.logstats] INFO: Crawled 143 pages (at 0 pages/min), scraped 98 items (at 2 items/min)
+2026-12-04 00:44:19 [scrapy.downloadermiddlewares.retry] ERROR: Gave up retrying <GET https://api.lever.co/v0/postings/pigment?mode=json> (failed 3 times): DNS lookup failed: no results for hostname lookup: api.lever.co.
+2026-12-04 00:44:29 [scrapy.extensions.logstats] INFO: Crawled 143 pages (at 0 pages/min), scraped 99 items (at 2 items/min)
+2026-12-04 00:44:59 [scrapy.extensions.logstats] INFO: Crawled 143 pages (at 0 pages/min), scraped 99 items (at 0 items/min)
+2026-12-04 00:44:59 [scrapy.downloadermiddlewares.retry] ERROR: Gave up retrying <GET https://api.lever.co/v0/postings/spotify?mode=json> (failed 3 times): DNS lookup failed: no results for hostname lookup: api.lever.co.
+2026-12-04 00:45:29 [scrapy.extensions.logstats] INFO: Crawled 143 pages (at 0 pages/min), scraped 100 items (at 2 items/min)
+2026-12-04 00:45:39 [scrapy.downloadermiddlewares.retry] ERROR: Gave up retrying <GET https://api.lever.co/v0/postings/paytm?mode=json> (failed 3 times): DNS lookup failed: no results for hostname lookup: api.lever.co.
+2026-12-04 00:45:59 [scrapy.extensions.logstats] INFO: Crawled 143 pages (at 0 pages/min), scraped 101 items (at 2 items/min)
+2026-12-04 00:46:19 [scrapy.downloadermiddlewares.retry] ERROR: Gave up retrying <GET https://api.lever.co/v0/postings/nium?mode=json> (failed 3 times): DNS lookup failed: no results for hostname lookup: api.lever.co.

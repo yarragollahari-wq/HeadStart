@@ -1,0 +1,399 @@
+
+### components/dashboard/enterprise/EmailTemplatesContent.tsx
+- Edit <element:ChevronRight></element:ChevronRight>
+- Template not found
+- Go back to templates
+- <element:Save></element:Save> Save Template
+- <element:div></element:div> Saving...
+- Insert Placeholder
+- Subject Line
+- Enter email subject...
+- Email Body (HTML)
+- Edit
+- Preview
+- Subject:
+- Invite user
+- Invite users who don't yet have an account to sign up
+- Welcome email
+- Sent when a new user successfully registers on your platform
+- Reset password
+- Allow users to reset their password if they forget it
+- Verify email
+- Sent to verify a user's email address
+
+### components/dashboard/enterprise/EnterpriseDashboard.tsx
+- #000000
+- Preview
+- Upload a file
+- or drag and drop
+- <element:Edit></element:Edit> Edit User
+- <element:Trash2></element:Trash2> Delete User
+- Stripe Payment Configuration
+- Manage your Stripe keys and payment settings
+- Webhook Configuration
+- Webhook Endpoint URL
+- Add this URL to your Stripe Webhook settings in the Stripe Dashboard
+- Stripe Webhook Secret
+- whsec_...
+- Your Stripe secret key and webhook secret are encrypted and stored securely. Never share these keys publicly.
+- Stripe Secret Key
+- sk_live_...
+- Stripe Pricing Table Script
+- <script async src="https://js.stripe.com/v3/pricing-table.js"></script>
+<stripe-pricing-table pricing-table-id="prctbl_..." publishable-key="pk_live_..."></stripe-pricing-table>
+- Paste the full Stripe pricing table embed code from your Stripe Dashboard
+- No Payment Configuration
+- Configure Stripe payment settings to enable subscriptions for your agency.
+- <element:Plus></element:Plus> Add Payment Configuration
+- Custom Pricing Plans
+- Manage subscription plans for your agency
+- <element:Plus></element:Plus> Add Plan
+- Edit
+- No custom pricing plans configured.
+- Add plans to track your Stripe pricing.
+- Brand
+- Brand Settings
+- Custom Domain
+- Brand Settings
+- SSO & Auth
+- Brand Settings
+- Emails
+- Brand Settings
+- Payments
+- Payments
+- Integrations
+- Integrations
+- SSO & Authentication
+- Manage sign-on tokens and authentication controls
+- No Secret Key Generated
+- Generate a secret key to enable SSO authentication for your agency.
+- <element:Key></element:Key> Generate Secret Key
+- <element:RefreshCw></element:RefreshCw> Generating...
+- <element:Copy></element:Copy> Copy
+- <element:RefreshCw></element:RefreshCw> Regenerate
+- Regenerating will invalidate all existing SSO tokens. Users will need to re-authenticate.
+- SSO Secret Key
+- Signs JWT tokens for Single Sign-On
+- <element:Save></element:Save> Save
+- <element:div></element:div> Saving...
+- Email Configuration
+- Configure your sending infrastructure and email templates
+- Custom SMTP Server
+- Connect your own email provider for complete control
+- Your Agency Name
+- Email Sender Name
+- noreply@youragency.com
+- Email Address
+- For Gmail and other providers, use app-specific passwords instead of your regular password.
+- smtp.gmail.com
+- SMTP Host
+- 587
+- Port
+- your-email@gmail.com
+- Username
+- Enter SMTP password
+- SMTP Password
+- None
+- TLS (Recommended)
+- SSL
+- Encryption Method
+- TLS is recommended for most providers (Gmail, Outlook, etc.)
+- SMTP Connection:
+- <element:Check></element:Check> Test Connection
+- <element:Clock></element:Clock> Testing...
+- Email Service
+- Email Templates
+- Customize automated communications sent to your users
+- <element:Save></element:Save> Save
+- <element:div></element:div> Saving...
+- Payments
+- Manage payments and subscription plans
+- <element:Save></element:Save> Save
+- <element:div></element:div> Saving...
+- Integrations
+- Connect third-party tools to your platform
+- GTM-XXXXXXX
+- GTM Container ID
+- Format: GTM- followed by alphanumeric characters
+- Google Tag Manager
+- Manage all your analytics scripts in one place
+- Enable chat support to configure the Intercom App ID.
+- e.g. z7nkvmwy
+- Intercom App ID
+- Lowercase alphanumeric characters only
+- Intercom Chat
+- In-app messaging and support widget
+- <element:Save></element:Save> Save
+- <element:div></element:div> Saving...
+- Brand Identity
+- Define how your platform appears to every user
+- Your Agency Name
+- Agency Name
+- support@youragency.com
+- Support Email
+- Contact email used for customer support
+- Agency Information
+- Your agency's public-facing name and contact
+- Favicon
+- .ico or .png, 32x32px recommended
+- Company Logo (Horizontal)
+- .png, .svg, max 5MB, transparent background
+- Logo & Visual Assets
+- Branding shown across your platform
+- Primary Color
+- Buttons, CTAs, links
+- Secondary Color
+- Hover states, highlights
+- Brand Colors
+- Applied across buttons, links, and UI accents
+- https://youragency.com/terms
+- Terms of Service URL
+- https://youragency.com/privacy
+- Privacy Policy URL
+- Legal & Policy URLs
+- Custom Domain
+- Point your own domain to your branded platform
+- resume.youragency.com
+- Setup Guide
+- <element:div></element:div> Saving...
+- Custom Domain
+- Use your own domain to keep users fully within your brand experience
+- Verification Status:
+- Refresh
+- DNS Records
+- Add these to your DNS provider to complete verification
+- Type
+- Name
+- Value
+- Copy
+- Domain
+- SSO & Authentication
+- Manage sign-on tokens and authentication controls
+- No Secret Key Generated
+- Generate a secret key to enable SSO authentication for your agency.
+- <element:Key></element:Key> Generate Secret Key
+- <element:RefreshCw></element:RefreshCw> Generating...
+- <element:Copy></element:Copy> Copy
+- <element:RefreshCw></element:RefreshCw> Regenerate
+- Copy this key now and store it safely. It will not be shown again.
+- For security the key is shown only once, when it is generated. If you no longer have it, regenerate it and copy the new key.
+- Regenerating will invalidate all existing SSO tokens. Users will need to re-authenticate.
+- SSO Secret Key
+- Signs JWT tokens for Single Sign-On
+- <element:Save></element:Save> Save
+- <element:div></element:div> Saving...
+- Email Configuration
+- Configure your sending infrastructure and email templates
+- Custom SMTP Server
+- Connect your own email provider for complete control
+- Your Agency Name
+- Email Sender Name
+- noreply@youragency.com
+- Email Address
+- For Gmail and other providers, use app-specific passwords instead of your regular password.
+- smtp.gmail.com
+- SMTP Host
+- 587
+- Port
+- your-email@gmail.com
+- Username
+- Enter SMTP password
+- SMTP Password
+- None
+- TLS (Recommended)
+- SSL
+- Encryption Method
+- TLS is recommended for most providers (Gmail, Outlook, etc.)
+- SMTP Connection:
+- <element:Check></element:Check> Test Connection
+- <element:Clock></element:Clock> Testing...
+- Email Service
+- Email Templates
+- Customize automated communications sent to your users
+- <element:Save></element:Save> Save
+- <element:div></element:div> Saving...
+- Payments
+- Manage payments and subscription plans
+- <element:Save></element:Save> Save
+- <element:div></element:div> Saving...
+- Integrations
+- Connect third-party tools to your platform
+- GTM-XXXXXXX
+- GTM Container ID
+- Format: GTM- followed by alphanumeric characters
+- Google Tag Manager
+- Manage all your analytics scripts in one place
+- Enable chat support to configure the Intercom App ID.
+- e.g. z7nkvmwy
+- Intercom App ID
+- Lowercase alphanumeric characters only
+- Intercom Chat
+- In-app messaging and support widget
+- <element:Save></element:Save> Save
+- <element:div></element:div> Saving...
+- Brand Identity
+- Define how your platform appears to every user
+- Your Agency Name
+- Agency Name
+- support@youragency.com
+- Support Email
+- Contact email used for customer support
+- Agency Information
+- Your agency's public-facing name and contact
+- Favicon
+- .ico or .png, 32x32px recommended
+- Company Logo (Horizontal)
+- .png, .svg, max 5MB, transparent background
+- Logo & Visual Assets
+- Branding shown across your platform
+- Primary Color
+- Buttons, CTAs, links
+- Secondary Color
+- Hover states, highlights
+- Brand Colors
+- Applied across buttons, links, and UI accents
+- https://youragency.com/terms
+- Terms of Service URL
+- https://youragency.com/privacy
+- Privacy Policy URL
+- Legal & Policy URLs
+- Custom Domain
+- Point your own domain to your branded platform
+- resume.youragency.com
+- Setup Guide
+- <element:div></element:div> Saving...
+- Custom Domain
+- Use your own domain to keep users fully within your brand experience
+- Verification Status:
+- Refresh
+- DNS Records
+- Add these to your DNS provider to complete verification
+- Type
+- Name
+- Value
+- Copy
+- Domain
+- Close
+- Add Pricing Plan
+- Edit Pricing Plan
+- Plan Name *
+- Enterprise pro plan
+- Payment Provider Price ID
+- price_1ABC...
+- Find this in your Stripe dashboard under Products
+- <element:div></element:div> Saving...
+- Cancel
+- Billing Model
+- Recurring
+- One time
+- Lifetime
+- Duration
+- Bill Every
+- 1
+- Interval
+- Day
+- Week
+- Month
+- Year
+- Currency
+- USD — US dollar
+- CAD — Canadian dollar
+- EUR — Euro
+- GBP — British pound
+- INR — Indian rupee
+- AUD — Australian dollar
+- Price
+- $$
+- 99.99
+- Description
+- Full-featured enterprise plan with all premium features
+- Settings
+- User Management
+- Close
+- Regenerate SSO Secret Key
+- Keep this key secure. Regenerating will invalidate all existing SSO tokens and users will need to re-authenticate.
+- Cancel
+- Close
+- Add Pricing Plan
+- Edit Pricing Plan
+- Plan Name *
+- Enterprise pro plan
+- Payment Provider Price ID
+- price_1ABC...
+- Find this in your Stripe dashboard under Products
+- <element:div></element:div> Saving...
+- Cancel
+- Billing Model
+- Recurring
+- One time
+- Lifetime
+- Duration
+- Bill Every
+- 1
+- Interval
+- Day
+- Week
+- Month
+- Year
+- Currency
+- USD — US dollar
+- CAD — Canadian dollar
+- EUR — Euro
+- GBP — British pound
+- INR — Indian rupee
+- AUD — Australian dollar
+- Price
+- $$
+- 99.99
+- Description
+- Full-featured enterprise plan with all premium features
+- Settings
+- User Management
+- Close
+- Regenerate SSO Secret Key
+- Keep this key secure. Regenerating will invalidate all existing SSO tokens and users will need to re-authenticate.
+- Cancel
+
+### components/dashboard/enterprise/UserManagementContent.tsx
+- <element:Edit></element:Edit> Edit User
+- <element:Trash2></element:Trash2> Delete User
+- Subscription Expires On
+- Registered Users
+- Subscribed Users
+- Free Users
+- Max Subscribed Users
+- Total Resumes Count
+- User Management
+- Manage your team members and their roles
+- <element:Plus></element:Plus> Add New User
+- All Status
+- Active
+- Not Subscribed
+- Search by name or email...
+- All Roles
+- User
+- End Date
+- Created
+- Actions
+- Role
+- Status
+- Start Date
+- Fetching Users...
+- Add New User
+- Edit User
+- Name *
+- Jessica
+- End date must be on or after the start date.
+- Add User
+- Update User
+- Email *
+- jessica@email.com
+- Role *
+- Select Role
+- Start Date
+- End Date
+- Close
+- Delete user
+- Are you sure you want to delete <element:span><expression/></element:span>? This action cannot be undone.
+- Delete
+- Cancel

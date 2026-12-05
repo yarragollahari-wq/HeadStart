@@ -1,0 +1,92 @@
+
+### components/dashboard/resumeup-gpt/v2/BuilderChatV2.tsx
+- Undo
+- Undo the last change
+- Undo
+- Redo
+- Redo the last undone change
+- Redo
+- Ask me to improve, restyle, or check anything...
+- Undo
+- Undo the last change
+- Undo
+- Redo
+- Redo the last undone change
+- Redo
+- Ask me to improve, restyle, or check anything...
+
+### components/dashboard/resumeup-gpt/v2/ChatShell.tsx
+- Bot
+- Bot
+- Copy
+- Copy
+- Regenerate
+- Regenerate
+- Attach files
+- Attach files (images, PDF, text, Word)
+- Send
+- Send
+- Stop generating
+- Stop
+- Copy
+- Copy
+- Regenerate
+- Regenerate
+- Scroll to bottom
+- Scroll to bottom
+- Attach files
+- Attach files (images, PDF, text, Word)
+- Send
+- Send
+- Stop generating
+- Stop
+- Scroll to bottom
+- Scroll to bottom
+
+### components/dashboard/resumeup-gpt/v2/CoverLetterChatV2.tsx
+- How can I make your cover letter shine?
+
+### components/dashboard/resumeup-gpt/v2/DashboardChatV2.tsx
+- Tell me about the role you're targeting...
+- Tell me about the role you're targeting...
+
+### components/dashboard/resumeup-gpt/v2/attachments.tsx
+- Remove attachment
+
+### components/dashboard/resumeup-gpt/v2/tool-ui/OnboardingToolUIs.tsx
+- This step wasn't finished.
+- Click to upload
+- or drag and drop
+- .pdf, .docx (max 2MB)
+- Reading your resume…
+- Remove file
+- No resumes yet — try uploading one instead.
+- More resumes
+- Loading...
+- Upload your resume
+- Upload Resume
+- Choose Existing Resume
+- Build from Profile
+- Start from Scratch
+- Pick one of your resumes
+- Paste the job description
+- Job description
+- Paste the job description here...
+- Skip
+- Continue
+- Open in builder
+- Create resume
+- Build from profile
+- Save to profile
+
+### components/dashboard/resumeup-gpt/v2/tool-ui/ProfileToolUIs.tsx
+- Update your profile?
+- (cleared)
+- Cancel
+- Save to profile
+- Saving...
+
+### components/dashboard/resumeup-gpt/v2/tool-ui/ResumeToolUIs.tsx
+- ATS check wasn't started.
+- Run ATS check
+- Reading your ATS report...

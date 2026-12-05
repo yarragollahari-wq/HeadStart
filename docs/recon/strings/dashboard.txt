@@ -1,0 +1,521 @@
+
+### components/dashboard/DashboardHeader.tsx
+- User Management
+- Enterprise
+- Profile
+- Dashboard
+- My Documents
+- Resumes
+- Cover Letters
+- Resignation Letters
+- Jobs<element:span>New</element:span>
+- Contacts
+- Mock Interviews<element:span>Beta</element:span>
+- Free Tools
+- Account Settings
+- Dashboard
+- My Documents
+- Resumes
+- Cover Letters
+- Resignation Letters
+- Jobs
+- Contacts
+- Open main menu
+- Close menu
+- <element:Image></element:Image> Chrome Extension<element:div><element:ChromeExtensionExternalLinkIcon></element:ChromeExtensionExternalLinkIcon></element:div>
+- <element:Image></element:Image> Upgrade
+- premium
+- User Management
+- Enterprise
+- Dashboard
+- My Documents
+- Resumes
+- Cover Letters
+- Resignation Letters
+- Jobs<element:span>New</element:span>
+- Contacts
+- Mock Interviews<element:span>Beta</element:span>
+- Free Tools
+- Account Settings
+- Dashboard
+- My Documents
+- Resumes
+- Cover Letters
+- Resignation Letters
+- Jobs
+- Contacts
+- Open main menu
+- Close menu
+- <element:Image></element:Image> Chrome Extension<element:div><element:ChromeExtensionExternalLinkIcon></element:ChromeExtensionExternalLinkIcon></element:div>
+- <element:Image></element:Image> Upgrade
+- premium
+- User Management
+- Enterprise
+- Dashboard
+- My Documents
+- Resumes
+- Cover Letters
+- Resignation Letters
+- Jobs<element:span>New</element:span>
+- Contacts
+- Twinny
+- Mock Interviews<element:span>Beta</element:span>
+- Free Tools
+- Account Settings
+- Dashboard
+- My Documents
+- Resumes
+- Cover Letters
+- Resignation Letters
+- Jobs
+- Contacts
+- Open main menu
+- Close menu
+- <element:Image></element:Image> Chrome Extension<element:div><element:ChromeExtensionExternalLinkIcon></element:ChromeExtensionExternalLinkIcon></element:div>
+- <element:Image></element:Image> Upgrade
+- premium
+- User Management
+- Enterprise
+- Dashboard
+- My Documents
+- Resumes
+- Cover Letters
+- Resignation Letters
+- Jobs<element:span>New</element:span>
+- Job Tracker
+- Contacts
+- Mock Interviews<element:span>Beta</element:span>
+- Free Tools
+- User Management
+- Account Settings
+- Enterprise
+- Twinny
+- Dashboard
+- Resumes
+- Cover Letters
+- Resignation Letters
+- Contacts
+- My Documents
+- Resumes
+- Cover Letters
+- Resignation Letters
+- Contacts
+- Jobs<element:span>New</element:span>
+- Mock Interviews<element:span>Beta</element:span>
+- Free Tools
+- Dashboard
+- Account Settings
+- My Documents
+- Resumes
+- Cover Letters
+- Resignation Letters
+- Job Tracker
+- Contacts
+- Dashboard
+- My Documents
+- Resumes
+- Cover Letters
+- Resignation Letters
+- Contacts
+- Jobs
+- Open main menu
+- Close menu
+- <element:Image></element:Image> Chrome Extension<element:div><element:ChromeExtensionExternalLinkIcon></element:ChromeExtensionExternalLinkIcon></element:div>
+- <element:Image></element:Image> Upgrade
+- premium
+- Open main menu
+- Close menu
+- <element:Image></element:Image> Upgrade
+- premium
+- Preferences
+- MCP Server
+- <element:Image></element:Image> Chrome Extension<element:div><element:ChromeExtensionExternalLinkIcon></element:ChromeExtensionExternalLinkIcon></element:div>
+- User Management
+- Enterprise
+- Dashboard
+- My Documents
+- Resumes
+- Cover Letters
+- Resignation Letters
+- Jobs<element:span>New</element:span>
+- Job Tracker
+- Contacts
+- Job Tracker
+- Contacts
+- Mock Interviews<element:span>Beta</element:span>
+- Free Tools
+- Account Settings
+- Dashboard
+- My Documents
+- Resumes
+- Cover Letters
+- Resignation Letters
+- Job Tracker
+- Job Tracker
+- Contacts
+- Contacts
+- Open main menu
+- Close menu
+- <element:Image></element:Image> Upgrade
+- premium
+- Preferences
+- MCP Server
+- <element:Image></element:Image> Chrome Extension<element:div><element:ChromeExtensionExternalLinkIcon></element:ChromeExtensionExternalLinkIcon></element:div>
+- User Management
+- Enterprise
+- Dashboard
+- My Documents
+- Resumes
+- Cover Letters
+- Resignation Letters
+- Jobs<element:span>New</element:span>
+- Contacts
+- Mock Interviews<element:span>Beta</element:span>
+- Free Tools
+- Mock Interviews<element:span>Beta</element:span>
+- Free Tools
+- Account Settings
+- Dashboard
+- My Documents
+- Resumes
+- Cover Letters
+- Resignation Letters
+- Jobs
+- Contacts
+- Open main menu
+- Close menu
+- <element:Image></element:Image> Upgrade
+- premium
+- Preferences
+- MCP Server
+- <element:Image></element:Image> Chrome Extension<element:div><element:ChromeExtensionExternalLinkIcon></element:ChromeExtensionExternalLinkIcon></element:div>
+
+### components/dashboard/DashboardShell.tsx
+- Back
+
+### components/dashboard/DashboardSidebar.tsx
+- Recommended
+- Tracker
+- Auto Apply
+- User Management
+- Enterprise
+- Profile
+- Dashboard
+- My Documents
+- Resumes
+- Cover Letters
+- Resignation Letters
+- Jobs<element:span>New</element:span>
+- Contacts
+- Mock Interviews<element:span>Beta</element:span>
+- Free Tools
+- Dashboard
+- My Documents
+- Resumes
+- Cover Letters
+- Resignation Letters
+- Jobs
+- Contacts
+- User Management
+- Account Settings
+- Enterprise
+- Dashboard
+- My Documents
+- Resumes
+- Cover Letters
+- Resignation Letters
+- Jobs<element:span>New</element:span>
+- Contacts
+- Mock Interviews<element:span>Beta</element:span>
+- Free Tools
+- Dashboard
+- My Documents
+- Resumes
+- Cover Letters
+- Resignation Letters
+- Jobs
+- Contacts
+- User Management
+- Account Settings
+- Enterprise
+- Dashboard
+- My Documents
+- Resumes
+- Cover Letters
+- Resignation Letters
+- Jobs<element:span>New</element:span>
+- Contacts
+- Twinny
+- Mock Interviews<element:span>Beta</element:span>
+- Free Tools
+- <element:Image></element:Image> Chrome Extension<element:div><element:ChromeExtensionExternalLinkIcon></element:ChromeExtensionExternalLinkIcon></element:div>
+- <element:Image></element:Image> Upgrade
+- premium
+- User Management
+- Enterprise
+- Resumes
+- Cover Letters
+- Resignation Letters
+- Twinny
+- Dashboard
+- Resumes
+- Cover Letters
+- Resignation Letters
+- Contacts
+- My Documents
+- Resumes
+- Cover Letters
+- Resignation Letters
+- Contacts
+- Jobs<element:span>New</element:span>
+- Mock Interviews<element:span>Beta</element:span>
+- Free Tools
+- Free Tools
+- Dashboard
+- Account Settings
+- My Documents
+- Resumes
+- Cover Letters
+- Resignation Letters
+- Contacts
+- Jobs
+- My Documents
+- Resumes
+- Cover Letters
+- Resignation Letters
+- Jobs<element:span>New</element:span>
+- Job Tracker
+- Contacts
+- Job Tracker
+- Contacts
+- Mock Interviews<element:span>Beta</element:span>
+- Free Tools
+- <element:Image></element:Image> Chrome Extension<element:div><element:ChromeExtensionExternalLinkIcon></element:ChromeExtensionExternalLinkIcon></element:div>
+- <element:Image></element:Image> Upgrade
+- premium
+- User Management
+- Account Settings
+- Enterprise
+- Resumes
+- Cover Letters
+- Resignation Letters
+- Twinny
+- Job Tracker
+- Contacts
+- Dashboard
+- Resumes
+- Cover Letters
+- Resignation Letters
+- My Documents
+- Resumes
+- Cover Letters
+- Resignation Letters
+- Contacts
+- Jobs<element:span>New</element:span>
+- Mock Interviews<element:span>Beta</element:span>
+- Free Tools
+- Mock Interviews<element:span>Beta</element:span>
+- Free Tools
+- Dashboard
+- Account Settings
+- My Documents
+- Resumes
+- Cover Letters
+- Resignation Letters
+- Contacts
+- Jobs
+- Contacts
+- <element:Image></element:Image> Chrome Extension<element:div><element:ChromeExtensionExternalLinkIcon></element:ChromeExtensionExternalLinkIcon></element:div>
+- <element:Image></element:Image> Upgrade
+- premium
+- Account Settings
+- <element:Image></element:Image> Upgrade
+- premium
+- Preferences
+- <element:Image></element:Image> Chrome Extension<element:div><element:ChromeExtensionExternalLinkIcon></element:ChromeExtensionExternalLinkIcon></element:div>
+- MCP Server
+- <element:Image></element:Image> Upgrade
+- premium
+- <element:Image></element:Image> Chrome Extension<element:div><element:ChromeExtensionExternalLinkIcon></element:ChromeExtensionExternalLinkIcon></element:div>
+- <element:Image></element:Image> Upgrade
+- premium
+- Preferences
+- MCP Server
+- <element:Image></element:Image> Chrome Extension<element:div><element:ChromeExtensionExternalLinkIcon></element:ChromeExtensionExternalLinkIcon></element:div>
+- <element:Image></element:Image> Upgrade
+- premium
+- Preferences
+- MCP Server
+- <element:Image></element:Image> Chrome Extension<element:div><element:ChromeExtensionExternalLinkIcon></element:ChromeExtensionExternalLinkIcon></element:div>
+- Jobs
+- Chrome Extension
+- Chrome Extension
+- Upgrade
+- Upgrade
+- <element:Image></element:Image> Chrome Extension<element:div><element:ChromeExtensionExternalLinkIcon></element:ChromeExtensionExternalLinkIcon></element:div>
+- <element:Image></element:Image> Upgrade
+- premium
+
+### components/dashboard/EditControlPop.tsx
+- Editing Conflict Detected
+- This resume is either currently being edited or was recently edited on another browser or device. Would you like to take control and continue editing here?
+- Continue Editing Here
+- Go Back to Dashboard
+
+### components/dashboard/MoreToolsContainer.tsx
+- Build Tailored Resume
+- Upload your existing resume or choose from saved resumes to tailor for a specific job posting.
+- Resume Analysis – Score Checker
+- Get AI-powered resume reviews with ATS checks, keyword match, and an overall score.
+- ResumeGPT - Resume Assistant
+- Build, tailor for jobs, and review your resume — just by chatting.
+- Optimize Your LinkedIn
+- Make your profile job-ready with AI tips and job-specific resume tailoring.
+- Job Tracker
+- Save, Tailor Resumes, Cover letters, and track all your jobs at one place. easy to remember.
+- Cover Letter Generator
+- Create personalized cover letters with AI help and job-specific customization.
+- Mock Interviews
+- Practice for your next interview with AI-powered mock interviews.
+- Build Tailored Resume
+- Upload your existing resume or choose from saved resumes to tailor for a specific job posting.
+- Resume Analysis – Score Checker
+- Get AI-powered resume reviews with ATS checks, keyword match, and an overall score.
+- ResumeGPT - Resume Assistant
+- Build, tailor for jobs, and review your resume — just by chatting.
+- Optimize Your LinkedIn
+- Make your profile job-ready with AI tips and job-specific resume tailoring.
+- Job Tracker
+- Save, Tailor Resumes, Cover letters, and track all your jobs at one place. easy to remember.
+- Cover Letter Generator
+- Create personalized cover letters with AI help and job-specific customization.
+- Mock Interviews
+- Practice for your next interview with AI-powered mock interviews.
+- Jobs Matched to You
+- New postings scored against your profile every day. Open a match, tailor your resume in one click, and apply.
+- Build Tailored Resume
+- Upload your existing resume or choose from saved resumes to tailor for a specific job posting.
+- Resume Analysis – Score Checker
+- Get AI-powered resume reviews with ATS checks, keyword match, and an overall score.
+- ResumeGPT - Resume Assistant
+- Build, tailor for jobs, and review your resume — just by chatting.
+- Optimize Your LinkedIn
+- Make your profile job-ready with AI tips and job-specific resume tailoring.
+- Job Tracker
+- Save, Tailor Resumes, Cover letters, and track all your jobs at one place. easy to remember.
+- Cover Letter Generator
+- Create personalized cover letters with AI help and job-specific customization.
+- Mock Interviews
+- Practice for your next interview with AI-powered mock interviews.
+- Jobs Matched to You
+- New postings scored against your profile every day. Open a match, tailor your resume in one click, and apply.
+- Twinny – an AI version of you
+- Twinny – a resume reimagined
+- Publish your Twinny
+- Your Twinny
+- Built from your resume. Recruiters and AI hiring agents ask it about your work, and you see every question.
+- Built from your resume. Recruiters and AI hiring agents ask it about your work, and you see every question.
+- Your Twinny is built. Publish it to get a link recruiters and AI hiring agents can chat with.
+- It's live. Share your link, see what recruiters and AI hiring agents ask, and teach it new stories.
+- Build Tailored Resume
+- Upload your existing resume or choose from saved resumes to tailor for a specific job posting.
+- Resume Analysis – Score Checker
+- Get AI-powered resume reviews with ATS checks, keyword match, and an overall score.
+- ResumeGPT - Resume Assistant
+- Build, tailor for jobs, and review your resume — just by chatting.
+- Optimize Your LinkedIn
+- Make your profile job-ready with AI tips and job-specific resume tailoring.
+- Job Tracker
+- Save, Tailor Resumes, Cover letters, and track all your jobs at one place. easy to remember.
+- Cover Letter Generator
+- Create personalized cover letters with AI help and job-specific customization.
+- Mock Interviews
+- Practice for your next interview with AI-powered mock interviews.
+- Jobs Matched to You
+- New postings scored against your profile every day. Open a match, tailor your resume in one click, and apply.
+- Twinny – a resume reimagined
+- Publish your Twinny
+- Your Twinny
+- Built from your resume. Recruiters and AI hiring agents ask it about your work, and you see every question.
+- Your Twinny is built. Publish it to get a link recruiters and AI hiring agents can chat with.
+- It's live. Share your link, see what recruiters and AI hiring agents ask, and teach it new stories.
+- Build Tailored Resume
+- Upload your existing resume or choose from saved resumes to tailor for a specific job posting.
+- Resume Analysis – Score Checker
+- Get AI-powered resume reviews with ATS checks, keyword match, and an overall score.
+- ResumeGPT - Resume Assistant
+- Build, tailor for jobs, and review your resume — just by chatting.
+- Optimize Your LinkedIn
+- Make your profile job-ready with AI tips and job-specific resume tailoring.
+- Job Tracker
+- Save, Tailor Resumes, Cover letters, and track all your jobs at one place. easy to remember.
+- Cover Letter Generator
+- Create personalized cover letters with AI help and job-specific customization.
+- Mock Interviews
+- Practice for your next interview with AI-powered mock interviews.
+
+### components/dashboard/MyDocumentsContainer.tsx
+- My Resumes
+- Build, generate, tailor, and optimize your documents for every opportunity.
+- View All<element:svg><element:path></element:path></element:svg>
+- <element:svg><element:path></element:path></element:svg> New Resume
+- No resumes found
+- Get started by creating a new resume.
+- Fetching your resumes...
+
+### components/dashboard/NavNewBadge.tsx
+- New
+
+### components/dashboard/SkilllsSelector.tsx
+-  <element:FaArrowLeft></element:FaArrowLeft>Back 
+- Proceed
+- Select Skills
+- Most Important Skills
+- The core requirements for this role. Skills you already have are pre-selected — select any others you can back up.
+- Good to Have
+- Secondary skills mentioned in the job description. Skills you already have are pre-selected.
+- Please try again after sometime or reach out to us through chat or at <element:span>help@resumeup.com</element:span>
+- Close
+- Extracting keywords from job description...
+-  <element:FaArrowLeft></element:FaArrowLeft>Back 
+- Proceed
+- Select Skills
+- Most Important Skills
+- The core requirements for this role. Skills you already have are pre-selected — select any others you can back up.
+- Good to Have
+- Secondary skills mentioned in the job description. Skills you already have are pre-selected.
+- Please try again after sometime or reach out to us through chat or at <element:span>help@resumeup.com</element:span>
+- Close
+- Extracting keywords from job description...
+-  <element:FaArrowLeft></element:FaArrowLeft>Back 
+- Proceed
+- Select Skills
+- Most Important Skills
+- The core requirements for this role. Skills you already have are pre-selected — select any others you can back up.
+- Good to Have
+- Secondary skills mentioned in the job description. Skills you already have are pre-selected.
+- Please try again after sometime or reach out to us through chat or at <element:span>help@resumeup.com</element:span>
+- Close
+- Extracting keywords from job description...
+
+### components/dashboard/WelcomeContainer.tsx
+- Welcome 
+- ! 👋
+- Pick up where you left off. Build, tailor, and land your next role faster. 
+- Background Pattern
+- Craft Resume for Every Job, Your Way!
+- Smarter, faster, and tailored to you — however you start.
+- <element:BuildResumeButton></element:BuildResumeButton> Build from Profile
+- <element:BuilderToolIcon></element:BuilderToolIcon> Start from Scratch
+- <element:LinkedIconButton></element:LinkedIconButton> Import from LinkedIn
+- <element:UploadIconButton></element:UploadIconButton> Upload Resume
+- Supercharge your resume using AI ✨
+- 😔 Oops! You are out of your free credits.
+- premium
+-  left
+- Your Resumeup credits are about to run out. Upgrade to Pro for unlimited access ⚡
+- <element:Image></element:Image> Upgrade
+- premium
+- Build with AI <element:span>(<expression/> credits)</element:span>
+- <element:Image></element:Image> Upgrade
+- premium

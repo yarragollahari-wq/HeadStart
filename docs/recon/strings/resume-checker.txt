@@ -1,0 +1,42 @@
+
+### components/resume-checker/ResumeCheckerPopScreenFirst.tsx
+- Upload Your Resume to Check Score
+- click to upload or drag and drop
+- Remove
+- Job Description
+- Paste the targeting job description here to get started
+- Check ATS Score
+- Supercharge your resume using AI ✨
+- 😔 Oops! You are out of your free credits.
+- premium
+- {credits.credit_balance}/{credits.total_credits} left
+- Your Resumeup credits are about to run out. Upgrade to Pro for unlimited access ⚡
+- <element:Image></element:Image> Upgrade
+- premium
+- Check with AI 
+- credits)
+- <element:Image></element:Image> Upgrade
+- premium
+- Please try again after sometime or reach out to us throughchat or at <element:span>help@{config.domainName}</element:span>
+- Close
+- Home
+- Upload Your Resume to Check Score
+- click to upload or drag and drop
+- Remove
+- Job Description
+- Paste the targeting job description here to get started
+- Check ATS Score
+- Supercharge your resume using AI ✨
+- 😔 Oops! You are out of your free credits.
+- premium
+- {credits.credit_balance}/{credits.total_credits} left
+- Your Resumeup credits are about to run out. Upgrade to Pro for unlimited access ⚡
+- <element:Image></element:Image> Upgrade
+- premium
+- Check with AI 
+- credits)
+- <element:Image></element:Image> Upgrade
+- premium
+- Please try again after sometime or reach out to us throughchat or at <element:span>help@{config.domainName}</element:span>
+- Close
+- Home

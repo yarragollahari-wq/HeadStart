@@ -1,0 +1,213 @@
+
+### components/AgencyUnavailable.tsx
+- We are not able to load this site right now. Please check back a little later.
+- We are not able to load this site right now. Please contact {name} support for help.
+- Need help in the meantime? Write to <element:a>{supportEmail}</element:a>
+- This website is currently unavailable
+
+### components/FontAndColorSetting .jsx
+- Font:
+- Default
+- Try Colors:
+- Reset color
+- Choose custom color
+- #000000
+- Enter hex color
+- Choose color
+- Choose color
+- All
+- ATS Friendly
+- Modern Layout
+- Visually Rich
+
+### components/PricingCardsPopScreen.tsx
+- Pricing
+- Upgrade to Premium
+
+### components/SearchContactsModel.tsx
+- Search contacts
+- search
+- Searching contacts...
+- No contacts found,
+- add new contact
+- Search results for <element:span>{searchQuery}</element:span>
+- Attach
+- Email not added yet
+- Phone not added yet
+
+### components/SignInPage.tsx
+- auth tabs
+- Login
+- Register
+- <expression/> Login With Google
+- OR
+- <element:span>*</element:span>Email
+- example@email.com
+- Please enter your email
+- <element:span>*</element:span>Password
+- password
+- Please enter your password
+- Forgot Password?
+- Login
+- <expression/> Register With Google
+- OR
+- <element:span>*</element:span>Email
+- example@email.com
+- Please enter your email
+- <element:span>*</element:span>Password
+- password
+- Please enter your password
+- I agree to the <expression/> and <expression/>
+- Register
+- Reset Password
+- Enter your email, we will send you a verification code to reset your password
+- example@email.com
+- Please enter your email
+- Back to Login
+- Send Reset Code
+- Verify your Email
+- We've sent a verification code to your email.
+- code
+- Resend <expression/>
+- Verify
+- auth tabs
+- Login
+- Register
+- <expression/> Login With Google
+- OR
+- <element:span>*</element:span>Email
+- example@email.com
+- Please enter your email
+- <element:span>*</element:span>Password
+- password
+- Please enter your password
+- Forgot Password?
+- Login
+- <expression/> Register With Google
+- OR
+- <element:span>*</element:span>Email
+- example@email.com
+- Please enter your email
+- <element:span>*</element:span>Password
+- password
+- Please enter your password
+- I agree to the <expression/> and <expression/>
+- Register
+- Reset Password
+- Enter your email, we will send you a verification code to reset your password
+- example@email.com
+- Please enter your email
+- Back to Login
+- Send Reset Code
+- Verify your Email
+- We've sent a verification code to your email.
+- code
+- Resend <expression/>
+- Verify
+- auth tabs
+- Login
+- Register
+- <expression/> Login With Google
+- OR
+- <element:span>*</element:span>Email
+- example@email.com
+- Please enter your email
+- <element:span>*</element:span>Password
+- password
+- Please enter your password
+- Forgot Password?
+- Login
+- <expression/> Register With Google
+- OR
+- <element:span>*</element:span>Email
+- example@email.com
+- Please enter your email
+- <element:span>*</element:span>Password
+- password
+- Please enter your password
+- I agree to the <expression/> and <expression/>
+- Register
+- Reset Password
+- Enter your email, we will send you a verification code to reset your password
+- example@email.com
+- Please enter your email
+- Back to Login
+- Send Reset Code
+- Verify your Email
+- We've sent a verification code to your email.
+- code
+- Resend <expression/>
+- Verify
+- auth tabs
+- Login
+- Register
+- <expression/> Login With Google
+- OR
+- <element:span>*</element:span>Email
+- example@email.com
+- Please enter your email
+- <element:span>*</element:span>Password
+- password
+- Please enter your password
+- Forgot Password?
+- Login
+- <expression/> Register With Google
+- OR
+- <element:span>*</element:span>Email
+- example@email.com
+- Please enter your email
+- <element:span>*</element:span>Password
+- password
+- Please enter your password
+- I agree to the <expression/> and <expression/>
+- Register
+- Reset Password
+- Enter your email, we will send you a verification code to reset your password
+- example@email.com
+- Please enter your email
+- Back to Login
+- Send Reset Code
+- Verify your Email
+- We've sent a verification code to your email.
+- code
+- Resend <expression/>
+- Verify
+- auth tabs
+- Login
+- Register
+- <expression/> Login With Google
+- OR
+- <element:span>*</element:span>Email
+- example@email.com
+- Please enter your email
+- <element:span>*</element:span>Password
+- password
+- Please enter your password
+- Forgot Password?
+- Login
+- <expression/> Register With Google
+- OR
+- <element:span>*</element:span>Email
+- example@email.com
+- Please enter your email
+- <element:span>*</element:span>Password
+- password
+- Please enter your password
+- I agree to the <expression/> and <expression/>
+- Register
+- Reset Password
+- Enter your email, we will send you a verification code to reset your password
+- example@email.com
+- Please enter your email
+- Back to Login
+- Send Reset Code
+- Verify your Email
+- We've sent a verification code to your email.
+- code
+- Resend <expression/>
+- Verify
+
+### components/UpgradeButton.tsx
+- You're a Pro ⚡ user! You already have access to this template - start building your resume now!
+- <element:Image></element:Image> Upgrade
+- premium

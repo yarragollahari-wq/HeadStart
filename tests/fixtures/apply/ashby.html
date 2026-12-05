@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Data Engineer @ Initech</title>
+<style>body{font-family:sans-serif;max-width:760px;margin:auto}.ashby-application-form-field-entry{margin:12px 0}._option._active{background:#222;color:#fff}[role=listbox] li{cursor:pointer;padding:4px}</style></head><body>
+<!-- Replicates the jobs.ashbyhq.com/{org}/{id}/application markup (yes/no buttons, typeahead, autofill uploader). -->
+<div class="ashby-job-posting-heading"><h1>Data Engineer</h1></div>
+<div class="ashby-application-form-container" id="form-container">
+ <form class="ashby-application-form" onsubmit="return false">
+  <div class="ashby-application-form-field-entry"><label class="ashby-application-form-question-title" for="_systemfield_name">Name<span class="_required_1">*</span></label><input id="_systemfield_name" name="_systemfield_name" type="text" required placeholder="Type here..."></div>
+  <div class="ashby-application-form-field-entry"><label class="ashby-application-form-question-title" for="_systemfield_email">Email<span class="_required_1">*</span></label><input id="_systemfield_email" name="_systemfield_email" type="email" required placeholder="hello@example.com..."></div>
+  <div class="ashby-application-form-field-entry"><label class="ashby-application-form-question-title" for="_systemfield_resume">Resume<span class="_required_1">*</span></label>
+   <div class="ashby-application-form-autofill-uploader"><button type="button" onclick="document.getElementById('_systemfield_resume').click()">Upload File</button><input id="_systemfield_resume" name="_systemfield_resume" type="file" required style="display:none"></div></div>
+  <div class="ashby-application-form-field-entry"><label class="ashby-application-form-question-title" for="9a1f6e0c-phone">Phone Number</label><input id="9a1f6e0c-phone" name="9a1f6e0c-phone" type="tel"></div>
+  <div class="ashby-application-form-field-entry"><label class="ashby-application-form-question-title" for="loc-input">Location<span class="_required_1">*</span></label>
+   <div class="_typeahead"><input id="loc-input" role="combobox" aria-controls="loc-list" aria-expanded="false" aria-autocomplete="list" required autocomplete="off"><ul id="loc-list" role="listbox" style="display:none"></ul></div></div>
+  <div class="ashby-application-form-field-entry" data-field-id="c3d0a7b2-sponsor"><label class="ashby-application-form-question-title">Will you now or in the future require visa sponsorship?<span class="_required_1">*</span></label>
+   <div class="_yesno_container"><button type="button" class="_option">Yes</button><button type="button" class="_option">No</button></div></div>
+  <div class="ashby-application-form-field-entry"><label class="ashby-application-form-question-title" for="1b7e-project">Tell us about a data pipeline you built.<span class="_required_1">*</span></label><textarea id="1b7e-project" name="1b7e-project" required></textarea></div>
+  <div class="ashby-application-form-field-entry"><label class="ashby-application-form-question-title" for="2c8f-linkedin">LinkedIn</label><input id="2c8f-linkedin" name="2c8f-linkedin" type="text"></div>
+ </form>
+ <button class="ashby-application-form-submit-button" type="submit" id="ashby-submit">Submit Application</button>
+</div>
+<script>
+const LOCS = ["Hyderabad, Telangana, India", "Bengaluru, Karnataka, India", "London, United Kingdom", "New York, NY, United States"];
+const inp = document.getElementById("loc-input"), list = document.getElementById("loc-list");
+inp.addEventListener("input", () => {
+  const q = inp.value.split(",")[0].trim().toLowerCase();
+  list.innerHTML = LOCS.filter((l) => q && l.toLowerCase().includes(q)).map((l) => `<li role="option">${l}</li>`).join("");
+  list.style.display = list.children.length ? "block" : "none"; inp.setAttribute("aria-expanded", String(!!list.children.length));
+  inp.dataset.chosen = "";
+});
+list.addEventListener("click", (e) => { const li = e.target.closest("[role=option]"); if (!li) return; inp.value = li.textContent; inp.dataset.chosen = "1"; list.style.display = "none"; });
+let sponsor = null;
+document.querySelectorAll("._yesno_container ._option").forEach((b) => b.addEventListener("click", () => { document.querySelectorAll("._yesno_container ._option").forEach((x) => x.classList.remove("_active")); b.classList.add("_active"); b.setAttribute("aria-pressed", "true"); sponsor = b.textContent; }));
+document.getElementById("ashby-submit").addEventListener("click", async () => {
+  document.querySelectorAll("._error").forEach((x) => x.remove());
+  const req = ["_systemfield_name", "_systemfield_email", "1b7e-project"].filter((id) => !document.getElementById(id).value);
+  if (!document.getElementById("_systemfield_resume").files.length) req.push("resume");
+  if (inp.dataset.chosen !== "1") req.push("location");
+  if (!sponsor) req.push("sponsor");
+  if (req.length) { document.getElementById("form-container").insertAdjacentHTML("afterbegin", `<div class="_error" role="alert">Missing entry for required field: ${req.join(", ")}</div>`); return; }
+  await fetch("/submit/ashby", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ name: document.getElementById("_systemfield_name").value, location: inp.value, sponsor, resume: document.getElementById("_systemfield_resume").files[0].name }) });
+  document.getElementById("form-container").innerHTML = '<div class="ashby-application-form-success-container"><h2>Thanks for applying!</h2><p>Your application was successfully submitted. We\'ll contact you if there are next steps.</p></div>';
+});
+</script>
+</body></html>

@@ -1,0 +1,464 @@
+
+### components/dashboard/resumes/builder/AdditionalSections.jsx
+- <element:FaPlus></element:FaPlus> Add New Section
+
+### components/dashboard/resumes/builder/AnalyzationCard.jsx
+- Your resume hasn't been analyzed yet
+- Analysis update required
+- Get detailed insights and suggestions to improve your resume's effectiveness and increase your chances of landing interviews.
+- We have a better new version of analysis available. Please analyze again to get the latest insights and suggestions.
+- Analyze My Resume
+- Re-analyze My Resume
+- Analyzing...
+- Resume Score
+- Re-analyse
+- We have corrected few elements in your resume and updated.<element:span>See what's improved</element:span>
+- What has been auto-corrected/improved
+- We have Analyzed your resume in 
+-  language.
+- Click here to change
+- Change Resume Language
+- The selected language will be used by the AI Checker to analyze your resume content.
+
+### components/dashboard/resumes/builder/BuilderHeader.jsx
+- Back
+- Dashboard
+- Back to Dashboard
+- Resume score
+- Re-analyse
+- Analyzing...
+
+### components/dashboard/resumes/builder/BuilderSection.jsx
+- Drag to reorder
+- Done
+
+### components/dashboard/resumes/builder/BuilderSubSection.jsx
+- Drag to reorder
+- Category (Programming, Web etc)
+- Save
+
+### components/dashboard/resumes/builder/BuilderTabs.tsx
+- scrollable auto tabs example
+- Editor
+- Preview
+- ResumeGPT
+- Report
+
+### components/dashboard/resumes/builder/ButtonPopCustom.tsx
+- Choose 
+-  Description
+- Supercharge Your 
+-  Using AI ✨
+
+### components/dashboard/resumes/builder/ButtonPopCustomChat.tsx
+- Supercharge Your 
+-  Using AI ✨
+- Optional: You can provide any instructions you'd like the AI to follow when generating the summary.
+- Add measurable results (numbers, percentages, or achievements) to your bullet points.
+- Generate With AI
+- Supercharge Your <expression/> Using AI ✨
+
+### components/dashboard/resumes/builder/DateInputWithCheckbox.jsx
+- Present
+
+### components/dashboard/resumes/builder/EditableModal.tsx
+- No AI Suggestions Available
+- We couldn't generate AI suggestions for this section. Please edit manually to make improvements.
+- Close
+- Add with AI - 
+- Below are AI-powered suggestions—pick any (or all) to add missing keywords and give your resume a sharper edge.
+- After Correction
+- Apply
+
+### components/dashboard/resumes/builder/ExtraFieldsManager.jsx
+- <function:translateField/>(<function:translateField/>, <function:translateField/> etc)
+
+### components/dashboard/resumes/builder/IndexReport.tsx
+- Index
+- No issues
+- issues
+
+### components/dashboard/resumes/builder/JobDescription.jsx
+- Job Icon
+- Add the job description for accurate suggestions to improve your ATS score...
+- Job description:
+- Edit Icon
+- Done
+
+### components/dashboard/resumes/builder/JobDescriptionReport.tsx
+- Job Description
+- Job description required!
+- 90% of Qualified Candidates Get Rejected by ATS: Your resume may look perfect but still fail keyword matching. Add the job description now to reveal what the ATS is secretly searching for in your application!
+- Add job description
+- Cancel
+- Save
+- Update Job Description
+
+### components/dashboard/resumes/builder/JobDescriptionTailoring.tsx
+- High Impact
+- Soft skills demonstrate your interpersonal abilities and work style. Including these in your resume helps employers understand how you'll fit into their team culture.
+- Hard Skills are crucial for Applicant Tracking Systems (ATS) because they act as the blueprint for the hiring process, defining the role, responsibilities, and required skills.
+- All good with 
+-  present in resume
+- Soft
+- Hard
+-  Skill
+- Job<element:span> Description Count</element:span>
+- Resume <element:span>Count</element:span>
+- Add with AI
+- Added
+- Add All to Skills Section
+- Requirements Analysis
+- Job description required for this section to tailor your resume as per ATS as they act as the blueprint for the hiring process, defining the role, responsibilities
+- Job Description Tailoring
+- Job Description Tailoring
+- No issues
+- issues
+- issue
+
+### components/dashboard/resumes/builder/MustHaveSections.tsx
+- Must-Have Sections
+- Must-Have Sections
+- No issues
+- Must-Have Sections
+- No issues
+- Must-Have Sections
+
+### components/dashboard/resumes/builder/NavigateButton.jsx
+- Dashboard
+-  Go to Builder
+
+### components/dashboard/resumes/builder/PremiumSection.tsx
+- <element:Image></element:Image> Upgrade to Premium
+- Premium
+
+### components/dashboard/resumes/builder/ProfilePicUpload.jsx
+- Click to upload
+- or
+- Drag and drop
+- profile picture
+- Edit
+
+### components/dashboard/resumes/builder/RecruiterChecks.tsx
+- Fix all with AI
+- High Impact
+- Contact Information
+- Your contact information is complete and properly formatted.
+- Contact Information
+- Update Contact Information
+- Missing Fields
+- Your resume has all required fields completed.
+- Missing Fields
+- Update Missing Fields
+- Measurable Results and Strong Action Verbs
+- Your resume includes measurable results that demonstrate your impact.
+- Measurable Results and Strong Action Verbs
+- Impress recruiters fast: lead with strong verbs, follow with measurable results, and make it crystal-clear how you moved the needle.
+- Fix with AI
+- Avoid Buzzwords
+- Your resume avoids overused buzzwords that can make your resume sound generic.
+- Avoid Buzzwords
+- Generic buzzwords don't show employers your true value and make your resume blend in with others. Highlight real accomplishments instead to showcase your unique strengths.
+- Personal Pronouns
+- Your resume avoids personal pronouns like "I," "me," and "my," which is preferred in professional resumes.
+- Personal Pronouns
+- Remove personal pronouns to write professionally and save space on your resume. Focus on skills and results, and let your achievements shine.
+- Reverse Chronological Order
+- Your work experience is listed in the correct reverse chronological order.
+- Reverse Chronological Order
+- Fix with AI
+- Update Work Experience
+- Overused Keywords
+- Your resume has a good balance of keywords without overusing any specific terms.
+- Overused Keywords
+- Repeated 
+-  times
+- Important Content Checks
+- Your resume's headline and summary effectively communicate your value proposition.
+- Important Content Checks
+- Your resume's headline and summary are critical for making a strong first impression.
+- Resume Summary
+- Resume Summary
+- Fix with AI
+- Resume Headline
+- Your resume's headline effectively communicates your value proposition.
+- Resume Headline
+- Fix with AI
+- Recruiter Checks
+- No issues
+
+### components/dashboard/resumes/builder/ResumeDiffModal.tsx
+- Before
+- No work experience found.
+- After Correction
+- No work experience found.
+- Apply
+- Fix with AI - Reverse Chronological Order
+- Compare your resume before and after AI suggestions. Click Apply to update your resume.
+
+### components/dashboard/resumes/builder/SectionFormModal.tsx
+- Add More
+- Cancel
+- Save
+- Saving...
+- Delete Section
+- Edit Section Name
+- Enter section name
+- Save
+- Cancel
+
+### components/dashboard/resumes/builder/SkillBuilder.jsx
+- Skill (Python, Java, etc.)
+- Save
+
+### components/dashboard/resumes/builder/SkillCategoriesManager.jsx
+- Drag to reorder
+- Done
+
+### components/dashboard/resumes/builder/SpellingGrammerReadability.tsx
+- Fix with AI
+- <element:Image></element:Image> Upgrade to Premium
+- Premium
+- High Impact
+- Spelling Mistakes
+- Your resume has no spelling mistakes.
+- Spelling Mistakes
+- Passive Voice
+- Your resume avoids passive voice, ensuring clarity and directness.
+- Passive Voice
+- Revise Passive Voice:
+- Active Voice:
+- Number of Bullet Points
+- Your sections have an appropriate number of bullet points or sentences.
+- Number of Bullet Points
+- Work Experience Bullet Points
+- Your work experience has an appropriate number of bullet points (12-20).
+- Work Experience Bullet Points
+- Content Readability
+- Your content is clear and readable.
+- Content Readability
+- Ensure every section stays concise and easy to read for recruiters and ATS systems.
+- Grammar & Readability
+- Grammar & Readability
+- No issues
+- issues
+- issue
+
+### components/dashboard/resumes/display/DashboadResumes.tsx
+- Build a new resume
+- We'll guide you through each section
+- <element:svg><element:path></element:path></element:svg> New Resume
+- No resumes found
+- Get started by creating a new resume.
+- Fetching your resumes...
+
+### components/dashboard/resumes/display/DashboardButtonPop.jsx
+- ...
+- <element:FiDownload></element:FiDownload> Download
+- <element:FiFileText></element:FiFileText> Tailor to JD
+- <element:IoDuplicateOutline></element:IoDuplicateOutline> Duplicate
+- <element:GoPencil></element:GoPencil> Rename
+- <element:MdDeleteOutline></element:MdDeleteOutline> Delete
+- Get Unlimited ATS Friendly Downloads with Pro
+- <element:Image></element:Image> Upgrade
+- premium
+- ...
+- <element:FiDownload></element:FiDownload> Download
+- <element:FiFileText></element:FiFileText> Tailor to JD
+- <element:IoDuplicateOutline></element:IoDuplicateOutline> Duplicate
+- <element:GoPencil></element:GoPencil> Rename
+- <element:MdDeleteOutline></element:MdDeleteOutline> Delete
+- Get Unlimited ATS Friendly Downloads with Pro
+- <element:Image></element:Image> Upgrade
+- premium
+- ...
+- <element:FiDownload></element:FiDownload> Download
+- <element:FiFileText></element:FiFileText> Tailor to JD
+- <element:IoDuplicateOutline></element:IoDuplicateOutline> Duplicate
+- <element:GoPencil></element:GoPencil> Rename
+- <element:MdDeleteOutline></element:MdDeleteOutline> Delete
+
+### components/dashboard/resumes/display/DashboardDeleteModel.jsx
+- Are you sure want to delete the resume "<expression/>"
+- Yes
+- Deleting resume...
+
+### components/dashboard/resumes/display/DashboardResumeCard.jsx
+- premium
+- Pro ⚡ users can access this template for Free
+- Edit
+- Done
+- Updated <function:dateFormat/>
+- Check Resume Score
+- Resume Score: 
+
+### components/dashboard/resumes/display/DownloadPop.tsx
+- Download Resume
+- <element:svg><element:path></element:path></element:svg> Download
+- Resume Title
+- SDE - III Resume - Google
+- Download Format
+- PDF
+- DOCX
+- Your resume styles won't be downloaded as is in DOCX format!
+
+### components/dashboard/resumes/display/DuplicateModelResume.jsx
+- Duplicate Resume
+- Name
+- Enter name
+- Duplicate
+- Duplicating resume...
+
+### components/dashboard/resumes/display/TailorToJD.jsx
+- Tailor Resume to Job Description
+- Name
+- Enter name
+- Job Description
+- Paste the targeting job description here to get started
+
+### components/dashboard/resumes/flow-pop-screens/CategorySelection.jsx
+- Job Title*
+- e.g. Software Engineer, Business Analyst
+- Additional Details
+- Highlights of your resume like Achievements, Certifications or any other things. Anything that gives you an extra edge over the other candidates.
+- Next
+- Company Name
+- e.g. Google, Microsoft
+- Skills*
+- e.g. Python, React, Project Management
+- Job Description
+- Paste the targeting job description here to get started
+- Professional Experience*
+
+### components/dashboard/resumes/flow-pop-screens/LinkedinImport.tsx
+- Import Your LinkedIn Profile
+- Extension is NOT installed
+- Extension is installed
+- To get started with LinkedIn import, follow these steps:
+- Click the "Install Extension" button below
+- Add our extension to Chrome when prompted
+- After Installing Return to this page to continue
+- Install Extension
+- Once installed, return to this page to continue.
+- Follow these steps to import your LinkedIn profile:
+- Enter your LinkedIn profile URL in the field below
+- If you cannot find the "Generate Resume with LinkedIn" button, check if your signed in to our extension, then go to Optimize LinkedIn Profile > Generate Resume with LinkedIn
+- Click "Continue" to open your LinkedIn profile
+- Look for our extension in the right side of your browser on the LinkedIn page
+- Click "Generate Resume with LinkedIn" in the extension
+- Your resume will be generated and opened in our Resume Builder
+- Cancel
+- Continue
+- your-profile-name
+- Importing your LinkedIn profile, please wait...
+- Import Your LinkedIn Profile
+- Extension is NOT installed
+- Extension is installed
+- To get started with LinkedIn import, follow these steps:
+- Click the "Install Extension" button below
+- Add our extension to Chrome when prompted
+- After Installing Return to this page to continue
+- Install Extension
+- Once installed, return to this page to continue.
+- Follow these steps to import your LinkedIn profile:
+- Enter your LinkedIn profile URL in the field below
+- If you cannot find the "Generate Resume with LinkedIn" button, check if your signed in to our extension, then go to Optimize LinkedIn Profile > Generate Resume with LinkedIn
+- Click "Continue" to open your LinkedIn profile
+- Look for our extension in the right side of your browser on the LinkedIn page
+- Click "Generate Resume with LinkedIn" in the extension
+- Your resume will be generated and opened in our Resume Builder
+- Cancel
+- Continue
+- your-profile-name
+- Importing your LinkedIn profile, please wait...
+
+### components/dashboard/resumes/flow-pop-screens/TemplateContainer.jsx
+- Fetching Templates
+- Selected
+- premium
+- Pro ⚡ users can access this template for Free
+- Use Template
+- Use Template
+
+### components/dashboard/resumes/preview/AnalyzerBanner.tsx
+- 💯 Make Sure Your Resume Stands Out
+- Get an AI-powered review, ATS check, and a job-matching score to boost your chances
+- Check Score
+
+### components/dashboard/resumes/preview/ChangeTemplatePopModel.tsx
+- Choose template
+- Confirm
+- Confirm
+- premium
+- Pro ⚡ users can access this template for Free
+- Template change is not confirmed, Are you sure to exit?
+- No
+- Yes
+
+### components/dashboard/resumes/preview/DownloadPopModel.tsx
+- Download Your Resume
+- Try ResumeUp Analyzer
+- Get personalized insights and a detailed score to make your resume stand out.
+- Resume Name
+- Download Format
+- PDF
+- DOCX
+- Your resume styles wont be downloaded as it is in docx format!
+- Check resume score
+- Download Now
+
+### components/dashboard/resumes/preview/JobsPreviewCard.tsx
+- Jobs are live
+- Get jobs matched to this resume
+- New
+- Roles matched to your profile, scored daily.
+- Set your preferences once and every new posting is scored for you.
+- View matches
+- Set up
+- Dismiss
+
+### components/dashboard/resumes/preview/ResumeTemplateCard.tsx
+- premium
+- Pro ⚡ users can access this template for Free
+- Selected
+
+### components/dashboard/resumes/preview/SectionPositionManager.tsx
+- Done
+- Section Layout Manager
+- Section Order
+- Left Column
+- Right Column
+-  sections
+- Drop sections here
+
+### components/dashboard/resumes/preview/TwinnyPreviewCard.tsx
+- Let recruiters ask about this resume
+- Build your Twinny from it. It answers questions about your work, any time.
+- Build Twinny
+- Your Twinny is built
+- Publish it to get a link you can send with this resume.
+- Publish
+- Send your Twinny with this resume
+- Recruiters and AI hiring agents can ask it anything about your work.
+- Copy link
+- Twinny link copied
+- Couldn't copy the link. Open Twinny to copy it there.
+- New
+- Dismiss
+- Let recruiters ask about this resume
+- Build your Twinny from it. It answers questions about your work, any time.
+- Build Twinny
+- Your Twinny is built
+- Publish it to get a link you can send with this resume.
+- Publish
+- Add your Twinny to this resume
+- Its link goes in your contact details, so recruiters can ask it anything about your work.
+- Add to resume
+- Your Twinny is on this resume
+- Recruiters can open the link and ask it anything about your work.
+- Twinny link added to your resume
+- Your website and extra link are both in use, so we copied your Twinny link. Paste it where you like.
+- Your link fields are full. Open Twinny to copy its link.
+- New
+- <element:Check></element:Check> Added
+- Dismiss

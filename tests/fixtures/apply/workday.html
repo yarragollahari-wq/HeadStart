@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Sign In — Initrode Careers</title></head><body>
+<!-- A Workday-style board: sign in (or create an account) before the application form. -->
+<div data-automation-id="signInContent" id="signin">
+ <h2>Sign In</h2>
+ <div data-automation-id="formField-email"><label for="email">Email Address</label><input id="email" type="email" data-automation-id="email"></div>
+ <div data-automation-id="formField-password"><label for="password">Password</label><input id="password" type="password" data-automation-id="password"></div>
+ <button type="button" id="signin-btn" data-automation-id="signInSubmitButton">Sign In</button>
+ <div id="err" role="alert"></div>
+</div>
+<script>
+document.getElementById("signin-btn").onclick = () => {
+  if (document.getElementById("password").value !== "Corr3ct-Horse-Battery" || !document.getElementById("email").value) { document.getElementById("err").textContent = "Invalid email or password. Try again."; return; }
+  document.body.innerHTML = `<h2>My Information</h2><form onsubmit="return false">
+    <div data-automation-id="formField-legalNameSection_firstName"><label for="fn">Given Name(s) *</label><input id="fn" aria-required="true"></div>
+    <div data-automation-id="formField-legalNameSection_lastName"><label for="ln">Family Name *</label><input id="ln" aria-required="true"></div>
+    <div data-automation-id="formField-phone"><label for="ph">Phone Number *</label><input id="ph" type="tel" aria-required="true"></div>
+    <button type="button" data-automation-id="bottom-navigation-submit-button">Submit</button></form>`;
+};
+</script>
+</body></html>

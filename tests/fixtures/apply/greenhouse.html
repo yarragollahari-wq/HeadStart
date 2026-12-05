@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Job Application for Senior Software Engineer at Acme Robotics</title>
+<style>.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)} body{font-family:sans-serif;max-width:760px;margin:auto} .input-wrapper,.select__container,.file-upload{margin:10px 0} .helper-text--error{color:#c00}</style>
+</head><body>
+<!-- Replicates the job-boards.greenhouse.io application markup (2024+ React board). -->
+<div class="job__header"><h1 class="section-header section-header--large">Senior Software Engineer</h1><div class="job__location">Remote — United States</div></div>
+<div class="job__description body"><p>Acme Robotics builds warehouse robots. You will own our TypeScript platform.</p></div>
+<div id="app" class="application--container">
+<h2 class="section-header">Apply for this job</h2>
+<div class="captcha-slot"></div>
+<form id="application-form" class="application--form" novalidate>
+ <div class="application--questions">
+  <div class="input-wrapper"><div class="text-input-wrapper"><label id="first_name-label" for="first_name" class="label label">First Name<span aria-hidden="true">*</span></label><input id="first_name" class="input input__single-line" aria-describedby="first_name-description" aria-invalid="false" aria-required="true" autocomplete="given-name" type="text" maxlength="255"></div></div>
+  <div class="input-wrapper"><div class="text-input-wrapper"><label id="last_name-label" for="last_name" class="label label">Last Name<span aria-hidden="true">*</span></label><input id="last_name" class="input input__single-line" aria-required="true" autocomplete="family-name" type="text" maxlength="255"></div></div>
+  <div class="input-wrapper"><div class="text-input-wrapper"><label id="email-label" for="email" class="label label">Email<span aria-hidden="true">*</span></label><input id="email" class="input input__single-line" aria-required="true" autocomplete="email" type="text" maxlength="255"></div></div>
+  <div class="input-wrapper"><div class="text-input-wrapper"><label id="phone-label" for="phone" class="label label">Phone</label><input id="phone" class="input input__single-line" type="tel" autocomplete="tel" maxlength="255"></div></div>
+  <div class="file-upload" role="group" aria-labelledby="upload-label-resume"><div class="label upload-label" id="upload-label-resume">Resume/CV<span aria-hidden="true">*</span></div>
+   <div class="file-upload__wrapper"><button class="btn btn--pill" type="button" onclick="document.getElementById('resume').click()">Attach</button><input id="resume" class="visually-hidden" type="file" accept=".pdf,.doc,.docx,.txt,.rtf" aria-required="true" aria-labelledby="upload-label-resume"><span class="file-upload__filename" id="resume-name"></span></div></div>
+  <div class="file-upload" role="group" aria-labelledby="upload-label-cover_letter"><div class="label upload-label" id="upload-label-cover_letter">Cover Letter</div>
+   <div class="file-upload__wrapper"><button class="btn btn--pill" type="button">Attach</button><input id="cover_letter" class="visually-hidden" type="file" accept=".pdf,.doc,.docx,.txt,.rtf" aria-labelledby="upload-label-cover_letter"></div></div>
+  <div class="input-wrapper"><div class="text-input-wrapper"><label id="question_31021571002-label" for="question_31021571002" class="label label">LinkedIn Profile</label><input id="question_31021571002" class="input input__single-line" type="text" maxlength="255"></div></div>
+  <div class="select__container"><label id="question_31021573002-label" for="question_31021573002" class="label select__label">Are you legally authorized to work in the United States?<span aria-hidden="true">*</span></label>
+   <select id="question_31021573002" aria-required="true"><option value="">Select...</option><option value="1">Yes</option><option value="0">No</option></select></div>
+  <div class="select__container"><label for="question_31021574002" class="label select__label">Will you now or in the future require sponsorship for employment visa status?<span aria-hidden="true">*</span></label>
+   <select id="question_31021574002" aria-required="true"><option value="">Select...</option><option value="1">Yes</option><option value="0">No</option></select></div>
+  <div class="input-wrapper"><div class="text-input-wrapper"><label for="question_31021575002" class="label label">How did you hear about this job?<span aria-hidden="true">*</span></label><input id="question_31021575002" class="input input__single-line" aria-required="true" type="text"></div></div>
+  <div class="select__container"><label for="question_31021576002" class="label select__label">Did you use AI tools to write any part of this application?<span aria-hidden="true">*</span></label>
+   <select id="question_31021576002" aria-required="true"><option value="">Select...</option><option value="1">Yes</option><option value="0">No</option></select></div>
+  <div class="input-wrapper"><div class="text-input-wrapper"><label for="question_31021577002" class="label label">Why do you want to work at Acme Robotics?</label><textarea id="question_31021577002" class="input input__multi-line" rows="4"></textarea></div></div>
+  <div class="eeoc__container"><h3 class="section-header">Voluntary Self-Identification</h3>
+   <div class="select__container"><label for="gender" class="label select__label">Gender</label><select id="gender"><option value="">Select...</option><option value="1">Male</option><option value="2">Female</option><option value="3">Decline To Self Identify</option></select></div>
+   <div class="select__container"><label for="hispanic_ethnicity" class="label select__label">Are you Hispanic/Latino?</label><select id="hispanic_ethnicity"><option value="">Select...</option><option value="Yes">Yes</option><option value="No">No</option><option value="Decline To Self Identify">Decline To Self Identify</option></select></div>
+   <div class="select__container"><label for="veteran_status" class="label select__label">Veteran Status</label><select id="veteran_status"><option value="">Select...</option><option value="1">I am not a protected veteran</option><option value="2">I identify as one or more of the classifications of protected veteran</option><option value="3">I don't wish to answer</option></select></div>
+   <div class="select__container"><label for="disability_status" class="label select__label">Disability Status</label><select id="disability_status"><option value="">Select...</option><option value="1">Yes, I have a disability (or previously had a disability)</option><option value="2">No, I do not have a disability</option><option value="3">I do not want to answer</option></select></div>
+  </div>
+ </div>
+ <div class="application--submit"><button type="submit" class="btn btn--pill">Submit application</button></div>
+</form>
+</div>
+<script>
+const params = new URLSearchParams(location.search);
+if (params.get("captcha") === "1") document.querySelector(".captcha-slot").innerHTML = '<div class="g-recaptcha" data-sitekey="6Lc_fixture" style="width:304px;height:78px;border:1px solid #ccc">I\'m not a robot</div>';
+document.getElementById("resume").addEventListener("change", (e) => { document.getElementById("resume-name").textContent = e.target.files[0]?.name ?? ""; });
+document.getElementById("application-form").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  document.querySelectorAll(".helper-text--error").forEach((x) => x.remove());
+  let ok = true; const data = {};
+  for (const el of document.querySelectorAll("#application-form input, #application-form select, #application-form textarea")) {
+    const v = el.type === "file" ? (el.files[0]?.name ?? "") : el.value;
+    data[el.id] = v;
+    if (el.getAttribute("aria-required") === "true" && !v) { ok = false; el.setAttribute("aria-invalid", "true"); el.insertAdjacentHTML("afterend", '<div class="helper-text helper-text--error" role="alert">This field is required.</div>'); }
+  }
+  if (!ok) return;
+  await fetch("/submit/greenhouse", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(data) });
+  if (params.get("otp") === "1") {
+    document.getElementById("app").innerHTML = '<div class="security-code"><h2>Security code</h2><p>A security code was sent to your email. Copy and paste the 8-character code into the security code field to finish your application.</p><label for="security-input-0">Security code</label><input id="security-input-0" aria-label="Security code" maxlength="8"><button type="button" id="sec-submit">Submit</button><div id="sec-err" role="alert"></div></div>';
+    document.getElementById("sec-submit").onclick = async () => {
+      const code = document.getElementById("security-input-0").value.trim();
+      if (code !== "7X2KQ9PL") { document.getElementById("sec-err").textContent = "Incorrect security code"; return; }
+      await fetch("/submit/greenhouse-code", { method: "POST", body: code });
+      confirmPage();
+    };
+    return;
+  }
+  confirmPage();
+});
+function confirmPage() { history.pushState({}, "", location.pathname.replace(/\/?$/, "") + "/confirmation"); document.body.innerHTML = '<div class="application-confirmation"><h1 class="section-header">Thank you for applying.</h1><p>Your application has been received. If your application seems like a good fit for the position we will contact you soon.</p></div>'; }
+</script>
+</body></html>

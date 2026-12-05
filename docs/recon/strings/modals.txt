@@ -1,0 +1,197 @@
+
+### components/modals/BasePopUpModal.tsx
+- Download Now
+- Download Format
+- PDF
+- DOCX
+- DOCX export is only available in our default template. To keep your selected style, please download as PDF.
+- Generating Cover Letter...
+- Job description is missing!
+
+### components/modals/CoverLetterScoreChecker.tsx
+- Upload Your Cover Letter to Check Score
+- click to upload or drag and drop
+- Remove
+- Job Description
+- Paste the targeting job description here to get started
+- Supercharge your cover letter using AI ✨
+- Please try again after sometime or reach out to us throughchat or at <element:span>help@{config.domainName}</element:span>
+- Close
+- Home
+- Upload Your Cover Letter to Check Score
+- click to upload or drag and drop
+- Remove
+- Job Description
+- Paste the targeting job description here to get started
+- Supercharge your cover letter using AI ✨
+- Please try again after sometime or reach out to us throughchat or at <element:span>help@{config.domainName}</element:span>
+- Close
+- Home
+
+### components/modals/DashboardWelcomeModal.tsx
+- Welcome to ResumeUp.AI! 👋
+- Let's get your profile set up quickly. Choose the option that works best for you
+- click to upload or drag and drop
+- Supported formats: PDF or DOCX | Max file size: 2MB
+- Remove
+- Don't show this again on this device
+- I'll Do It Later
+- Supercharge your resume using AI ✨
+- 😔 Oops! You are out of your free credits.
+- premium
+- {credits.credit_balance}/{credits.total_credits} left
+- Your Resumeup credits are about to run out. Upgrade to Pro for unlimited access ⚡
+- <element:Image></element:Image> Upgrade
+- premium
+- Check with AI 
+- credits)
+- <element:Image></element:Image> Upgrade
+- premium
+- Please try again after sometime or reach out to us through chat or at <element:span>help@resumeup.com</element:span>
+- Close
+- Processing your file...
+
+### components/modals/GenerateWithAIModal.tsx
+- Tailor Your Resume with AI
+- Job Description <element:span>*</element:span>
+- Paste the job description here to get started
+- Add measurable results (numbers, percentages, or achievements) to your bullet points in the tailored resume.
+- Build Resume
+- Supercharge your resume using AI ✨
+- 😔 Oops! You are out of your free credits.
+- premium
+- {credits.credit_balance}/{credits.total_credits} left
+- Your Resumeup credits are about to run out. Upgrade to Pro for unlimited access ⚡
+- <element:Image></element:Image> Upgrade
+- premium
+- Build with AI <element:span><expression/></element:span>
+- <element:Image></element:Image> Upgrade
+- premium
+- Tailor Your Resume with AI
+- Job Description <element:span>*</element:span>
+- Paste the job description here to get started
+- Add measurable results (numbers, percentages, or achievements) to your bullet points in the tailored resume.
+- Build Resume
+- Supercharge your resume using AI ✨
+- 😔 Oops! You are out of your free credits.
+- premium
+- {credits.credit_balance}/{credits.total_credits} left
+- Your Resumeup credits are about to run out. Upgrade to Pro for unlimited access ⚡
+- <element:Image></element:Image> Upgrade
+- premium
+- Build with AI <element:span><expression/></element:span>
+- <element:Image></element:Image> Upgrade
+- premium
+
+### components/modals/JobDetailsModal.tsx
+- Fetching Industries and Experiences
+
+### components/modals/ProfilePageModal.tsx
+- Upload Your Resume to Auto-fill Your Profile
+- Upload Your Resume to Refill Your Profile
+- Save time and let our AI automatically extract details from your resume and fill your profile. No more manual typing.
+- Save time and let our AI automatically extract details from your resume and refill your profile. Your employment information will be preserved.
+- click to upload or drag and drop
+- Remove
+- Don't show this again on this device
+- I'll Do It Manually
+- Upload & Auto-fill My Profile
+- Supercharge your resume using AI ✨
+- 😔 Oops! You are out of your free credits.
+- premium
+- {credits.credit_balance}/{credits.total_credits} left
+- Your Resumeup credits are about to run out. Upgrade to Pro for unlimited access ⚡
+- <element:Image></element:Image> Upgrade
+- premium
+- Check with AI 
+- credits)
+- <element:Image></element:Image> Upgrade
+- premium
+- Oops! Something Went Wrong
+- We got unusual number of requests from your account.
+- You are not allowed to access this page
+- Please try again after sometime or reach out to us through chat or at <element:span>help@resumeup.com</element:span>
+- Close
+- Processing your file...
+
+### components/modals/ResumeModal.tsx
+- Build New Resume
+- Start with a blank template and guided steps
+- Import Existing Resume
+- Select or Drag and drop your current resume
+- Build Resume from Profile
+- Build job-ready resumes from your LinkedIn profile
+- Import Your LinkedIn Profile
+- Turn your LinkedIn data into a polished resume
+- 👋 Hey, How would you like to start your resume?
+- AI Assistance ✨
+- Supercharge your resume using AI ✨
+- 😔 Oops! You are out of your free credits.
+- premium
+- <expression/>/<expression/> left
+- Your Resumeup credits are about to run out. Upgrade to Pro for unlimited access ⚡
+- <element:Image></element:Image> Upgrade
+- premium
+- Build with AI <element:span>(<expression/> credits)</element:span>
+- <element:Image></element:Image> Upgrade
+- premium
+- 👋 Hey, How would you like to start your resume?
+- AI Assistance ✨
+- Supercharge your resume using AI ✨
+- 😔 Oops! You are out of your free credits.
+- premium
+- <expression/>/<expression/> left
+- Your Resumeup credits are about to run out. Upgrade to Pro for unlimited access ⚡
+- <element:Image></element:Image> Upgrade
+- premium
+- Build with AI <element:span>(<expression/> credits)</element:span>
+- <element:Image></element:Image> Upgrade
+- premium
+
+### components/modals/builder-modals/CoverLetterEditOptionsModal.tsx
+- Cover Letter Size
+- Change Template
+- Color
+- Font
+- Font: 
+- Print the cover letter in A4 size
+- A4
+- Print the cover letter in Letter size
+- Letter
+
+### components/modals/builder-modals/CoverLetterJDModal.tsx
+- Build Cover Letter
+- Job Description
+- Paste the job description here...
+
+### components/modals/builder-modals/EditOptionsModal.tsx
+- Preview Mode
+- Date Format
+- Resume Size
+- Field Display
+- Change Template
+- Color
+- Section Layout
+- Font
+- Font: 
+- Preview the resume with page breaks
+- Preview the resume in a continuous view without page breaks. Recommended for long resumes for better performance.
+- Display the date in the format of year and month
+- Year and Month
+- Display the date in the format of year only
+- Year Only
+- Display the date in the format of year and full month name
+- Year and Full Month
+- Print the resume in A4 size
+- A4
+- Print the resume in Letter size
+- Letter
+
+### components/modals/builder-modals/MoreOptionsModal.tsx
+- Build Cover Letter
+- Generating...
+- Translate Resume
+- Generating...
+- Loading...
+- Resume Language
+- Job description is missing!

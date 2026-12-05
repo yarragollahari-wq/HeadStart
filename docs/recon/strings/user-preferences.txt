@@ -1,0 +1,42 @@
+
+### components/dashboard/user-preferences/UserPreferences.tsx
+- Resume Preferences
+- Resume Preferences
+- Global settings can be changed in the resume builder for individual resumes.
+- Global settings can be changed in the resume builder for individual resumes.
+- <element:LuType></element:LuType> Font Family
+- This is the default font family that will be applied to your resumes.
+- Default
+- Each template uses its own default font
+- <element:LuCalendar></element:LuCalendar> Date Format
+- The chosen date format will be used by default in your resumes.
+- Year Only
+- Year and Full Month
+- Year and Month
+- Example: 2020 - Present, 2018 - 2019
+- Example: January 2020 - Present, March 2018 - December 2019
+- Example: Jan 2020 - Present, Mar 2018 - Dec 2019
+- Year and Month
+- Example: Jan 2020 - Present, Mar 2018 - Dec 2019
+- Year Only
+- Example: 2020 - Present, 2018 - 2019
+- Year and Full Month
+- Example: January 2020 - Present, March 2018 - December 2019
+- <element:LuTag></element:LuTag> Resume/Cover Letter Name Format
+- Sets the default title (and download filename) for new documents. Resumes and cover letters are configured separately. You can still rename any document individually.
+- Preview:
+- Example: <expression/>
+- Example: {option.example}
+- Letter case
+- <element:MdAutoGraph></element:MdAutoGraph> Measurable Results
+- Add measurable results (numbers, percentages, or achievements) to your bullet points in the tailored resume.
+- Include measurable results
+- Yes
+- Exclude measurable results
+- No
+- <element:LuGlobe></element:LuGlobe> Language
+- The selected language will be used by the AI Writer when generating your resume content.
+- (<expression/>)
+- <element:LuFileText></element:LuFileText> Resume Template
+- This template will be used by default when you create new resumes. It will appear at the top of your template list.
+- Loading templates...

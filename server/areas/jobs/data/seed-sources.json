@@ -1,0 +1,2810 @@
+[
+ {
+  "vendor": "ashby",
+  "token": "1password",
+  "domain": "1password.com",
+  "industry": "cybersecurity",
+  "name": "1Password",
+  "jobs": 80,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "abridge",
+  "domain": "abridge.com",
+  "industry": "healthcare",
+  "name": "Abridge",
+  "jobs": 34,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "airbyte",
+  "domain": "airbyte.com",
+  "industry": "data-analytics",
+  "name": "Airbyte",
+  "jobs": 14,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "alan",
+  "domain": "alan.com",
+  "industry": "insurance",
+  "name": "Alan",
+  "jobs": 142,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "ashby",
+  "domain": "ashbyhq.com",
+  "industry": "hr-tech",
+  "name": "Ashby",
+  "jobs": 79,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "astronomer",
+  "domain": "astronomer.io",
+  "industry": "data-analytics",
+  "name": "Astronomer",
+  "jobs": 23,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "attio",
+  "domain": "attio.com",
+  "industry": "software",
+  "name": "Attio",
+  "jobs": 22,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "baseten",
+  "domain": "baseten.co",
+  "industry": "ai",
+  "name": "Baseten",
+  "jobs": 109,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "benchling",
+  "domain": "benchling.com",
+  "industry": "biotech",
+  "name": "Benchling",
+  "jobs": 61,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "cartesia",
+  "domain": "cartesia.ai",
+  "industry": "ai",
+  "name": "Cartesia",
+  "jobs": 21,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "character",
+  "domain": "character.ai",
+  "industry": "ai",
+  "name": "Character.AI",
+  "jobs": 13,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "clerk",
+  "domain": "clerk.com",
+  "industry": "devtools",
+  "name": "Clerk",
+  "jobs": 2,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "coderabbit",
+  "domain": "coderabbit.ai",
+  "industry": "devtools",
+  "name": "CodeRabbit",
+  "jobs": 58,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "cognition",
+  "domain": "cognition.ai",
+  "industry": "ai",
+  "name": "Cognition",
+  "jobs": 114,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "cohere",
+  "domain": "cohere.com",
+  "industry": "ai",
+  "name": "Cohere",
+  "jobs": 123,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "column",
+  "domain": "column.com",
+  "industry": "banking",
+  "name": "Column",
+  "jobs": 23,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "crusoe",
+  "domain": "crusoe.ai",
+  "industry": "cloud-infrastructure",
+  "name": "Crusoe",
+  "jobs": 304,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "cursor",
+  "domain": "cursor.com",
+  "industry": "devtools",
+  "name": "Cursor",
+  "jobs": 87,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "decagon",
+  "domain": "decagon.ai",
+  "industry": "ai",
+  "name": "Decagon",
+  "jobs": 105,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "docker",
+  "domain": "docker.com",
+  "industry": "devtools",
+  "name": "Docker",
+  "jobs": 48,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "elevenlabs",
+  "domain": "elevenlabs.io",
+  "industry": "ai",
+  "name": "ElevenLabs",
+  "jobs": 117,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "fireworks",
+  "domain": "fireworks.ai",
+  "industry": "ai",
+  "name": "Fireworks AI",
+  "jobs": 103,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "granola",
+  "domain": "granola.ai",
+  "industry": "ai",
+  "name": "Granola",
+  "jobs": 20,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "harvey",
+  "domain": "harvey.ai",
+  "industry": "legal",
+  "name": "Harvey",
+  "jobs": 394,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "hex",
+  "domain": "hex.tech",
+  "industry": "data-analytics",
+  "name": "Hex",
+  "jobs": 44,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "hightouch",
+  "domain": "hightouch.com",
+  "industry": "data-analytics",
+  "name": "Hightouch",
+  "jobs": 1,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "lambda",
+  "domain": "lambda.ai",
+  "industry": "cloud-infrastructure",
+  "name": "Lambda",
+  "jobs": 99,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "langchain",
+  "domain": "langchain.com",
+  "industry": "ai",
+  "name": "LangChain",
+  "jobs": 101,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "linear",
+  "domain": "linear.app",
+  "industry": "software",
+  "name": "Linear",
+  "jobs": 30,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "lovable",
+  "domain": "lovable.dev",
+  "industry": "ai",
+  "name": "Lovable",
+  "jobs": 76,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "mintlify",
+  "domain": "mintlify.com",
+  "industry": "devtools",
+  "name": "Mintlify",
+  "jobs": 5,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "modal",
+  "domain": "modal.com",
+  "industry": "cloud-infrastructure",
+  "name": "Modal",
+  "jobs": 52,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "motherduck",
+  "domain": "motherduck.com",
+  "industry": "data-analytics",
+  "name": "MotherDuck",
+  "jobs": 6,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "multiverse",
+  "domain": "multiverse.io",
+  "industry": "education",
+  "name": "Multiverse",
+  "jobs": 23,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "n8n",
+  "domain": "n8n.io",
+  "industry": "software",
+  "name": "n8n",
+  "jobs": 69,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "neon",
+  "domain": "neon.tech",
+  "industry": "data-analytics",
+  "name": "Neon",
+  "jobs": 1,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "nerdwallet",
+  "domain": "nerdwallet.com",
+  "industry": "fintech",
+  "name": "NerdWallet",
+  "jobs": 27,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "nomic",
+  "domain": "nomic.ai",
+  "industry": "ai",
+  "name": "Nomic",
+  "jobs": 7,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "notion",
+  "domain": "notion.so",
+  "industry": "software",
+  "name": "Notion",
+  "jobs": 173,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "ollama",
+  "domain": "ollama.com",
+  "industry": "ai",
+  "name": "Ollama",
+  "jobs": 6,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "openai",
+  "domain": "openai.com",
+  "industry": "ai",
+  "name": "OpenAI",
+  "jobs": 877,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "perplexity",
+  "domain": "perplexity.ai",
+  "industry": "ai",
+  "name": "Perplexity",
+  "jobs": 151,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "physicalintelligence",
+  "domain": "physicalintelligence.company",
+  "industry": "ai",
+  "name": "Physical Intelligence",
+  "jobs": 45,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "pika",
+  "domain": "pika.art",
+  "industry": "ai",
+  "name": "Pika",
+  "jobs": 17,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "pinecone",
+  "domain": "pinecone.io",
+  "industry": "ai",
+  "name": "Pinecone",
+  "jobs": 8,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "plaid",
+  "domain": "plaid.com",
+  "industry": "fintech",
+  "name": "Plaid",
+  "jobs": 145,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "plain",
+  "domain": "plain.com",
+  "industry": "software",
+  "name": "Plain",
+  "jobs": 6,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "posthog",
+  "domain": "posthog.com",
+  "industry": "data-analytics",
+  "name": "PostHog",
+  "jobs": 10,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "prefect",
+  "domain": "prefect.io",
+  "industry": "data-analytics",
+  "name": "Prefect",
+  "jobs": 5,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "quora",
+  "domain": "quora.com",
+  "industry": "social",
+  "name": "Quora",
+  "jobs": 8,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "railway",
+  "domain": "railway.com",
+  "industry": "cloud-infrastructure",
+  "name": "Railway",
+  "jobs": 7,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "ramp",
+  "domain": "ramp.com",
+  "industry": "fintech",
+  "name": "Ramp",
+  "jobs": 182,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "render",
+  "domain": "render.com",
+  "industry": "cloud-infrastructure",
+  "name": "Render",
+  "jobs": 39,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "replit",
+  "domain": "replit.com",
+  "industry": "devtools",
+  "name": "Replit",
+  "jobs": 37,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "resend",
+  "domain": "resend.com",
+  "industry": "devtools",
+  "name": "Resend",
+  "jobs": 11,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "rillet",
+  "domain": "rillet.com",
+  "industry": "fintech",
+  "name": "Rillet",
+  "jobs": 46,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "rogo",
+  "domain": "rogo.ai",
+  "industry": "ai",
+  "name": "Rogo",
+  "jobs": 105,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "runway",
+  "domain": "runwayml.com",
+  "industry": "ai",
+  "name": "Runway",
+  "jobs": 3,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "sentry",
+  "domain": "sentry.io",
+  "industry": "devtools",
+  "name": "Sentry",
+  "jobs": 41,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "sierra",
+  "domain": "sierra.ai",
+  "industry": "ai",
+  "name": "Sierra",
+  "jobs": 203,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "skydio",
+  "domain": "skydio.com",
+  "industry": "hardware",
+  "name": "Skydio",
+  "jobs": 184,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "snowflake",
+  "domain": "snowflake.com",
+  "industry": "data-analytics",
+  "name": "Snowflake",
+  "jobs": 370,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "suno",
+  "domain": "suno.com",
+  "industry": "ai",
+  "name": "Suno",
+  "jobs": 61,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "supabase",
+  "domain": "supabase.com",
+  "industry": "devtools",
+  "name": "Supabase",
+  "jobs": 80,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "synthesia",
+  "domain": "synthesia.io",
+  "industry": "ai",
+  "name": "Synthesia",
+  "jobs": 26,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "tavus",
+  "domain": "tavus.io",
+  "industry": "ai",
+  "name": "Tavus",
+  "jobs": 19,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "temporal",
+  "domain": "temporal.io",
+  "industry": "devtools",
+  "name": "Temporal",
+  "jobs": 92,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "unit",
+  "domain": "unit.co",
+  "industry": "fintech",
+  "name": "Unit",
+  "jobs": 1,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "vanta",
+  "domain": "vanta.com",
+  "industry": "cybersecurity",
+  "name": "Vanta",
+  "jobs": 61,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "warp",
+  "domain": "warp.dev",
+  "industry": "devtools",
+  "name": "Warp",
+  "jobs": 20,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "watershed",
+  "domain": "watershed.com",
+  "industry": "climate",
+  "name": "Watershed",
+  "jobs": 41,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "weaviate",
+  "domain": "weaviate.io",
+  "industry": "ai",
+  "name": "Weaviate",
+  "jobs": 2,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "writer",
+  "domain": "writer.com",
+  "industry": "ai",
+  "name": "Writer",
+  "jobs": 45,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "zapier",
+  "domain": "zapier.com",
+  "industry": "software",
+  "name": "Zapier",
+  "jobs": 9,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "ashby",
+  "token": "zip",
+  "domain": "ziphq.com",
+  "industry": "software",
+  "name": "Zip",
+  "jobs": 114,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "abnormalsecurity",
+  "domain": "abnormalsecurity.com",
+  "industry": "cybersecurity",
+  "name": "Abnormal",
+  "jobs": 86,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "adyen",
+  "domain": "adyen.com",
+  "industry": "fintech",
+  "name": "Adyen",
+  "jobs": 242,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "affirm",
+  "domain": "affirm.com",
+  "industry": "fintech",
+  "name": "Affirm",
+  "jobs": 215,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "agilityrobotics",
+  "domain": "agilityrobotics.com",
+  "industry": "hardware",
+  "name": "Agility Robotics",
+  "jobs": 71,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "airbnb",
+  "domain": "airbnb.com",
+  "industry": "travel",
+  "name": "Airbnb",
+  "jobs": 200,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "airtable",
+  "domain": "airtable.com",
+  "industry": "software",
+  "name": "Airtable",
+  "jobs": 7,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "akunacapital",
+  "domain": "akunacapital.com",
+  "industry": "fintech",
+  "name": "Akuna Capital",
+  "jobs": 33,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "algolia",
+  "domain": "algolia.com",
+  "industry": "devtools",
+  "name": "Algolia",
+  "jobs": 27,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "andurilindustries",
+  "domain": "anduril.com",
+  "industry": "aerospace",
+  "name": "Anduril Industries",
+  "jobs": 2603,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "anthropic",
+  "domain": "anthropic.com",
+  "industry": "ai",
+  "name": "Anthropic",
+  "jobs": 636,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "apolloio",
+  "domain": "apollo.io",
+  "industry": "software",
+  "name": "Apollo.io",
+  "jobs": 46,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "applovin",
+  "domain": "applovin.com",
+  "industry": "adtech",
+  "name": "AppLovin",
+  "jobs": 43,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "asana",
+  "domain": "asana.com",
+  "industry": "software",
+  "name": "Asana",
+  "jobs": 110,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "attentive",
+  "domain": "attentive.com",
+  "industry": "marketing-tech",
+  "name": "Attentive",
+  "jobs": 30,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "axios",
+  "domain": "axios.com",
+  "industry": "media",
+  "name": "Axios",
+  "jobs": 29,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "axon",
+  "domain": "axon.com",
+  "industry": "hardware",
+  "name": "Axon",
+  "jobs": 465,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "betterment",
+  "domain": "betterment.com",
+  "industry": "fintech",
+  "name": "Betterment",
+  "jobs": 23,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "billcom",
+  "domain": "bill.com",
+  "industry": "fintech",
+  "name": "BILL",
+  "jobs": 39,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "bitgo",
+  "domain": "bitgo.com",
+  "industry": "crypto",
+  "name": "BitGo",
+  "jobs": 57,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "blend",
+  "domain": "blend.com",
+  "industry": "fintech",
+  "name": "Blend",
+  "jobs": 11,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "blockchain",
+  "domain": "blockchain.com",
+  "industry": "crypto",
+  "name": "Blockchain.com",
+  "jobs": 38,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "boxinc",
+  "domain": "box.com",
+  "industry": "software",
+  "name": "Box",
+  "jobs": 131,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "braze",
+  "domain": "braze.com",
+  "industry": "marketing-tech",
+  "name": "Braze",
+  "jobs": 349,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "brex",
+  "domain": "brex.com",
+  "industry": "fintech",
+  "name": "Brex",
+  "jobs": 261,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "bungie",
+  "domain": "bungie.net",
+  "industry": "gaming",
+  "name": "Bungie",
+  "jobs": 1,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "buzzfeed",
+  "domain": "buzzfeed.com",
+  "industry": "media",
+  "name": "Employment Opportunities at BuzzFeed, Inc.",
+  "jobs": 4,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "c3iot",
+  "domain": "c3.ai",
+  "industry": "ai",
+  "name": "C3 AI",
+  "jobs": 84,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "calendly",
+  "domain": "calendly.com",
+  "industry": "software",
+  "name": "Calendly",
+  "jobs": 4,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "calm",
+  "domain": "calm.com",
+  "industry": "healthcare",
+  "name": "Calm.com",
+  "jobs": 1,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "carta",
+  "domain": "carta.com",
+  "industry": "fintech",
+  "name": "Carta",
+  "jobs": 81,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "celonis",
+  "domain": "celonis.com",
+  "industry": "software",
+  "name": "Celonis",
+  "jobs": 258,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "checkr",
+  "domain": "checkr.com",
+  "industry": "hr-tech",
+  "name": "Checkr",
+  "jobs": 37,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "chime",
+  "domain": "chime.com",
+  "industry": "fintech",
+  "name": "Chime Financial, Inc",
+  "jobs": 78,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "circleci",
+  "domain": "circleci.com",
+  "industry": "devtools",
+  "name": "CircleCI",
+  "jobs": 15,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "cloudflare",
+  "domain": "cloudflare.com",
+  "industry": "cloud-infrastructure",
+  "name": "Cloudflare",
+  "jobs": 513,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "cockroachlabs",
+  "domain": "cockroachlabs.com",
+  "industry": "data-analytics",
+  "name": "Cockroach Labs",
+  "jobs": 11,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "coinbase",
+  "domain": "coinbase.com",
+  "industry": "crypto",
+  "name": "Coinbase",
+  "jobs": 247,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "consensys",
+  "domain": "consensys.io",
+  "industry": "crypto",
+  "name": "MetaMask",
+  "jobs": 11,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "contentful",
+  "domain": "contentful.com",
+  "industry": "software",
+  "name": "Contentful",
+  "jobs": 49,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "coursera",
+  "domain": "coursera.org",
+  "industry": "education",
+  "name": "Coursera",
+  "jobs": 36,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "cribl",
+  "domain": "cribl.io",
+  "industry": "devtools",
+  "name": "Cribl",
+  "jobs": 85,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "databricks",
+  "domain": "databricks.com",
+  "industry": "data-analytics",
+  "name": "Databricks",
+  "jobs": 889,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "datadog",
+  "domain": "datadoghq.com",
+  "industry": "devtools",
+  "name": "Datadog",
+  "jobs": 388,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "dataiku",
+  "domain": "dataiku.com",
+  "industry": "ai",
+  "name": "Dataiku",
+  "jobs": 15,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "discord",
+  "domain": "discord.com",
+  "industry": "social",
+  "name": "Discord",
+  "jobs": 29,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "doordashusa",
+  "domain": "doordash.com",
+  "industry": "marketplace",
+  "name": "DoorDash USA",
+  "jobs": 399,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "doximity",
+  "domain": "doximity.com",
+  "industry": "healthcare",
+  "name": "Doximity",
+  "jobs": 11,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "dremio",
+  "domain": "dremio.com",
+  "industry": "data-analytics",
+  "name": "Dremio",
+  "jobs": 9,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "dropbox",
+  "domain": "dropbox.com",
+  "industry": "software",
+  "name": "Dropbox",
+  "jobs": 49,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "duolingo",
+  "domain": "duolingo.com",
+  "industry": "education",
+  "name": "Duolingo",
+  "jobs": 53,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "earnin",
+  "domain": "earnin.com",
+  "industry": "fintech",
+  "name": "EarnIn",
+  "jobs": 27,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "elastic",
+  "domain": "elastic.co",
+  "industry": "data-analytics",
+  "name": "Elastic",
+  "jobs": 390,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "epicgames",
+  "domain": "epicgames.com",
+  "industry": "gaming",
+  "name": "Epic Games",
+  "jobs": 136,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "everlaw",
+  "domain": "everlaw.com",
+  "industry": "legal",
+  "name": "Everlaw",
+  "jobs": 40,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "faire",
+  "domain": "faire.com",
+  "industry": "marketplace",
+  "name": "Faire",
+  "jobs": 72,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "fastly",
+  "domain": "fastly.com",
+  "industry": "cloud-infrastructure",
+  "name": "Fastly",
+  "jobs": 52,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "figma",
+  "domain": "figma.com",
+  "industry": "software",
+  "name": "Figma",
+  "jobs": 146,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "figure",
+  "domain": "figure.com",
+  "industry": "fintech",
+  "name": "Figure Lending",
+  "jobs": 33,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "fireblocks",
+  "domain": "fireblocks.com",
+  "industry": "crypto",
+  "name": "Fireblocks",
+  "jobs": 37,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "fivetran",
+  "domain": "fivetran.com",
+  "industry": "data-analytics",
+  "name": "Fivetran ",
+  "jobs": 207,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "flatironhealth",
+  "domain": "flatiron.com",
+  "industry": "healthcare",
+  "name": "Flatiron Health",
+  "jobs": 21,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "flexport",
+  "domain": "flexport.com",
+  "industry": "logistics",
+  "name": "Flexport",
+  "jobs": 210,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "flyzipline",
+  "domain": "flyzipline.com",
+  "industry": "logistics",
+  "name": "Zipline ",
+  "jobs": 313,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "formlabs",
+  "domain": "formlabs.com",
+  "industry": "hardware",
+  "name": "Formlabs",
+  "jobs": 272,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "gemini",
+  "domain": "gemini.com",
+  "industry": "crypto",
+  "name": "Gemini",
+  "jobs": 24,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "ginkgobioworks",
+  "domain": "ginkgobioworks.com",
+  "industry": "biotech",
+  "name": "Ginkgo Bioworks Inc.",
+  "jobs": 16,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "gitlab",
+  "domain": "gitlab.com",
+  "industry": "devtools",
+  "name": "GitLab",
+  "jobs": 249,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "gleanwork",
+  "domain": "glean.com",
+  "industry": "ai",
+  "name": "Glean",
+  "jobs": 121,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "glossier",
+  "domain": "glossier.com",
+  "industry": "consumer",
+  "name": "Glossier",
+  "jobs": 18,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "gocardless",
+  "domain": "gocardless.com",
+  "industry": "fintech",
+  "name": "GoCardless",
+  "jobs": 28,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "gofundme",
+  "domain": "gofundme.com",
+  "industry": "nonprofit",
+  "name": "GoFundMe",
+  "jobs": 25,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "gongio",
+  "domain": "gong.io",
+  "industry": "software",
+  "name": "Gong.io",
+  "jobs": 84,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "grafanalabs",
+  "domain": "grafana.com",
+  "industry": "devtools",
+  "name": "Grafana Labs",
+  "jobs": 136,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "greenhouse",
+  "domain": "greenhouse.com",
+  "industry": "hr-tech",
+  "name": "Greenhouse",
+  "jobs": 24,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "gumgum",
+  "domain": "gumgum.com",
+  "industry": "adtech",
+  "name": "GumGum",
+  "jobs": 9,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "gusto",
+  "domain": "gusto.com",
+  "industry": "hr-tech",
+  "name": "Gusto, Inc.",
+  "jobs": 85,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "harnessinc",
+  "domain": "harness.io",
+  "industry": "devtools",
+  "name": "Harness ",
+  "jobs": 68,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "honor",
+  "domain": "joinhonor.com",
+  "industry": "healthcare",
+  "name": "Honor",
+  "jobs": 16,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "imc",
+  "domain": "imc.com",
+  "industry": "fintech",
+  "name": "IMC",
+  "jobs": 152,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "instacart",
+  "domain": "instacart.com",
+  "industry": "ecommerce",
+  "name": "Instacart",
+  "jobs": 98,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "intercom",
+  "domain": "intercom.com",
+  "industry": "software",
+  "name": "Fin",
+  "jobs": 124,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "janestreet",
+  "domain": "janestreet.com",
+  "industry": "fintech",
+  "name": "Jane Street",
+  "jobs": 217,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "jumptrading",
+  "domain": "jumptrading.com",
+  "industry": "fintech",
+  "name": "Jump Trading",
+  "jobs": 86,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "justworks",
+  "domain": "justworks.com",
+  "industry": "hr-tech",
+  "name": "Justworks",
+  "jobs": 103,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "khanacademy",
+  "domain": "khanacademy.org",
+  "industry": "education",
+  "name": "Khan Academy",
+  "jobs": 5,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "kickstarter",
+  "domain": "kickstarter.com",
+  "industry": "marketplace",
+  "name": "Kickstarter PBC",
+  "jobs": 5,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "labelbox",
+  "domain": "labelbox.com",
+  "industry": "ai",
+  "name": "Labelbox",
+  "jobs": 13,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "lattice",
+  "domain": "lattice.com",
+  "industry": "hr-tech",
+  "name": "Lattice",
+  "jobs": 4,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "launchdarkly",
+  "domain": "launchdarkly.com",
+  "industry": "devtools",
+  "name": "LaunchDarkly",
+  "jobs": 35,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "lucidmotors",
+  "domain": "lucidmotors.com",
+  "industry": "automotive",
+  "name": "Lucid Motors",
+  "jobs": 498,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "lyft",
+  "domain": "lyft.com",
+  "industry": "mobility",
+  "name": "Lyft",
+  "jobs": 144,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "markforged",
+  "domain": "markforged.com",
+  "industry": "hardware",
+  "name": "Markforged",
+  "jobs": 1,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "medium",
+  "domain": "medium.com",
+  "industry": "media",
+  "name": "Medium",
+  "jobs": 2,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "mercury",
+  "domain": "mercury.com",
+  "industry": "fintech",
+  "name": "Mercury",
+  "jobs": 70,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "mixpanel",
+  "domain": "mixpanel.com",
+  "industry": "data-analytics",
+  "name": "Mixpanel",
+  "jobs": 41,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "modernhealth",
+  "domain": "modernhealth.com",
+  "industry": "healthcare",
+  "name": "Modern Health",
+  "jobs": 5,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "moloco",
+  "domain": "moloco.com",
+  "industry": "adtech",
+  "name": "Moloco",
+  "jobs": 49,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "mongodb",
+  "domain": "mongodb.com",
+  "industry": "data-analytics",
+  "name": "MongoDB",
+  "jobs": 419,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "monzo",
+  "domain": "monzo.com",
+  "industry": "banking",
+  "name": "Monzo",
+  "jobs": 53,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "motive",
+  "domain": "gomotive.com",
+  "industry": "logistics",
+  "name": "Motive",
+  "jobs": 3,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "mozilla",
+  "domain": "mozilla.org",
+  "industry": "software",
+  "name": "Mozilla",
+  "jobs": 136,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "n26",
+  "domain": "n26.com",
+  "industry": "banking",
+  "name": "N26",
+  "jobs": 22,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "neo4j",
+  "domain": "neo4j.com",
+  "industry": "data-analytics",
+  "name": "Neo4j",
+  "jobs": 60,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "netlify",
+  "domain": "netlify.com",
+  "industry": "devtools",
+  "name": "Netlify",
+  "jobs": 6,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "netskope",
+  "domain": "netskope.com",
+  "industry": "cybersecurity",
+  "name": "Netskope",
+  "jobs": 124,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "newrelic",
+  "domain": "newrelic.com",
+  "industry": "devtools",
+  "name": "New Relic",
+  "jobs": 44,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "nextdoor",
+  "domain": "nextdoor.com",
+  "industry": "social",
+  "name": "Nextdoor",
+  "jobs": 23,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "nuro",
+  "domain": "nuro.ai",
+  "industry": "automotive",
+  "name": "Nuro",
+  "jobs": 108,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "offerup",
+  "domain": "offerup.com",
+  "industry": "marketplace",
+  "name": "OfferUp",
+  "jobs": 4,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "okta",
+  "domain": "okta.com",
+  "industry": "cybersecurity",
+  "name": "Okta",
+  "jobs": 372,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "omadahealth",
+  "domain": "omadahealth.com",
+  "industry": "healthcare",
+  "name": "Omada Health",
+  "jobs": 27,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "oportun",
+  "domain": "oportun.com",
+  "industry": "fintech",
+  "name": "Oportun",
+  "jobs": 38,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "oscar",
+  "domain": "hioscar.com",
+  "industry": "healthcare",
+  "name": "Oscar Health",
+  "jobs": 183,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "oura",
+  "domain": "ouraring.com",
+  "industry": "hardware",
+  "name": "ŌURA",
+  "jobs": 96,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "pagerduty",
+  "domain": "pagerduty.com",
+  "industry": "devtools",
+  "name": "PagerDuty",
+  "jobs": 49,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "pathai",
+  "domain": "pathai.com",
+  "industry": "healthcare",
+  "name": "PathAI",
+  "jobs": 18,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "peloton",
+  "domain": "onepeloton.com",
+  "industry": "fitness",
+  "name": "Peloton",
+  "jobs": 45,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "pendo",
+  "domain": "pendo.io",
+  "industry": "software",
+  "name": "Pendo",
+  "jobs": 21,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "pinterest",
+  "domain": "pinterest.com",
+  "industry": "social",
+  "name": "Pinterest",
+  "jobs": 169,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "planetlabs",
+  "domain": "planet.com",
+  "industry": "aerospace",
+  "name": "Planet",
+  "jobs": 105,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "point72",
+  "domain": "point72.com",
+  "industry": "fintech",
+  "name": "Point72 ",
+  "jobs": 199,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "project44",
+  "domain": "project44.com",
+  "industry": "logistics",
+  "name": "project44",
+  "jobs": 15,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "public",
+  "domain": "public.com",
+  "industry": "fintech",
+  "name": "Public",
+  "jobs": 4,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "qualia",
+  "domain": "qualia.com",
+  "industry": "real-estate",
+  "name": "Qualia",
+  "jobs": 2,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "recursionpharmaceuticals",
+  "domain": "recursion.com",
+  "industry": "biotech",
+  "name": "Recursion",
+  "jobs": 17,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "reddit",
+  "domain": "reddit.com",
+  "industry": "social",
+  "name": "Reddit",
+  "jobs": 149,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "redwoodmaterials",
+  "domain": "redwoodmaterials.com",
+  "industry": "climate",
+  "name": "Redwood Materials",
+  "jobs": 90,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "relativity",
+  "domain": "relativityspace.com",
+  "industry": "aerospace",
+  "name": "Relativity Space",
+  "jobs": 405,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "renttherunway",
+  "domain": "renttherunway.com",
+  "industry": "retail",
+  "name": "Rent the Runway",
+  "jobs": 24,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "riotgames",
+  "domain": "riotgames.com",
+  "industry": "gaming",
+  "name": "Riot Games",
+  "jobs": 200,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "ripple",
+  "domain": "ripple.com",
+  "industry": "crypto",
+  "name": "Ripple ",
+  "jobs": 111,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "robinhood",
+  "domain": "robinhood.com",
+  "industry": "fintech",
+  "name": "Robinhood",
+  "jobs": 162,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "roblox",
+  "domain": "roblox.com",
+  "industry": "gaming",
+  "name": "Roblox",
+  "jobs": 255,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "rocketlab",
+  "domain": "rocketlabusa.com",
+  "industry": "aerospace",
+  "name": "Rocket Lab Corporation",
+  "jobs": 547,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "rubrik",
+  "domain": "rubrik.com",
+  "industry": "cybersecurity",
+  "name": "Rubrik Job Board",
+  "jobs": 224,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "salesloft",
+  "domain": "salesloft.com",
+  "industry": "software",
+  "name": "Salesloft",
+  "jobs": 24,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "samsara",
+  "domain": "samsara.com",
+  "industry": "hardware",
+  "name": "Samsara",
+  "jobs": 289,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "scaleai",
+  "domain": "scale.com",
+  "industry": "ai",
+  "name": "Scale AI",
+  "jobs": 157,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "scopely",
+  "domain": "scopely.com",
+  "industry": "gaming",
+  "name": "Scopely",
+  "jobs": 169,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "seatgeek",
+  "domain": "seatgeek.com",
+  "industry": "entertainment",
+  "name": "SeatGeek",
+  "jobs": 38,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "sentinellabs",
+  "domain": "sentinelone.com",
+  "industry": "cybersecurity",
+  "name": "SentinelOne",
+  "jobs": 256,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "sigmacomputing",
+  "domain": "sigmacomputing.com",
+  "industry": "data-analytics",
+  "name": "Sigma Computing",
+  "jobs": 85,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "singlestore",
+  "domain": "singlestore.com",
+  "industry": "data-analytics",
+  "name": "SingleStore",
+  "jobs": 43,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "smartrent",
+  "domain": "smartrent.com",
+  "industry": "real-estate",
+  "name": "SmartRent",
+  "jobs": 8,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "smartsheet",
+  "domain": "smartsheet.com",
+  "industry": "software",
+  "name": "Smartsheet",
+  "jobs": 78,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "sofi",
+  "domain": "sofi.com",
+  "industry": "fintech",
+  "name": "SoFi",
+  "jobs": 57,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "spacex",
+  "domain": "spacex.com",
+  "industry": "aerospace",
+  "name": "SpaceX",
+  "jobs": 2849,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "squarespace",
+  "domain": "squarespace.com",
+  "industry": "software",
+  "name": "Squarespace",
+  "jobs": 20,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "stackadapt",
+  "domain": "stackadapt.com",
+  "industry": "adtech",
+  "name": "StackAdapt",
+  "jobs": 77,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "starburst",
+  "domain": "starburst.io",
+  "industry": "data-analytics",
+  "name": "Starburst",
+  "jobs": 36,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "stitchfix",
+  "domain": "stitchfix.com",
+  "industry": "retail",
+  "name": "Stitch Fix",
+  "jobs": 12,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "stripe",
+  "domain": "stripe.com",
+  "industry": "fintech",
+  "name": "Stripe",
+  "jobs": 771,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "sumologic",
+  "domain": "sumologic.com",
+  "industry": "devtools",
+  "name": "Sumo Logic",
+  "jobs": 27,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "sumup",
+  "domain": "sumup.com",
+  "industry": "fintech",
+  "name": "SumUp",
+  "jobs": 325,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "sweetgreen",
+  "domain": "sweetgreen.com",
+  "industry": "food",
+  "name": " sweetgreen",
+  "jobs": 72,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "tailscale",
+  "domain": "tailscale.com",
+  "industry": "cybersecurity",
+  "name": "Tailscale",
+  "jobs": 84,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "tanium",
+  "domain": "tanium.com",
+  "industry": "cybersecurity",
+  "name": "Tanium",
+  "jobs": 66,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "tebra",
+  "domain": "tebra.com",
+  "industry": "healthcare",
+  "name": "Tebra",
+  "jobs": 12,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "toast",
+  "domain": "toasttab.com",
+  "industry": "software",
+  "name": "Toast",
+  "jobs": 299,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "tripactions",
+  "domain": "navan.com",
+  "industry": "travel",
+  "name": "Navan",
+  "jobs": 237,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "truveta",
+  "domain": "truveta.com",
+  "industry": "healthcare",
+  "name": "Truveta",
+  "jobs": 36,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "twilio",
+  "domain": "twilio.com",
+  "industry": "software",
+  "name": "Twilio",
+  "jobs": 115,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "twistbioscience",
+  "domain": "twistbioscience.com",
+  "industry": "biotech",
+  "name": "Twist Bioscience",
+  "jobs": 61,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "twitch",
+  "domain": "twitch.tv",
+  "industry": "media",
+  "name": "Twitch",
+  "jobs": 51,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "udacity",
+  "domain": "udacity.com",
+  "industry": "education",
+  "name": "Udacity",
+  "jobs": 20,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "udemy",
+  "domain": "udemy.com",
+  "industry": "education",
+  "name": "Udemy",
+  "jobs": 2,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "unqork",
+  "domain": "unqork.com",
+  "industry": "software",
+  "name": "Unqork",
+  "jobs": 1,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "upgrade",
+  "domain": "upgrade.com",
+  "industry": "fintech",
+  "name": "Upgrade",
+  "jobs": 29,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "upstart",
+  "domain": "upstart.com",
+  "industry": "fintech",
+  "name": "Upstart",
+  "jobs": 77,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "vast",
+  "domain": "vastdata.com",
+  "industry": "cloud-infrastructure",
+  "name": "Vast",
+  "jobs": 205,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "vercel",
+  "domain": "vercel.com",
+  "industry": "devtools",
+  "name": "Vercel",
+  "jobs": 86,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "verkada",
+  "domain": "verkada.com",
+  "industry": "hardware",
+  "name": "Verkada",
+  "jobs": 352,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "via",
+  "domain": "ridewithvia.com",
+  "industry": "mobility",
+  "name": "Via",
+  "jobs": 174,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "voxmedia",
+  "domain": "voxmedia.com",
+  "industry": "media",
+  "name": "Vox Media Group",
+  "jobs": 23,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "waymo",
+  "domain": "waymo.com",
+  "industry": "automotive",
+  "name": "Waymo",
+  "jobs": 358,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "wikimedia",
+  "domain": "wikimediafoundation.org",
+  "industry": "nonprofit",
+  "name": "Wikimedia Foundation",
+  "jobs": 13,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "wise",
+  "domain": "wise.com",
+  "industry": "fintech",
+  "name": "Wise Worksite Field Sales ",
+  "jobs": 18,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "wizinc",
+  "domain": "wiz.io",
+  "industry": "cybersecurity",
+  "name": "Wiz, Inc.",
+  "jobs": 104,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "xai",
+  "domain": "x.ai",
+  "industry": "ai",
+  "name": "SpaceXSI",
+  "jobs": 297,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "yext",
+  "domain": "yext.com",
+  "industry": "marketing-tech",
+  "name": "Yext",
+  "jobs": 34,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "yugabyte",
+  "domain": "yugabyte.com",
+  "industry": "data-analytics",
+  "name": "YugabyteDB",
+  "jobs": 19,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "zenbusiness",
+  "domain": "zenbusiness.com",
+  "industry": "software",
+  "name": "ZenBusiness Inc.",
+  "jobs": 2,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "zocdoc",
+  "domain": "zocdoc.com",
+  "industry": "healthcare",
+  "name": "Zocdoc",
+  "jobs": 65,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "zscaler",
+  "domain": "zscaler.com",
+  "industry": "cybersecurity",
+  "name": "Zscaler",
+  "jobs": 393,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "greenhouse",
+  "token": "zuora",
+  "domain": "zuora.com",
+  "industry": "software",
+  "name": "Zuora",
+  "jobs": 42,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "lever",
+  "token": "arcadia",
+  "domain": "arcadia.com",
+  "industry": "climate",
+  "name": "Arcadia",
+  "jobs": 3,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "lever",
+  "token": "binance",
+  "domain": "binance.com",
+  "industry": "crypto",
+  "name": "Binance",
+  "jobs": 3,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "lever",
+  "token": "cred",
+  "domain": "cred.club",
+  "industry": "fintech",
+  "name": "CRED",
+  "jobs": 3,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "lever",
+  "token": "dnb",
+  "domain": "dnb.com",
+  "industry": "data-analytics",
+  "name": "Dun & Bradstreet",
+  "jobs": 3,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "lever",
+  "token": "gopuff",
+  "domain": "gopuff.com",
+  "industry": "ecommerce",
+  "name": "Gopuff",
+  "jobs": 3,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "lever",
+  "token": "greenlight",
+  "domain": "greenlight.com",
+  "industry": "fintech",
+  "name": "Greenlight",
+  "jobs": 3,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "lever",
+  "token": "hive",
+  "domain": "hivemapper.com",
+  "industry": "software",
+  "name": "Hive",
+  "jobs": 3,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "lever",
+  "token": "jumpcloud",
+  "domain": "jumpcloud.com",
+  "industry": "cybersecurity",
+  "name": "JumpCloud",
+  "jobs": 3,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "lever",
+  "token": "lucidworks",
+  "domain": "lucidworks.com",
+  "industry": "software",
+  "name": "Lucidworks",
+  "jobs": 3,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "lever",
+  "token": "meesho",
+  "domain": "meesho.com",
+  "industry": "ecommerce",
+  "name": "Meesho",
+  "jobs": 3,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "lever",
+  "token": "metabase",
+  "domain": "metabase.com",
+  "industry": "data-analytics",
+  "name": "Metabase",
+  "jobs": 3,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "lever",
+  "token": "nium",
+  "domain": "nium.com",
+  "industry": "fintech",
+  "name": "Nium",
+  "jobs": 3,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "lever",
+  "token": "octoenergy",
+  "domain": "octopus.energy",
+  "industry": "energy",
+  "name": "Octopus Energy",
+  "jobs": 3,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "lever",
+  "token": "outreach",
+  "domain": "outreach.io",
+  "industry": "software",
+  "name": "Outreach",
+  "jobs": 3,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "lever",
+  "token": "palantir",
+  "domain": "palantir.com",
+  "industry": "software",
+  "name": "Palantir",
+  "jobs": 3,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "lever",
+  "token": "paytm",
+  "domain": "paytm.com",
+  "industry": "fintech",
+  "name": "Paytm",
+  "jobs": 3,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "lever",
+  "token": "pigment",
+  "domain": "pigment.com",
+  "industry": "software",
+  "name": "Pigment",
+  "jobs": 3,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "lever",
+  "token": "ro",
+  "domain": "ro.co",
+  "industry": "healthcare",
+  "name": "Ro",
+  "jobs": 3,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "lever",
+  "token": "rover",
+  "domain": "rover.com",
+  "industry": "marketplace",
+  "name": "Rover",
+  "jobs": 3,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "lever",
+  "token": "spotify",
+  "domain": "spotify.com",
+  "industry": "media",
+  "name": "Spotify",
+  "jobs": 3,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "lever",
+  "token": "toptal",
+  "domain": "toptal.com",
+  "industry": "hr-tech",
+  "name": "Toptal",
+  "jobs": 3,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "lever",
+  "token": "zeta",
+  "domain": "zetaglobal.com",
+  "industry": "marketing-tech",
+  "name": "Zeta Global",
+  "jobs": 3,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "lever",
+  "token": "zoox",
+  "domain": "zoox.com",
+  "industry": "automotive",
+  "name": "Zoox",
+  "jobs": 3,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "recruitee",
+  "token": "bunq",
+  "domain": "bunq.com",
+  "industry": "banking",
+  "name": "bunq",
+  "jobs": 25,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "recruitee",
+  "token": "channable",
+  "domain": "channable.com",
+  "industry": "ecommerce",
+  "name": "Channable",
+  "jobs": 9,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "recruitee",
+  "token": "fastned",
+  "domain": "fastnedcharging.com",
+  "industry": "energy",
+  "name": "Fastned",
+  "jobs": 35,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "recruitee",
+  "token": "helloprint",
+  "domain": "helloprint.com",
+  "industry": "ecommerce",
+  "name": "Helloprint",
+  "jobs": 7,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "recruitee",
+  "token": "vandebron",
+  "domain": "vandebron.nl",
+  "industry": "energy",
+  "name": "Vandebron",
+  "jobs": 6,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "smartrecruiters",
+  "token": "AveryDennison",
+  "domain": "averydennison.com",
+  "industry": "manufacturing",
+  "name": "Avery Dennison",
+  "jobs": 444,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "smartrecruiters",
+  "token": "BoschGroup",
+  "domain": "bosch.com",
+  "industry": "manufacturing",
+  "name": "Bosch",
+  "jobs": 5175,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "smartrecruiters",
+  "token": "Canva",
+  "domain": "canva.com",
+  "industry": "software",
+  "name": "Canva",
+  "jobs": 26,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "smartrecruiters",
+  "token": "Continental",
+  "domain": "continental.com",
+  "industry": "automotive",
+  "name": "Continental",
+  "jobs": 549,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "smartrecruiters",
+  "token": "DeliveryHero",
+  "domain": "deliveryhero.com",
+  "industry": "food",
+  "name": "Delivery Hero",
+  "jobs": 796,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "smartrecruiters",
+  "token": "Equinox",
+  "domain": "equinox.com",
+  "industry": "fitness",
+  "name": "Equinox",
+  "jobs": 788,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "smartrecruiters",
+  "token": "Experian",
+  "domain": "experian.com",
+  "industry": "data-analytics",
+  "name": "Experian",
+  "jobs": 407,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "smartrecruiters",
+  "token": "LVMH",
+  "domain": "lvmh.com",
+  "industry": "retail",
+  "name": "LVMH",
+  "jobs": 4,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "smartrecruiters",
+  "token": "McDonaldsCorporation",
+  "domain": "mcdonalds.com",
+  "industry": "food",
+  "name": "McDonald's",
+  "jobs": 3,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "smartrecruiters",
+  "token": "ServiceNow",
+  "domain": "servicenow.com",
+  "industry": "software",
+  "name": "ServiceNow",
+  "jobs": 991,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "smartrecruiters",
+  "token": "Sodexo",
+  "domain": "sodexo.com",
+  "industry": "hospitality",
+  "name": "Sodexo",
+  "jobs": 151,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "smartrecruiters",
+  "token": "Ubisoft2",
+  "domain": "ubisoft.com",
+  "industry": "gaming",
+  "name": "Ubisoft",
+  "jobs": 221,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "smartrecruiters",
+  "token": "WesternDigital",
+  "domain": "westerndigital.com",
+  "industry": "hardware",
+  "name": "Western Digital",
+  "jobs": 338,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "smartrecruiters",
+  "token": "Wix2",
+  "domain": "wix.com",
+  "industry": "software",
+  "name": "Wix",
+  "jobs": 92,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "workable",
+  "token": "blueground",
+  "domain": "theblueground.com",
+  "industry": "real-estate",
+  "name": "Blueground",
+  "jobs": 5,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "workable",
+  "token": "huggingface",
+  "domain": "huggingface.co",
+  "industry": "ai",
+  "name": "Hugging Face",
+  "jobs": 10,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "workable",
+  "token": "skroutz",
+  "domain": "skroutz.gr",
+  "industry": "ecommerce",
+  "name": "Skroutz",
+  "jobs": 8,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "workday",
+  "token": "capitalone|wd12|Capital_One",
+  "domain": "capitalone.com",
+  "industry": "banking",
+  "name": "Capital One",
+  "jobs": 2060,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "workday",
+  "token": "disney|wd5|disneycareer",
+  "domain": "disney.com",
+  "industry": "entertainment",
+  "name": "Disney",
+  "jobs": 6,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "workday",
+  "token": "medtronic|wd1|MedtronicCareers",
+  "domain": "medtronic.com",
+  "industry": "medtech",
+  "name": "Medtronic",
+  "jobs": 877,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "workday",
+  "token": "motorolasolutions|wd5|Careers",
+  "domain": "motorolasolutions.com",
+  "industry": "hardware",
+  "name": "Motorola Solutions",
+  "jobs": 867,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "workday",
+  "token": "nvidia|wd5|NVIDIAExternalCareerSite",
+  "domain": "nvidia.com",
+  "industry": "semiconductors",
+  "name": "NVIDIA",
+  "jobs": 2000,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "workday",
+  "token": "stryker|wd1|StrykerCareers",
+  "domain": "stryker.com",
+  "industry": "medtech",
+  "name": "Stryker",
+  "jobs": 1445,
+  "verified_at": "2026-11-25"
+ },
+ {
+  "vendor": "workday",
+  "token": "zoom|wd5|Zoom",
+  "domain": "zoom.us",
+  "industry": "software",
+  "name": "Zoom",
+  "jobs": 69,
+  "verified_at": "2026-11-25"
+ }
+]

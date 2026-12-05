@@ -1,0 +1,3 @@
+# pnpm 12 blocks dependency install scripts unless approved here. esbuild needs its postinstall.
+allowBuilds:
+  esbuild: true

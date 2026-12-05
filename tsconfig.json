@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "target": "ES2023", "module": "ESNext", "moduleResolution": "bundler", "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "jsx": "react-jsx", "strict": true, "noUncheckedIndexedAccess": false, "skipLibCheck": true, "allowImportingTsExtensions": true,
+    "noEmit": true, "erasableSyntaxOnly": true, "verbatimModuleSyntax": true, "types": ["node"], "resolveJsonModule": true,
+    "paths": { "@/*": ["./web/src/*"] }
+  },
+  "include": ["server", "web/src", "scripts", "tests", "cli", "vite.config.ts"]
+}

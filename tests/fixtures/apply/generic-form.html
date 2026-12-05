@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Hooli — Application</title></head><body>
+<h1>Application: Support Engineer</h1>
+<form id="f" onsubmit="return false">
+ <div id="p1">
+  <div class="form-group"><label for="fn">First name *</label><input id="fn" name="fn" required></div>
+  <div class="form-group"><label for="ln">Last name *</label><input id="ln" name="ln" required></div>
+  <div class="form-group"><label for="em">Email address *</label><input id="em" name="em" type="email" required></div>
+  <div class="form-group"><label for="ctry">Country *</label><select id="ctry" name="ctry" required><option value="">Choose...</option><option value="IN">India</option><option value="US">United States</option><option value="GB">United Kingdom</option></select></div>
+  <button type="button" id="next">Next</button>
+ </div>
+ <div id="p2" style="display:none">
+  <div class="form-group"><label for="notice">What is your notice period? *</label><input id="notice" name="notice" required></div>
+  <fieldset><legend>Are you willing to relocate? *</legend><label><input type="radio" name="reloc" value="y" required> Yes</label><label><input type="radio" name="reloc" value="n"> No</label></fieldset>
+  <div class="form-group"><label for="cv">Upload your CV *</label><input id="cv" name="cv" type="file" required></div>
+  <div class="form-group"><label><input type="checkbox" id="terms" name="terms" required> I agree to the privacy policy *</label></div>
+  <button type="button" id="send">Submit application</button>
+ </div>
+</form>
+<script>
+document.getElementById("next").onclick = () => { if (!fn.value || !ln.value || !em.value || !ctry.value) return; p1.style.display = "none"; p2.style.display = "block"; };
+document.getElementById("send").onclick = async () => { await fetch("/submit/generic", { method: "POST", body: "x" }); document.body.innerHTML = "<h1>Thank you for your application</h1><p>We have received your application.</p>"; };
+</script>
+</body></html>

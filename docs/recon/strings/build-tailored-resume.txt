@@ -1,0 +1,15 @@
+
+### components/dashboard/build-tailored-resume/BuildTailoredResumePopup.tsx
+- Build Tailored Resume
+- Add measurable results (numbers, percentages, or achievements) to your bullet points in the tailored resume.
+- Build Tailored Resume
+- Select or Upload Resume <element:span>*</element:span>
+- Scroll left
+- Scroll right
+- Click to upload<element:br></element:br>or drag & drop
+- .pdf, .docx (max 2MB)
+- Processing...
+- Select
+- Selected
+- Job Description <element:span>*</element:span>
+- Paste the job description here to tailor your resume...

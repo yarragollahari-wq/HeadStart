@@ -1,0 +1,27 @@
+
+### components/ai-write/InputScreen.tsx
+- Instructions
+- Optional: You can provide any instructions you'd like the AI to follow when generating the summary.
+- Language
+- Add measurable results (numbers, percentages, or achievements) to your bullet points.
+- Generate With AI
+- Supercharge Your 
+-  Using AI ✨
+- 😔 Oops! You are out of your free credits.
+- premium
+- {credits.credit_balance}/{credits.total_credits}<expression/>
+- Your credits are about to run out. Upgrade to Pro for unlimited access ⚡
+- <element:Image></element:Image> Upgrade
+- premium
+- Write with AI 
+- <element:Image></element:Image> Upgrade
+- premium
+
+### components/ai-write/ResultScreen.tsx
+- <element:svg><element:path></element:path></element:svg> Back
+- premium
+-  left
+- Crafting great content for you...
+- <element:Image></element:Image> Upgrade
+- premium
+- Use

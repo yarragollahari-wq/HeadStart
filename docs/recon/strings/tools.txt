@@ -1,0 +1,224 @@
+
+### components/dashboard/tools/DashboardTools.tsx
+- Transform raw experience into ATS-friendly bullet points that actually land interviews
+- Write the resume summary that makes recruiters stop and read
+- Lead your resume with a headline that earns the next read
+- Rehearse the interview questions you're most likely to face
+- Build a skills section that mirrors the exact role you're chasing
+- Open your resume with a one-liner that shows exactly what you bring
+- Craft the LinkedIn headline that makes hiring managers click, not scroll past
+- Turn your story into a LinkedIn About section people remember
+- Pull every ATS keyword hiding in the job post before you apply
+- See exactly how well your resume matches the role before a recruiter does
+- Write a bio that nails your tone for any platform in seconds
+- Swap tired Managed and Helped for words that actually impress
+- Remove attachment
+- Add attachment
+- Add attachment
+- Transform raw experience into ATS-friendly bullet points that actually land interviews
+- Write the resume summary that makes recruiters stop and read
+- Lead your resume with a headline that earns the next read
+- Rehearse the interview questions you're most likely to face
+- Swap tired Managed and Helped for verbs that earn the next read
+- Build a skills section that mirrors the exact role you're chasing
+- Open your resume with a one-liner that shows exactly what you bring
+- Craft the LinkedIn headline that makes hiring managers click, not scroll past
+- Turn your story into a LinkedIn About section people remember
+- Pull every ATS keyword hiding in the job post before you apply
+- See exactly how well your resume matches the role before a recruiter does
+- Write a bio that nails your tone for any platform in seconds
+- Swap tired Managed and Helped for words that actually impress
+- Show more
+- Show less
+- Copy
+- Regenerate
+- AI
+- Send
+- Send
+- Stop generating
+- Stop
+- Transform raw experience into ATS-friendly bullet points that actually land interviews
+- Write the resume summary that makes recruiters stop and read
+- Lead your resume with a headline that earns the next read
+- Rehearse the interview questions you're most likely to face
+- Swap tired Managed and Helped for verbs that earn the next read
+- Build a skills section that mirrors the exact role you're chasing
+- Open your resume with a one-liner that shows exactly what you bring
+- Craft the LinkedIn headline that makes hiring managers click, not scroll past
+- Turn your story into a LinkedIn About section people remember
+- Pull every ATS keyword hiding in the job post before you apply
+- See exactly how well your resume matches the role before a recruiter does
+- Write a bio that nails your tone for any platform in seconds
+- Swap tired Managed and Helped for words that actually impress
+- Message input
+- Ask anything...
+- Transform raw experience into ATS-friendly bullet points that actually land interviews
+- Write the resume summary that makes recruiters stop and read
+- Lead your resume with a headline that earns the next read
+- Rehearse the interview questions you're most likely to face
+- Swap tired Managed and Helped for verbs that earn the next read
+- Build a skills section that mirrors the exact role you're chasing
+- Open your resume with a one-liner that shows exactly what you bring
+- Craft the LinkedIn headline that makes hiring managers click, not scroll past
+- Turn your story into a LinkedIn About section people remember
+- Pull every ATS keyword hiding in the job post before you apply
+- See exactly how well your resume matches the role before a recruiter does
+- Write a bio that nails your tone for any platform in seconds
+- Swap tired Managed and Helped for words that actually impress
+- ResumeUp AI
+- What can I help you with?
+- Ask me anything about your resume, LinkedIn, interviews, or job search.
+- AI can make mistakes. Verify important information.
+- Remove attachment
+- Transform raw experience into ATS-friendly bullet points that actually land interviews
+- Write the resume summary that makes recruiters stop and read
+- Lead your resume with a headline that earns the next read
+- Rehearse the interview questions you're most likely to face
+- Swap tired Managed and Helped for verbs that earn the next read
+- Build a skills section that mirrors the exact role you're chasing
+- Open your resume with a one-liner that shows exactly what you bring
+- Craft the LinkedIn headline that makes hiring managers click, not scroll past
+- Turn your story into a LinkedIn About section people remember
+- Pull every ATS keyword hiding in the job post before you apply
+- See exactly how well your resume matches the role before a recruiter does
+- Write a bio that nails your tone for any platform in seconds
+- Swap tired Managed and Helped for words that actually impress
+- Scroll to bottom
+- Scroll to bottom
+- Add attachment
+- Add attachment
+- Back to start
+- Back
+- Back
+- Remove attachment
+- Remove attachment
+- Show more
+- Show less
+- Copy
+- Regenerate
+- Add attachment
+- Add attachment
+- AI
+- Remove attachment
+- Add attachment
+- Add attachment
+- Send
+- Send
+- Stop generating
+- Stop
+- Message input
+- Ask anything...
+- Show more
+- Show less
+- Add attachment
+- Add attachment
+- Copy
+- Regenerate
+- Show more
+- Show less
+- AI
+- ResumeUp AI
+- Copy
+- What can I help you with?
+- Ask me anything about your resume, LinkedIn, interviews, or job search.
+- Regenerate
+- AI can make mistakes. Verify important information.
+- Scroll to bottom
+- Scroll to bottom
+- AI
+- Send
+- Send
+- Stop generating
+- Stop
+- Show more
+- Show less
+- Copy
+- Message input
+- Ask anything...
+- Regenerate
+- Send
+- Send
+- Stop generating
+- Stop
+- AI
+- Message input
+- Ask anything...
+- ResumeUp AI
+- What can I help you with?
+- Ask me anything about your resume, LinkedIn, interviews, or job search.
+- Send
+- Send
+- AI can make mistakes. Verify important information.
+- Back to start
+- Back
+- Back
+- Stop generating
+- Stop
+- Scroll to bottom
+- Scroll to bottom
+- ResumeUp AI
+- What can I help you with?
+- Message input
+- Ask anything...
+- Ask me anything about your resume, LinkedIn, interviews, or job search.
+- AI can make mistakes. Verify important information.
+- Scroll to bottom
+- Scroll to bottom
+- ResumeUp AI
+- What can I help you with?
+- Ask me anything about your resume, LinkedIn, interviews, or job search.
+- AI can make mistakes. Verify important information.
+- Scroll to bottom
+- Scroll to bottom
+- Start a new chat
+- New chat
+- Back
+- Start a new chat
+- New chat
+- Back
+- Start a new chat
+- New chat
+- Back
+- Open chat history
+- Open chat history
+- Open chat history
+
+### components/dashboard/tools/tool-ui/FeatureUIs.tsx
+- Included
+- Limited by your plan
+- About {feature.cost.approx} credits
+- Opening…
+- One moment…
+- Not now
+- One moment…
+- None of these
+
+### components/dashboard/tools/tool-ui/ShowInterviewPrepUI.tsx
+- Thinking through likely questions…
+- Likely interview questions
+- For {args.roleTitle}
+- questions
+- I want to practise answering these
+- Working on it…
+
+### components/dashboard/tools/tool-ui/ShowKeywordMatchUI.tsx
+- Pulling out the keywords…
+- For {args.roleTitle}
+- Keyword coverage
+- {coverage}%
+- <element:React.Fragment>Missing</element:React.Fragment> · {missing.length}
+- <element:React.Fragment>Already covered</element:React.Fragment> · {matched.length}
+- How do I fix these?
+- Working on it…
+
+### components/dashboard/tools/tool-ui/ShowOptionsUI.tsx
+- Writing your <function:kindLabel.toLowerCase/>…
+- Take one, or ask for a different angle
+- One moment…
+- Rewriting your options…
+- Tweak
+- Try again
+
+### components/dashboard/tools/tool-ui/shared.tsx
+- Copy
+- Copied

@@ -1,0 +1,3521 @@
+
+### components/dashboard/job-autopilot/AutopilotNavLabel.tsx
+- Autopilot<element:span>New</element:span>
+- waiting for you
+
+### components/dashboard/job-autopilot/AutopilotOnboarding.tsx
+- From your profile
+- Set up Job Autopilot
+- Tell us what you are looking for. We check company career pages directly, so the roles you see are live postings, not aggregator copies.
+- Berlin, Germany, USA
+- Locations
+- Cities or countries. Remote roles always qualify.
+- Match using profile skills
+- Off: jobs are matched on your preferences alone — the skills above and your resume are ignored when scoring.
+- How you want to work
+- Remote
+- Fully remote roles are considered.
+- Last
+- days
+- Hybrid
+- Part-office roles are considered.
+- On-site
+- On-site roles are considered.
+- A company's careers page lists its whole open inventory, much of it months old. This keeps your feed to what is actually new.
+- Berlin, Germany, USA
+- Work authorisation
+- Never inferred from your profile — only what you set here is used.
+- I need visa sponsorship
+- Hide roles that say sponsorship is unavailable
+- US, DE, GB
+- Countries I can already work in
+- Locations
+- Cities or countries. Remote roles always qualify.
+- Job age
+- Save and find matches
+- Saving…
+- Last
+- days
+- A company's careers page lists its whole open inventory, much of it months old. This keeps your feed to what is actually new.
+- Save and find matches
+- Saving…
+- Role types
+- Pick the roles you want. Related roles still show, scored lower.
+- Search roles…
+- Role list unavailable right now — you can still set everything else.
+- Level
+- Roles one level either side still show — one company's "senior" is another's "mid".
+- python, kubernetes, postgresql
+- Your skills
+- Comma separated. We also read your resume, so this is a top-up.
+- How you want to work
+- Remote
+- Fully remote roles are considered.
+- Hybrid
+- Part-office roles are considered.
+- On-site
+- On-site roles are considered.
+- Roles
+- Experience
+- Skills
+- Work style
+- Locations
+- Search role types
+- Role list unavailable right now — you can still set everything else.
+- We pre-filled these from your profile. Anything you change here is yours — profile updates will never overwrite it.
+- Roles
+- Jobs in these roles score highest. Related roles still appear, ranked lower.
+- Cancel
+- Save preferences
+- Saving…
+- Experience
+- Roles one level either side still match — one company's "senior" is another's "mid".
+- python, kubernetes, postgresql
+- Also use skills from my resume
+- Off: jobs are matched on the skills listed above alone, and your resume is ignored when scoring.
+- Skills
+- Skills carry the most weight of anything here. Press Enter to add one.
+- Cancel
+- Remote
+- Fully remote roles are considered.
+- Hybrid
+- Part-office roles are considered.
+- On-site
+- On-site roles are considered.
+- Locations
+- Back
+- Berlin, Germany, USA
+- Remote roles qualify wherever they are based.
+- Next
+- Save preferences
+- Saving…
+- Work style
+- Turning one off removes those jobs from matching entirely.
+- Only match jobs posted in the last
+- Cancel
+- Maximum job age in days
+- days
+- Back
+- Next
+- Save preferences
+- Saving…
+- Freshness
+- A careers page lists a company's whole open inventory, much of it months old. This keeps matching to what is actually new.
+- From your profile
+- From your profile
+- Which roles are you looking for?
+- Jobs in these roles score highest. Related roles still appear, ranked lower.
+- What level are you at?
+- Roles one level either side still match — one company's "senior" is another's "mid".
+- python, kubernetes, postgresql
+- Also use skills from my resume
+- Off: jobs are matched on the skills listed above alone, and your resume is ignored when scoring.
+- What are you good at?
+- Skills carry the most weight of anything here. Press Enter to add one.
+- Remote
+- Fully remote roles are considered.
+- Hybrid
+- Part-office roles are considered.
+- On-site
+- On-site roles are considered.
+- How do you want to work?
+- Turning one off removes those jobs from matching entirely.
+- Where can you work?
+- Only places with live jobs are offered. Remote roles qualify wherever they are based; jobs stating no location still appear, ranked lower.
+- Only match jobs posted in the last
+- Maximum job age in days
+- days
+- Freshness
+- A careers page lists a company's whole open inventory, much of it months old. This keeps matching to what is actually new.
+- Roles
+- Which roles are you looking for?
+- Jobs in these roles score highest. Related roles still appear, ranked lower.
+- Experience
+- What level are you at?
+- Roles one level either side still match — one company's "senior" is another's "mid".
+- Skills
+- What are you good at?
+- Skills carry the most weight of anything here. Press Enter to add one.
+- Work style
+- How do you want to work?
+- Turning one off removes those jobs from matching entirely.
+- Locations
+- Where can you work?
+- Only places with live jobs are offered. Remote roles qualify wherever they are based; jobs stating no location still appear, ranked lower.
+- Experience levels
+- python, kubernetes, postgresql
+- Also use skills from my resume
+- Off: jobs are matched on the skills listed above alone, and your resume is ignored when scoring.
+- Remote
+- Fully remote roles are considered.
+- Hybrid
+- Part-office roles are considered.
+- On-site
+- On-site roles are considered.
+- Freshness
+- A careers page lists a company's whole open inventory, much of it months old. This keeps matching to what is actually new.
+- Only match jobs posted in the last
+- Maximum job age in days
+- days
+- Close
+- Job preferences
+- What your matches are built from.
+- Preference sections
+- We pre-filled these from your profile. Anything you change here is yours — profile updates will never overwrite it.
+- Cancel
+- Back
+- Next
+- Save preferences
+- Saving…
+- From your profile
+
+### components/dashboard/job-autopilot/AutopilotPreferences.tsx
+- Job preferences
+- We pre-filled these from your profile. Anything you change here is yours — profile updates will never overwrite it.
+- Job preferences
+
+### components/dashboard/job-autopilot/DashboardJobAutopilot.tsx
+- Job saved successfully.
+- View in Tracker
+- Job saved successfully.
+- View in Tracker
+- Passed
+- Undo
+- Passed
+- Undo
+- Job saved successfully.
+- View in Tracker
+- Passed
+- Undo
+- Job Autopilot is not available on your account yet.
+- <function:counts.total.toLocaleString/> jobs
+- <function:counts.total.toLocaleString/> saved jobs
+- Loading more…
+- You have seen all <function:counts.total.toLocaleString/> jobs
+- No jobs match these filters.
+- Be specific about skills and technologies — “ML engineer working with PyTorch and LLMs” finds sharper matches than “engineer”.
+- Clear all filters
+- Job details
+- Job Autopilot is not available on your account yet.
+- <function:counts.total.toLocaleString/> jobs
+- <function:counts.total.toLocaleString/> saved jobs
+- Loading more…
+- You have seen all <function:counts.total.toLocaleString/> jobs
+- No jobs match these filters.
+- Be specific about skills and technologies — “ML engineer working with PyTorch and LLMs” finds sharper matches than “engineer”.
+- Clear all filters
+- Job details
+- Job Autopilot is not available on your account yet.
+- <function:counts.total.toLocaleString/> jobs
+- <function:counts.total.toLocaleString/> saved jobs
+- Loading more…
+- You have seen all <function:counts.total.toLocaleString/> jobs
+- No jobs match these filters.
+- Be specific about skills and technologies — “ML engineer working with PyTorch and LLMs” finds sharper matches than “engineer”.
+- Your job preferences are still applied · Edit them
+- Clear all filters
+- Job details
+- Job saved successfully.
+- View in Tracker
+- Passed
+- Undo
+- Job saved successfully.
+- View in Tracker
+- Job Autopilot is not available on your account yet.
+- <function:counts.total.toLocaleString/> jobs
+- <function:counts.total.toLocaleString/> saved jobs
+- Loading more…
+- You have seen all <function:counts.total.toLocaleString/> jobs
+- No jobs match these filters.
+- Be specific about skills and technologies — “ML engineer working with PyTorch and LLMs” finds sharper matches than “engineer”.
+- Clear all filters
+- Job details
+- Passed
+- Undo
+- Job Autopilot is not available on your account yet.
+- <function:counts.total.toLocaleString/> jobs
+- <function:counts.total.toLocaleString/> saved jobs
+- Loading more…
+- You have seen all <function:counts.total.toLocaleString/> jobs
+- No jobs match these filters.
+- Be specific about skills and technologies — “ML engineer working with PyTorch and LLMs” finds sharper matches than “engineer”.
+- Your job preferences are still applied · Edit them
+- Clear all filters
+- Job details
+- Job saved successfully.
+- View in Tracker
+- Passed
+- Undo
+- Job saved successfully.
+- View in Tracker
+- Passed
+- Undo
+- Job Autopilot is not available on your account yet.
+- <function:counts.total.toLocaleString/> jobs
+- Searching…
+- Saved
+- ({counts.saved})
+- Job preferences
+- Loading more…
+- You have seen all <function:counts.total.toLocaleString/> jobs
+- No jobs match these filters.
+- Be specific about skills and technologies — “ML engineer working with PyTorch and LLMs” finds sharper matches than “engineer”.
+- Clear all filters
+- Job details
+- Job Autopilot is not available on your account yet.
+- <function:counts.total.toLocaleString/> jobs
+- <function:counts.total.toLocaleString/> saved jobs
+- Loading more…
+- You have seen all <function:counts.total.toLocaleString/> jobs
+- No jobs match these filters.
+- Be specific about skills and technologies — “ML engineer working with PyTorch and LLMs” finds sharper matches than “engineer”.
+- Clear all filters
+- Job details
+- Job saved successfully.
+- View in Tracker
+- Passed
+- Undo
+- Job Autopilot is not available on your account yet.
+- <function:counts.total.toLocaleString/> jobs
+- <function:counts.total.toLocaleString/> saved jobs
+- Loading more…
+- You have seen all <function:counts.total.toLocaleString/> jobs
+- No jobs match these filters.
+- Be specific about skills and technologies — “ML engineer working with PyTorch and LLMs” finds sharper matches than “engineer”.
+- Your job preferences are still applied · Edit them
+- Clear all filters
+- Job details
+- Job Autopilot is not available on your account yet.
+- Loading more…
+- You have seen all jobs
+- No jobs match these filters.
+- Be specific about skills and technologies — “ML engineer working with PyTorch and LLMs” finds sharper matches than “engineer”.
+- Your job preferences are still applied · Edit them
+- Clear all filters
+- Job details
+- Job saved successfully.
+- View in Tracker
+- Job saved successfully.
+- View in Tracker
+- Passed
+- Undo
+- Passed
+- Undo
+- Job Autopilot is not available on your account yet.
+- Loading more…
+- You have seen all jobs
+- No jobs match these filters.
+- Be specific about skills and technologies — “ML engineer working with PyTorch and LLMs” finds sharper matches than “engineer”.
+- Only your roles are applied · Edit them
+- Clear all filters
+- Job details
+- Job Autopilot is not available on your account yet.
+- Loading more…
+- You have seen all jobs
+- No jobs match these filters.
+- Be specific about skills and technologies — “ML engineer working with PyTorch and LLMs” finds sharper matches than “engineer”.
+- Only your roles are applied · Edit them
+- Clear all filters
+- Job details
+- Job saved successfully.
+- View in Tracker
+- Passed
+- Undo
+- Job Autopilot is not available on your account yet.
+- <function:counts.total.toLocaleString/> jobs
+- Searching…
+- Saved
+- ({counts.saved})
+- Job preferences
+- Match using profile skills
+- Off: jobs are matched on your job preferences only; your profile skills are ignored.
+- Rescoring your matches…
+- Loading more…
+- You have seen all <function:counts.total.toLocaleString/> jobs
+- No jobs match these filters.
+- Be specific about skills and technologies — “ML engineer working with PyTorch and LLMs” finds sharper matches than “engineer”.
+- Clear all filters
+- Job details
+- Job saved successfully.
+- View in Tracker
+- Passed
+- Undo
+- Job Autopilot is not available on your account yet.
+- Loading more…
+- You have seen all jobs
+- No jobs match these filters.
+- Be specific about skills and technologies — “ML engineer working with PyTorch and LLMs” finds sharper matches than “engineer”.
+- Only your roles are applied · Edit them
+- Clear all filters
+- Job details
+- Job Autopilot is not available on your account yet.
+- Loading more…
+- You have seen all jobs
+- No jobs match these filters.
+- Be specific about skills and technologies — “ML engineer working with PyTorch and LLMs” finds sharper matches than “engineer”.
+- Only your roles are applied · Edit them
+- Clear all filters
+- Job details
+- Job Autopilot is not available on your account yet.
+- Loading more…
+- You have seen all jobs
+- No jobs match these filters.
+- Be specific about skills and technologies — “ML engineer working with PyTorch and LLMs” finds sharper matches than “engineer”.
+- Only your roles are applied · Edit them
+- Clear all filters
+- Job details
+- Passed
+- Undo
+- Job Autopilot is not available on your account yet.
+- Showing jobs
+- Show all jobs
+- <function:counts.total.toLocaleString/> jobs
+- Searching…
+- Saved
+- ({counts.saved})
+- Showing jobs
+- Show all jobs
+- <function:counts.total.toLocaleString/> jobs
+- Searching…
+- Saved
+- ({counts.saved})
+- History
+- Job preferences
+- Activity
+- Job preferences
+- Loading more…
+- You have seen all <function:counts.total.toLocaleString/> jobs
+- No jobs match these filters.
+- Be specific about skills and technologies — “ML engineer working with PyTorch and LLMs” finds sharper matches than “engineer”.
+- Clear all filters
+- Job details
+- Job saved successfully.
+- View in Tracker
+- Passed
+- Undo
+- Job Autopilot is not available on your account yet.
+- Loading more…
+- You have seen all jobs
+- No jobs match these filters.
+- Be specific about skills and technologies — “ML engineer working with PyTorch and LLMs” finds sharper matches than “engineer”.
+- Only your roles are applied · Edit them
+- Clear all filters
+- Job details
+- Job Autopilot is not available on your account yet.
+- Loading more…
+- You have seen all jobs
+- No jobs match these filters.
+- Be specific about skills and technologies — “ML engineer working with PyTorch and LLMs” finds sharper matches than “engineer”.
+- Only your roles are applied · Edit them
+- Clear all filters
+- Job details
+- Job Autopilot is not available on your account yet.
+- Loading more…
+- You have seen all jobs
+- No jobs match these filters.
+- Be specific about skills and technologies — “ML engineer working with PyTorch and LLMs” finds sharper matches than “engineer”.
+- Only your roles are applied · Edit them
+- Clear all filters
+- Job details
+- Job saved successfully.
+- View in Tracker
+- Passed
+- Undo
+- Job Autopilot is not available on your account yet.
+- Loading more…
+- You have seen all jobs
+- No jobs match these filters.
+- Be specific about skills and technologies — “ML engineer working with PyTorch and LLMs” finds sharper matches than “engineer”.
+- Only your roles are applied · Edit them
+- Clear all filters
+- Job details
+- Passed
+- Undo
+- Job Autopilot is not available on your account yet.
+- Showing jobs matched by
+- Show all jobs
+- <function:counts.total.toLocaleString/> jobs
+- Searching…
+- Saved
+- ({counts.saved})
+- History
+- Job preferences
+- Loading more…
+- You have seen all <function:counts.total.toLocaleString/> jobs
+- No jobs match these filters.
+- Be specific about skills and technologies — “ML engineer working with PyTorch and LLMs” finds sharper matches than “engineer”.
+- Clear all filters
+- Job details
+- Job saved successfully.
+- View in Tracker
+- Passed
+- Undo
+- Job Autopilot is not available on your account yet.
+- Loading more…
+- You have seen all jobs
+- No jobs match these filters.
+- Be specific about skills and technologies — “ML engineer working with PyTorch and LLMs” finds sharper matches than “engineer”.
+- Only your roles are applied · Edit them
+- Clear all filters
+- Job details
+- Job saved successfully.
+- View in Tracker
+- Passed
+- Undo
+- Job Autopilot is not available on your account yet.
+- Loading more…
+- You have seen all jobs
+- No jobs match these filters.
+- Be specific about skills and technologies — “ML engineer working with PyTorch and LLMs” finds sharper matches than “engineer”.
+- Only your roles are applied · Edit them
+- Clear all filters
+- Job details
+- Job Autopilot is not available on your account yet.
+- Loading more…
+- You have seen all jobs
+- No jobs match these filters.
+- Be specific about skills and technologies — “ML engineer working with PyTorch and LLMs” finds sharper matches than “engineer”.
+- Only your roles are applied · Edit them
+- Clear all filters
+- Job details
+- Job saved successfully.
+- View in Tracker
+- Passed
+- Undo
+- Job Autopilot is not available on your account yet.
+- Loading more…
+- You have seen all jobs
+- No jobs match these filters.
+- Be specific about skills and technologies — “ML engineer working with PyTorch and LLMs” finds sharper matches than “engineer”.
+- Only your roles are applied · Edit them
+- Clear all filters
+- Search with the agent
+- Job search agent
+- Job details
+- Job saved successfully.
+- View in Tracker
+- Passed
+- Undo
+- Job Autopilot is not available on your account yet.
+- Loading more…
+- You have seen all jobs
+- No jobs match these filters.
+- Be specific about skills and technologies — “ML engineer working with PyTorch and LLMs” finds sharper matches than “engineer”.
+- Only your roles are applied · Edit them
+- Clear all filters
+- Search with the agent
+- Job search agent
+- Job details
+- Job saved successfully.
+- View in Tracker
+- Passed
+- Undo
+- Job Autopilot is not available on your account yet.
+- Loading more…
+- You have seen all jobs
+- No jobs match these filters.
+- Be specific about skills and technologies — “ML engineer working with PyTorch and LLMs” finds sharper matches than “engineer”.
+- Only your roles are applied · Edit them
+- Clear all filters
+- Search with the agent
+- Job search agent
+- Job details
+
+### components/dashboard/job-autopilot/MatchFilterList.tsx
+- Your filters
+- {matchedCount}/{setCount} <element:React.Fragment>matched</element:React.Fragment>
+- Data quality checks
+- How much we could read from this posting. Not your settings.
+- Role type
+- Not set — any role
+- Level
+- Not set — any level
+- Workplace
+- Not set — any workplace
+- Minimum salary
+- Not set — any salary
+- Posting age
+- Not set — any age
+- Blocked companies
+- Not set — no companies blocked
+- Enough detail in posting
+- Not checked
+- Skill overlap
+- Not checked
+- Not set
+
+### components/dashboard/job-autopilot/MatchingJobsContainer.tsx
+- Jobs matching your profile
+- Matched and scored against your profile.
+- View All
+- Jobs
+- Jobs matching your profile
+- The latest postings.
+- Matched and scored against your profile.
+- View All
+- Jobs matching your profile
+- View All
+- Jobs matching your profile
+- Matched and scored against your profile.
+- View All
+- Jobs matching your profile
+- View All
+- Jobs matching your profile
+- Matched and scored against your profile.
+- View All
+
+### components/dashboard/job-autopilot/PostDownloadJobsModal.tsx
+- Not now
+- Find matching jobs
+- See all matching jobs
+- Resume downloaded
+- Now, let’s find where to send it
+- Jobs that match your profile
+- Tell us what you’re looking for and every new posting gets scored against your profile.
+- Scored against your profile. Open one to tailor this resume and apply.
+- Close
+- Pick the roles, locations and pay you want.
+- New postings are matched and scored for you daily.
+- Tailor this resume to any match in one click.
+
+### components/dashboard/job-autopilot/WhyMatchedPanel.tsx
+- No scoring detail was recorded for this match.
+- Why this matched
+- Not scored — the employer did not publish this
+- These are left out of the score rather than counted against this job, so a role stays comparable to one whose employer shares more.
+- Your filters
+- No scoring detail was recorded for this match.
+- Not counted, because you set no preference:
+- <element:React.Fragment>Your filters</element:React.Fragment> — /{filters.length} <element:React.Fragment>passed</element:React.Fragment>
+- This job is outside what you asked for
+- Why this matched
+- The employer did not state these
+- 0/{factor.max}
+- You asked about these, so a posting that stays silent scores nothing for them. A job that publishes the detail and matches will always rank above one that says nothing.
+- No scoring detail was recorded for this match.
+- Not counted, because you set no preference:
+- This job is outside what you asked for
+- Why this matched
+- The employer did not state these
+- 0/{factor.max}
+- You asked about these, so a posting that stays silent scores nothing for them. A job that publishes the detail and matches will always rank above one that says nothing.
+
+### components/dashboard/job-autopilot/agent/AgentMessenger.tsx
+- Job search agent
+
+### components/dashboard/job-autopilot/agent/JobSearchPanel.tsx
+- Tell me what you’re after.
+- Say it the way you’d tell a friend. I set every filter on the board: role, place, level, pay, work style, how recent.
+- Try one
+- For you
+- Pick up
+- Your last search
+- Tell me what you’re after.
+- Say it the way you’d tell a friend. I set every filter on the board: role, place, level, pay, work style, how recent.
+- Try one
+- For you
+- Pick up
+- Your last search
+- Job search agent
+- Job search agent
+- History
+- New
+- Refine this search…
+- Job search agent
+- Job search agent
+- History
+- New
+- Refine this search…
+
+### components/dashboard/job-autopilot/agent/JobSearchToolUIs.tsx
+- Nothing yet
+- A few match
+- Some match
+- Many match
+- Nothing yet
+- A few match
+- Some match
+- Many match
+- Nothing yet
+-  with {summary}
+-  — widening one filter
+- Board unchanged
+- Board updated
+- Nothing matches yet
+- Widening one filter at a time until something shows — every step is named, and one tap undoes it.
+-  · was {was}
+- Your roles were kept — a search always has at least one.
+- Updating the board…
+- Nothing yet
+-  with {summary}
+-  — widening one filter
+- Board unchanged
+- Board updated
+- Nothing matches yet
+- Widening one filter at a time until something shows — every step is named, and one tap undoes it.
+-  · was {was}
+- Your roles were kept — a search always has at least one.
+- Updating the board…
+- Role
+- Place
+- Company
+- Industry
+- Pay
+- Reading your ask
+- Role
+- Place
+- Company
+- Industry
+- Pay
+- Reading your ask
+- Working out the role, the place, the level…
+-  · from “{from}”
+- Picking the leading jobs…
+- Leading this search
+- Best match first · tap a job to open it
+- Working out the role, the place, the level…
+-  · from “{from}”
+- Picking the leading jobs…
+- Leading this search
+- Best match first · tap a job to open it
+- Reading the posting…
+- Reading the posting…
+- Checked which related roles have jobs
+- Checking which related roles have jobs…
+- Checked which related roles have jobs
+- Checking which related roles have jobs…
+- Saving as your preferences…
+- Could not save these preferences.
+- Saved as your Job preferences
+- Saving as your preferences…
+- Could not save these preferences.
+- Saved as your Job preferences
+
+### components/dashboard/job-autopilot/agent/SearchHistory.tsx
+- Past searches
+- Back
+- Untitled search
+- Open now · {stamp}
+- Delete this search
+- No searches yet. Every search you describe is kept here.
+
+### components/dashboard/job-autopilot/apply/AnswerForm.tsx
+- *
+- *
+- Select an answer
+- Yes
+- No
+- Select an answer
+- Submit
+- Answer to continue
+- Submitting…
+- required question(s) still blank
+- This sends the application. We remember these answers, so the next form asking the same thing never stops for you.
+- Answer the required questions and this application goes out.
+- Submit
+- Answer to continue
+- Submitting…
+- required question(s) still blank
+- Waiting for your file to finish uploading…
+- This sends the application. We remember these answers, so the next form asking the same thing never stops for you.
+- Answer the required questions and this application goes out.
+- Search or select an answer
+- No matching answer
+- Select an answer
+-  *
+-  (required)
+- Required
+- Type your answer
+- Waiting on you
+- of
+- answered
+- This sends the application. We remember these answers, so the next form asking the same thing never stops for you.
+- required questions left.
+- Answer them and this application goes out.
+- 1 required question left. Answer it and this application goes out.
+- required question(s) left.
+- Answer them and this application goes out.
+- Waiting for your file to finish uploading…
+- Submit application
+- Answer to continue
+- Submitting…
+- *
+- Select an answer
+- Yes
+- No
+- Select an answer
+- Save answers
+- Saving…
+- required question(s) still blank
+- We remember these, so the next form asking the same thing never stops for you.
+
+### components/dashboard/job-autopilot/apply/ApplicationFlow.tsx
+- View job posting
+- View job posting
+- We couldn’t open this.
+- Go back to Auto-Apply and try again.
+- Try again
+- View job posting
+- Job posting
+- Application
+- Unknown company
+- Application
+- Unknown company
+- Using your original resume
+- Resume tailored for <expression/>
+- Optimizing your resume for <expression/>
+- Auto-apply is paused
+- Your application is saved and will start automatically as soon as auto-apply is switched back on.
+- Nothing has been sent.
+- We couldn’t tailor your resume
+- Your application is unaffected — nothing has been sent.
+- View job posting
+- View job posting
+- We couldn’t open this.
+- Go back to Auto-Apply and try again.
+- Try again
+- View job posting
+- Job posting
+- Application
+- Unknown company
+- Using your original resume
+- Resume tailored for <expression/>
+- Optimizing your resume for <expression/>
+- Auto-apply is paused
+- Your application is saved and will start automatically as soon as auto-apply is switched back on.
+- Nothing has been sent.
+- We couldn’t tailor your resume
+- Your application is unaffected — nothing has been sent.
+- View job posting
+- Tailoring resume…
+- Resume ready
+- View job posting
+- Tailoring resume…
+- Resume ready
+- View job posting
+- Tailoring resume…
+- Resume ready
+- We couldn’t open this.
+- Go back to Auto-Apply and try again.
+- Try again
+- Application
+- Unknown company
+- Resume tailored for <expression/>
+- Optimizing your resume for <expression/>
+- Apply with original resume
+- Starting…
+- Using your original resume
+- Tailoring was skipped. This application will go out with the resume already on your profile.
+- A few questions only you can answer
+- This employer wants a verification code
+- This application has not been submitted yet. Answer below and it carries on by itself.
+- We couldn’t tailor your resume
+- Your application is unaffected — nothing has been sent.
+- We couldn’t open this.
+- Go back to Auto-Apply and try again.
+- Try again
+- Application
+- Unknown company
+- Resume tailored for <expression/>
+- Using your original resume
+- Resume tailored for <expression/>
+- Optimizing your resume for <expression/>
+- Apply with original resume
+- Starting…
+- Using your original resume
+- Tailoring was skipped. This application will go out with the resume already on your profile.
+- A few questions only you can answer
+- This employer wants a verification code
+- This application has not been submitted yet. Answer below and it carries on by itself.
+- We couldn’t tailor your resume
+- Your application is unaffected — nothing has been sent.
+- We couldn’t open this.
+- Go back to Auto-Apply and try again.
+- Try again
+- Application
+- Unknown company
+- Using your original resume
+- Resume tailored for <expression/>
+- Optimizing your resume for <expression/>
+- Apply with original resume
+- Starting…
+- Using your original resume
+- Tailoring was skipped. This application will go out with the resume already on your profile.
+- A few questions only you can answer
+- This employer wants a verification code
+- This application has not been submitted yet. Answer below and it carries on by itself.
+- We couldn’t tailor your resume
+- Your application is unaffected — nothing has been sent.
+- View job posting
+- View job posting
+- We couldn’t open this.
+- Go back to Auto-Apply and try again.
+- Try again
+- Application
+- Unknown company
+- Using your original resume
+- Resume tailored for <expression/>
+- Optimizing your resume for <expression/>
+- Apply with original resume
+- Starting…
+- Using your original resume
+- Tailoring was skipped. This application will go out with the resume already on your profile.
+- Auto-apply is paused
+- Your application is saved and will start automatically as soon as auto-apply is switched back on.
+- Nothing has been sent.
+- We couldn’t tailor your resume
+- Your application is unaffected — nothing has been sent.
+- View job posting
+- Tailoring resume…
+- Resume ready
+- We couldn’t open this.
+- Go back to Auto-Apply and try again.
+- Try again
+- Application
+- Unknown company
+- Using your original resume
+- Resume tailored for <expression/>
+- Optimizing your resume for <expression/>
+- Apply with original resume
+- Starting…
+- Using your original resume
+- Tailoring was skipped. This application will go out with the resume already on your profile.
+- Auto-apply is paused
+- Your application is saved and will start automatically as soon as auto-apply is switched back on.
+- Nothing has been sent.
+- We couldn’t tailor your resume
+- Your application is unaffected — nothing has been sent.
+- We couldn’t open this.
+- Go back to Auto-Apply and try again.
+- Try again
+- Application
+- Unknown company
+- Using your original resume
+- Resume tailored for <expression/>
+- Optimizing your resume for <expression/>
+- Apply with original resume
+- Starting…
+- Using your original resume
+- Tailoring was skipped. This application will go out with the resume already on your profile.
+- A few questions only you can answer
+- This employer wants a verification code
+- This application has not been submitted yet. Answer below and it carries on by itself.
+- Auto-apply is paused
+- Your application is saved and will start automatically as soon as auto-apply is switched back on.
+- Nothing has been sent.
+- We couldn’t tailor your resume
+- Your application is unaffected — nothing has been sent.
+
+### components/dashboard/job-autopilot/apply/ApplicationPipe.tsx
+- Stopped at step {n} of {FLOW_STEPS}
+- Stopped at step {n} of {FLOW_STEPS}
+- Paused at step {n} of {FLOW_STEPS}
+- Your turn · step {n} of {FLOW_STEPS}
+- Step {n} of {FLOW_STEPS}
+- Filled end to end · nothing was sent
+- Already applied on the job site
+- All {FLOW_STEPS} steps done
+- Application flow
+- Application flow
+- !
+- !
+- “{step.quote}”
+- You can close this page. We’ll keep applying for you in the background.
+- Resume ready
+- Using your original resume
+- No resume attached
+- Resume tailored for this role
+- Resume tailored for {company}
+- Tailoring your resume
+- Application started
+- Opened the application
+- Opening the application
+- Read the form
+- Reading the form
+- {fields} questions
+- Filled your details
+- Filling your details
+- {answered} of {fields} answered
+- Submit and confirm
+- Counted as sent only when the job site confirms it.
+- Submitting
+- Submitted
+- Submitted to {company}
+- Sent to the employer.
+- The job site confirmed it:
+- Filled end to end in test mode
+- The final submit was withheld, so nothing was sent.
+- Filled end to end in test mode
+- The final submit was withheld, so nothing was sent.
+- Submit
+- Submitting…
+- Waiting for a verification code
+- Enter the code this employer emailed you to carry on.
+- Waiting on you
+- A few questions only you can answer — they’re on the right.
+- {n} questions only you can answer — they’re on the right.
+- 1 question only you can answer — it’s on the right.
+- Cancelled
+- You withdrew this application.
+- You’ll be informed once the application is submitted.
+
+### components/dashboard/job-autopilot/apply/ApplyDemo.tsx
+- Job description
+- Job description
+- Demo — fixture data
+- Tailoring resume…
+- 1 <element:Fragment>of</element:Fragment> 31
+- View job posting
+- Optimizing your resume for {DEMO_JOB.company_name}
+- Demo — fixture data
+- Job posting
+- Job
+- Form
+- Optimizing your resume for {DEMO_JOB.company_name}
+- Demo — fixture data
+- Tailoring resume…
+- 1 <element:Fragment>of</element:Fragment> 31
+- View job posting
+- Optimizing your resume for {DEMO_JOB.company_name}
+- A few questions only you can answer
+- This employer wants a verification code
+- This application has not been submitted yet. Answer below and it carries on by itself.
+
+### components/dashboard/job-autopilot/apply/ApplySidebar.tsx
+- Attached to this application
+- Attached to this application
+- Attached to this application
+- Application details
+- View resume
+- Back to application
+- Skip & use original resume
+- You can review it the moment it’s done.
+- Skip & use original resume
+- You can review it the moment it’s done.
+- No cover letter
+- This form did not ask for one.
+- Application details
+- View resume
+- Back
+- View resume
+- Back to application
+- Skip & use original resume
+- You can review it the moment it’s done.
+- No cover letter
+- This form did not ask for one.
+- Application details
+- View resume
+- Back
+- Skip & use original resume
+- You can review it the moment it’s done.
+- No cover letter
+- This form did not ask for one.
+
+### components/dashboard/job-autopilot/apply/ApplyStatusCard.tsx
+- Submitted successfully
+- This application was sent to the employer.
+- Filled end to end in test mode
+- The final submit was withheld, so nothing was sent.
+- Needs you for a few answers
+- Answer the questions on the right and this application carries on by itself.
+- Waiting for a verification code
+- Enter the code this employer emailed you to carry on.
+- Ready to send
+- Every question is answered. Review it and send it.
+- This application didn’t go out
+- This application didn’t go out
+- Cancelled
+- You withdrew this application.
+- Submit
+- Submitting…
+
+### components/dashboard/job-autopilot/apply/ApplyStatusPill.tsx
+- Tailored
+- Original
+- Tailored
+- Original
+- Needs you
+- of
+- answered
+
+### components/dashboard/job-autopilot/apply/ApplyTopNav.tsx
+- Main
+- Main
+- Main
+
+### components/dashboard/job-autopilot/apply/AutoApplyBoard.tsx
+- Submission details
+- Unknown company
+- Untitled role
+- No applications yet.
+- Hit Apply on any job and it will run here — you will see it being matched, filled and sent without leaving the page.
+- Loading more…
+- No applications yet.
+- Hit Apply on any job and it will run here — you will see it being matched, filled and sent without leaving the page.
+- Loading more…
+- Company
+- Resume
+- Status
+- Applied
+- at
+- Unknown company
+- Untitled role
+- at
+- Unknown company
+- Untitled role
+- Unknown company
+- Untitled role
+- Unknown company
+- Untitled role
+- No applications yet.
+- Hit Apply on any job and it will run here — you will see it being matched, filled and sent without leaving the page.
+- Loading more…
+- No applications yet.
+- Hit Apply on any job and it will run here — you will see it being matched, filled and sent without leaving the page.
+- Loading more…
+- All
+- Submitted
+- In flight
+- Needs you
+- Failed
+- Skipped
+- Filter applications
+- Filter applications
+- Search company
+- Search company…
+- Clear search
+- Search company
+- Search company…
+- Clear search
+- No applications yet.
+- Hit Apply on any job and it will run here — you will see it being matched, filled and sent without leaving the page.
+- No applications match.
+- Nothing in this tab right now.
+- Nothing here matches “{search}”. Try another company or role.
+- Loading more…
+- Company
+- Resume
+- Status
+- Applied
+- at
+- Unknown company
+- Untitled role
+- Company
+- Resume
+- Status
+- Applied
+- All
+- Submitted
+- In flight
+- Needs you
+- Failed
+- Skipped
+- at
+- Unknown company
+- Untitled role
+- All
+- Submitted
+- In flight
+- Needs you
+- Failed
+- Skipped
+- Filter applications
+- Search company
+- Search company…
+- Clear search
+- No applications yet.
+- Hit Apply on any job and it will run here — you will see it being matched, filled and sent without leaving the page.
+- No applications match.
+- Nothing in this tab right now.
+- Nothing here matches “{search}”. Try another company or role.
+- Couldn’t load these applications.
+- Check your connection and try again.
+- Try again
+- Loading more…
+- Filter applications
+- Search company
+- Search company…
+- Clear search
+- Loading more…
+- Upgrade
+- No applications yet.
+- Hit Apply on any job and it will run here — you will see it being matched, filled and sent without leaving the page.
+- No applications match.
+- Nothing in this tab right now.
+- Nothing here matches “{search}”. Try another company or role.
+- Couldn’t load these applications.
+- Check your connection and try again.
+- Try again
+
+### components/dashboard/job-autopilot/apply/ConnectInboxForCode.tsx
+- Your Gmail is connected, but we couldn’t find this code in it. Paste it above and we will carry on.
+- Your Gmail ({address}) is connected, but we couldn’t find this code in it. Paste it above and we will carry on.
+- Or let us read it for you.
+- Connect Gmail
+- Opening Google…
+- We’ll read this code for you, and you won’t need to enter one again on later applications.
+- By connecting, you agree to let us read the verification emails your own applications trigger. We read nothing else, and you can disconnect at any time.
+
+### components/dashboard/job-autopilot/apply/EndedCard.tsx
+- Application form
+- This employer
+- This job requires
+- Based on your Auto-Apply profile.
+- Not a match for your profile
+- No longer accepting applications
+- Already applied on the job site
+- Already applied on {site}
+- Location
+- Only open to candidates in another location
+- Phone number
+- A phone number from another country
+- Work authorization
+- Authorization your profile doesn’t show
+- Visa sponsorship
+- Doesn’t sponsor visas
+- Experience
+- More experience than your profile shows
+- Education
+- A degree your profile doesn’t show
+- Screening questions
+- Minimum answers on the application
+- Requirements
+- Something this job asks for that your profile doesn’t show
+
+### components/dashboard/job-autopilot/apply/FailureStage.tsx
+- Nothing was sent to this employer.
+- Try again
+- Starting…
+- I’ve applied
+- Saving…
+- Marked as applied
+- View job posting
+- Complete your profile
+- Add a résumé
+- See plans
+- Application form
+- This employer
+- Try again
+- Starting…
+- Complete your profile
+- Add a resume
+- See plans
+- Application form
+- This employer
+- See plans
+- Try again
+- Starting…
+- Complete your profile
+- Add a resume
+- See plans
+- Application form
+- This employer
+- Nothing was sent to this employer.
+- Try again
+- Starting…
+- I’ve applied
+- Saving…
+- Marked as applied
+- View job posting
+- Complete your profile
+- Add a résumé
+- See plans
+- Application form
+- This employer
+
+### components/dashboard/job-autopilot/apply/FileAnswer.tsx
+- Upload a file
+- Choose a different file
+- Uploading…
+- We will attach this, and use it on your next application too.
+- Upload a file
+- Choose a different file
+- Uploading…
+- We will attach this, and use it on your next application too.
+- Upload a file
+- Uploading…
+- PDF or Word document
+- File attached
+- Uploaded
+- Replace
+- We will attach this, and use it on your next application too.
+- Upload a file
+- Choose a different file
+- Uploading…
+- We will attach this, and use it on your next application too.
+
+### components/dashboard/job-autopilot/apply/JobPanel.tsx
+- The employer did not publish a description here. Open the posting for details.
+- Job description
+- The employer did not publish a description here. Open the posting for details.
+- Job description
+
+### components/dashboard/job-autopilot/apply/OriginalResume.tsx
+- Resume this application will use: {name}
+- Resume used for this application: {name}
+- Your resume will be built from your profile.
+- It is made when this application starts, and shown here once it is.
+- This file type can’t be previewed here.
+- Download the file
+- Your resume on file
+- Resume this application will use: {doc.document_name}
+- Resume used for this application
+- Resume used for this application: {doc.document_name}
+- Download
+- Opening your resume…
+- We couldn’t open your resume right now.
+- The application is unaffected. Try again in a moment.
+- No resume is on your profile yet.
+- Upload one from your profile so applications have a file to send.
+- This application went out without a resume.
+- The run found no file to attach when it ran.
+- This file type can’t be previewed here.
+- Download the file
+- Your resume on file
+- Resume this application will use: {doc.document_name}
+- Resume used for this application
+- Resume used for this application: {doc.document_name}
+- Download
+- Opening your resume…
+- We couldn’t open your resume right now.
+- The application is unaffected. Try again in a moment.
+- No resume is on your profile yet.
+- Upload one from your profile so applications have a file to send.
+- This application went out without a resume.
+- The run found no file to attach when it ran.
+- Download
+- Preparing…
+- Resume this application will use: {name}
+- Resume used for this application: {name}
+- Your resume will be built from your profile.
+- It is made when this application starts, and shown here once it is.
+- This file type can’t be previewed here.
+- Download the file
+- Your resume on file
+- Resume this application will use: {doc.document_name}
+- Resume used for this application
+- Resume used for this application: {doc.document_name}
+- Download
+- Opening your resume…
+- We couldn’t open your resume right now.
+- The application is unaffected. Try again in a moment.
+- No resume is on your profile yet.
+- Upload one from your profile so applications have a file to send.
+- This application went out without a resume.
+- The run found no file to attach when it ran.
+
+### components/dashboard/job-autopilot/apply/PdfSheets.tsx
+- Rendering your resume…
+- We couldn’t display this file.
+- Rendering your resume…
+- We couldn’t display this file.
+- Use Download to open it instead.
+- Rendering your resume…
+- We couldn’t display this file.
+- Use Download to open it instead.
+
+### components/dashboard/job-autopilot/apply/ProgressStage.tsx
+- You can close this page — it will keep going, and you’ll find it on Auto‑Apply.
+- Watch it live
+- You can close this page. We’ll keep applying for you in the background.
+- …
+- Watch it live
+- You can close this page. We’ll keep applying for you in the background.
+- …
+
+### components/dashboard/job-autopilot/apply/ResumeDownloadButton.tsx
+- Download
+- Couldn’t download, try again
+- Downloaded
+- Preparing…
+
+### components/dashboard/job-autopilot/apply/SubmissionDetailsSheet.tsx
+- *
+- Left blank
+- Worth checking before this goes out.
+- Submission details
+- Unknown company
+- Previous application
+- of
+- Next application
+- View job posting
+- We couldn’t load this.
+- Close this panel and open it again.
+- Submission details
+- Submission details
+- Unknown company
+- Previous application
+- of
+- Next application
+- View job posting
+- We couldn’t load this.
+- Close this panel and open it again.
+- Submission details
+- *
+- Left blank
+- Worth checking before this goes out.
+- Submission details
+- Unknown company
+- Previous application
+- of
+- Next application
+- View job posting
+- We couldn’t load this.
+- Close this panel and open it again.
+- Ready to send.
+- Every question is answered. Review the form below, then send it.
+- Send application
+- Sending…
+- Application form
+- fields
+- Nothing decided yet.
+- The form has not been read for this application.
+- Confirmed by the board
+- fields
+- Read back from the employer’s form after it was submitted.
+- Started
+- Finished
+- From memory
+- Needed you
+- Applied using
+- Waiting on you
+- field(s)
+- These are the only questions we could not answer for you. Answer them and this application carries on by itself.
+- Submission details
+- Submission details
+- Unknown company
+- Previous application
+- of
+- Next application
+- View job posting
+- We couldn’t load this.
+- Close this panel and open it again.
+- Waiting on you
+- field(s)
+- These are the only questions we could not answer for you. Answer them and this application carries on by itself.
+- Enter the code this employer emailed you.
+- They sent a verification code to finish this application. Paste it here and we will carry on. Connect your inbox and we can do this without asking.
+- Verification code
+- 123456
+- Submit code
+- Sending…
+- Ready to submit.
+- Every question is answered. Review the form below and submit.
+- Submit
+- Submitting…
+- Application form
+- fields
+- Nothing decided yet.
+- The form has not been read for this application.
+- Confirmed by the board
+- fields
+- Read back from the employer’s form after it was submitted.
+- Started
+- Finished
+- From memory
+- Needed you
+- Applied using
+- Submission details
+
+### components/dashboard/job-autopilot/apply/SubmissionRecord.tsx
+- *
+- —
+- —
+- Waiting on you
+- Not attached
+- Attached
+- Worth checking before this goes out.
+- Left blank
+- Not attached
+- <expression/> attached
+- Worth checking before this goes out.
+- —
+- Waiting on you
+- Not attached
+- Attached
+- Worth checking before this goes out.
+- Waiting on you
+- field(s)
+- These are the only questions we could not answer for you. Answer them and this application carries on by itself.
+- Enter the code this employer emailed you.
+- They sent a verification code to finish this application. Paste it here and we will carry on. Connect your inbox and we can do this without asking.
+- Verification code
+- 123456
+- Submit code
+- Sending…
+- Application form
+- fields
+- Nothing decided yet.
+- The form has not been read for this application.
+- Started
+- Finished
+- From memory
+- Needed you
+- Applied using
+- Waiting on you
+- field(s)
+- These are the only questions we could not answer for you. Answer them and this application carries on by itself.
+- Enter the code this employer emailed you.
+- They sent a verification code to finish this application. Paste it here and we will carry on. Connect your inbox and we can do this without asking.
+- Verification code
+- 123456
+- Submit code
+- Sending…
+- Application form
+- fields
+- fields
+- Nothing decided yet.
+- The form has not been read for this application.
+- Confirmed by the board
+- fields
+- Read back from the employer’s form after it was submitted.
+- Started
+- Finished
+- From memory
+- Needed you
+- Applied using
+- Waiting on you
+- field(s)
+- These are the only questions we could not answer for you. Answer them and this application carries on by itself.
+- Enter the code this employer emailed you.
+- They sent a verification code to finish this application. Paste it here and we will carry on. Connect your inbox and we can do this without asking.
+- Verification code
+- 123456
+- Submit code
+- Sending…
+- Application form
+- fields
+- fields
+- Nothing decided yet.
+- The form has not been read for this application.
+- Confirmed by the board
+- fields
+- Read back from the employer’s form after it was submitted.
+- Started
+- Finished
+- From memory
+- Needed you
+- Applied using
+- Waiting on you
+- field(s)
+- These are the only questions we could not answer for you. Answer them and this application carries on by itself.
+- Waiting on you
+- Only you can answer these — nothing we hold covers them. Answer them and this application carries on by itself.
+- Enter the code this employer emailed you.
+- They sent a verification code to finish this application. Paste it here and we will carry on. Connect your inbox and we can do this without asking.
+- Enter the code this employer emailed you
+- They sent a verification code to finish this application. Paste it here and we will carry on. Connect your inbox and we can do this without asking.
+- Verification code
+- 123456
+- Submit code
+- Submit code
+- Sending…
+- Sending…
+- Application form
+- fields
+- Nothing decided yet.
+- The form has not been read for this application.
+- Started
+- Finished
+- From memory
+- Needed you
+- Applied using
+- Waiting on you
+- Only you can answer these — nothing we hold covers them. Answer them and this application carries on by itself.
+- Enter the code this employer emailed you
+- They sent a verification code to finish this application. Paste it here and we will carry on.
+- Verification code
+- 123456
+- Submit code
+- Sending…
+- Application form
+- fields
+- Nothing decided yet.
+- The form has not been read for this application.
+- Started
+- Finished
+- From memory
+- Needed you
+- Applied using
+
+### components/dashboard/job-autopilot/apply/TailorStage.tsx
+- Optimizing your resume
+- This takes about a minute. Your application starts the moment it is done.
+- This takes about a minute. You can leave this page — your resume keeps tailoring in the background.
+- Analyzing job requirements…
+- Analyzing the role at {company}…
+- …
+- Tailoring progress
+- Tailored for this role · saved in your resumes
+- Tailoring skipped · your profile’s resume goes out
+- Resume
+- Tailored
+- Tailoring
+- Original resume
+- Starting…
+- See every step ({steps.length})
+- Hide steps
+- Saved in your resumes
+- The resume on your profile
+- Optimizing your resume
+- This takes about a minute. Your application starts the moment it is done.
+- This takes about a minute. You can leave this page — your resume keeps tailoring in the background.
+- Analyzing job requirements…
+- Analyzing the role at {company}…
+- …
+- Tailoring progress
+- Tailored for this role · saved in your resumes
+- Tailoring skipped · your profile’s resume goes out
+- What we did
+- What goes out
+- Resume
+- Tailored
+- Tailoring
+- Original resume
+- Starting…
+- See every step ({steps.length})
+- Hide steps
+- Saved in your resumes
+- The resume on your profile
+- Optimizing your resume
+- This takes about a minute. Your application starts the moment it is done.
+- This takes about a minute. You can leave this page — your resume keeps tailoring in the background.
+- Analyzing job requirements…
+- Analyzing the role at {company}…
+- …
+- Tailoring progress
+- Starting…
+- Starting…
+- Your resume was already tailored for this role.
+- Tailoring was skipped, so this application goes out with the resume on your profile.
+- Tailoring progress
+- This takes about a minute. Your application starts the moment it is done.
+- Optimizing your resume
+- See every step ({steps.length})
+- Hide steps
+- Starting…
+- Your resume was already tailored for this role.
+- Tailoring was skipped, so this application goes out with the resume on your profile.
+- Analyzing job requirements…
+- Analyzing the role at {company}…
+- …
+- Tailoring progress
+- This takes about a minute. Your application starts the moment it is done.
+- This takes about a minute. You can leave this page — your resume keeps tailoring in the background.
+- Optimizing your resume
+- See every step ({steps.length})
+- Hide steps
+- Starting…
+- Your resume was already tailored for this role.
+- Tailoring was skipped, so this application goes out with the resume on your profile.
+- Analyzing job requirements…
+- Analyzing the role at {company}…
+- …
+
+### components/dashboard/job-autopilot/apply/TailoredResume.tsx
+- Apply with this resume
+- Starting…
+- Starting…
+- Saving your resume…
+- Your resume is ready and saved in your resumes
+- Your resume for {company} is ready and saved in your resumes
+- Rendering your resume…
+- Your tailored resume
+- Apply with this resume
+- Starting…
+- Saving your resume…
+- Your resume is ready and saved in your resumes
+- Your resume for {company} is ready and saved in your resumes
+- Your resume is ready and saved in your resumes
+- Your resume for {company} is ready and saved in your resumes
+- Rendering your resume…
+- Your tailored resume
+- We couldn’t show this resume right now.
+- Starting your application…
+- The application is unaffected. Try again in a moment.
+- Rendering your resume…
+- Starting your application…
+- Your resume is ready and saved in your resumes
+- Your resume for {company} is ready and saved in your resumes
+- We couldn’t show this resume right now.
+- The application is unaffected. Try again in a moment.
+- Rendering your resume…
+- Your tailored resume
+
+### components/dashboard/job-autopilot/chat/JobMatchesToolUI.tsx
+- Hybrid
+- Jobs matching your preferences
+- Jobs matching this resume
+- Last {recency} days
+- Best match first
+- See all on Jobs
+- Finding jobs that match…
+- Tell us the roles you want
+- Jobs are matched to your target roles, and none are set yet.
+- Set job preferences
+
+### components/dashboard/job-autopilot/control/ActivityFeed.tsx
+- new matches
+- Including
+- New match
+- · {company}
+- Cleared your bar
+- near misses
+- Scored close to your bar, but below it.
+- A posting
+- · {company}
+- <element:Fragment>Scored</element:Fragment> <element:BandLabel></element:BandLabel> · <element:span>{score}</element:span> <element:Fragment>— below your bar.</element:Fragment>
+- Scored below your bar.
+- <element:Fragment>Scored</element:Fragment> <element:BandLabel></element:BandLabel> · <element:span>{score}</element:span> <element:Fragment>— below your bar.</element:Fragment>
+- <element:Fragment>Lane</element:Fragment> “<expression/>” <element:Fragment>created</element:Fragment>
+- <element:Fragment>Lane</element:Fragment> “<expression/>” <element:Fragment>resumed</element:Fragment>
+- <element:Fragment>Lane</element:Fragment> “<expression/>” <element:Fragment>paused</element:Fragment>
+- <element:Fragment>Lane</element:Fragment> “<expression/>” <element:Fragment>deleted</element:Fragment>
+- You paused autopilot — matching stopped.
+- You resumed autopilot — matching is back on.
+- <element:Fragment>Resume tailored for</element:Fragment> “<expression/>”
+- <element:Fragment>You opened the application for</element:Fragment> “<expression/>”
+- <element:Fragment>Lane</element:Fragment> “<expression/>” <element:Fragment>created</element:Fragment>
+- <element:Fragment>Lane</element:Fragment> “<expression/>” <element:Fragment>updated</element:Fragment>
+- Activity
+- Live
+- Nothing here yet.
+- Every match and every change you make will be listed here, with its reason.
+- Loading more…
+- See all activity
+- Job details
+- Job details
+- Activity
+- Live
+- Filter activity
+- All
+- Matched
+- Skipped
+- Nothing here yet.
+- Every match and every change you make will be listed here, with its reason.
+- Open
+- View posting
+- Show older activity
+- Loading…
+- See all activity
+
+### components/dashboard/job-autopilot/control/AutopilotStrip.tsx
+- Job Autopilot
+- We watch company career pages around the clock and score every new posting against your profile. The best matches land here.
+- Paused — we are not scoring new postings until you resume.
+- Matched today
+- Pause
+- Resume
+- All matches
+- Add a lane
+- All matches
+- This lane
+- & better
+- filters
+- paused
+- Edit lane
+- Job Autopilot
+- We watch company career pages around the clock and score every new posting against your profile. The best matches land here.
+- Paused — we are not scoring new postings until you resume.
+- Matched today
+- Pause
+- Resume
+- All matches
+- Add a lane
+
+### components/dashboard/job-autopilot/control/LaneRail.tsx
+- No recent matches at this bar
+- ≈ {range} <element:Fragment>matches/day at this bar</element:Fragment>
+- Lanes
+- of
+- active
+- A lane is one kind of role you want. Lanes change
+- what gets matched
+- , not how much.
+- & better
+- filters
+- See the jobs
+- Add a lane for another kind of role
+
+### components/dashboard/job-autopilot/control/StatusHeader.tsx
+- Autopilot is running
+- Autopilot is on — 0 today
+- Paused by you
+- Nothing is running yet
+- Live
+- Off
+- Paused
+- Matching runs continuously
+-  · <element:Fragment>last matched</element:Fragment> {lastMatched}
+- lanes active
+- No new posting cleared your
+- bar in the last 24 hours. That is normal on a high bar.
+- New jobs aren’t being matched while paused. Resume to keep your matches fresh.
+- Set one lane and we’ll show you the exact jobs it matches — before you spend a minute searching.
+- Today
+- matches
+- Pause autopilot
+- Resume matching
+- Set up my first lane
+
+### components/dashboard/job-autopilot/lanes/LaneEditor.tsx
+- Only your very best matches. Fewest, highest quality.
+- Strong fits as well as perfect ones.
+- Broader. You will see more roles you would not have searched for.
+- Everything plausibly relevant. Expect to pass on a lot.
+- Only your very best matches. Fewest, highest quality.
+- Strong fits as well as perfect ones.
+- Broader. You will see more roles you would not have searched for.
+- Everything plausibly relevant. Expect to pass on a lot.
+- Only your very best matches. Fewest, highest quality.
+- Strong fits as well as perfect ones.
+- Broader. You will see more roles you would not have searched for.
+- Everything plausibly relevant. Expect to pass on a lot.
+- This lane could not be loaded.
+- It may have been deleted. Head back to the control room and pick another.
+- Sponsors visa
+- Not
+- Skip
+- Filters
+- Location
+- Add location
+- Add a country…
+- Salary floor
+- Salary floor in dollars
+- e.g. 180000
+- Workplace
+- Seniority
+- Employment type
+- Exclude companies
+- Exclude a company
+- Company name, press Enter
+- Exclude keywords
+- Exclude a keyword
+- Keyword, press Enter
+- Lane enabled
+- Matching runs for this lane and its matches appear in your feed and activity.
+- No current matches clear this bar. Turn it on anyway?
+- Enable anyway
+- Keep editing
+- Save lane
+- Turn this lane on
+- Delete this lane
+- You can pause it any time. Matching starts within minutes.
+- Lane name
+- Lane name
+- e.g. Senior Frontend — Remote US
+- Minimum match quality
+- A higher bar means fewer, sharper matches. The preview on the right updates as you change this.
+- Minimum match quality
+- ≈ <function:formatPerDay/>
+- a day at this bar.
+- Live preview
+- Recent matches this lane would include.
+- would match
+- below your bar
+- ≈<function:formatPerDay/>
+- per day
+- Below your bar — won’t be included
+- Nothing scored matches these filters yet.
+- Loosen a filter or lower the bar to see more.
+- This lane could not be loaded.
+- It may have been deleted. Head back to the control room and pick another.
+- Sponsors visa
+- Not
+- Skip
+- This lane could not be loaded.
+- It may have been deleted. Head back to the control room and pick another.
+- Filters
+- Location
+- Add location
+- Add a country…
+- Salary floor
+- Salary floor in dollars
+- e.g. 180000
+- Workplace
+- Seniority
+- Employment type
+- Exclude companies
+- Exclude a company
+- Company name, press Enter
+- Exclude keywords
+- Exclude a keyword
+- Keyword, press Enter
+- Lane enabled
+- Matching runs for this lane and its matches appear in your feed and activity.
+- No current matches clear this bar. Turn it on anyway?
+- Enable anyway
+- Keep editing
+- Save lane
+- Turn this lane on
+- Delete this lane
+- You can pause it any time. Matching starts within minutes.
+- Lane name
+- Lane name
+- e.g. Senior Frontend — Remote US
+- Minimum match quality
+- A higher bar means fewer, sharper matches. The preview on the right updates as you change this.
+- Minimum match quality
+- ≈ <function:formatPerDay/>
+- a day at this bar.
+- Live preview
+- Recent matches this lane would include.
+- would match
+- below your bar
+- ≈<function:formatPerDay/>
+- per day
+- Below your bar — won’t be included
+- Nothing scored matches these filters yet.
+- Loosen a filter or lower the bar to see more.
+- Sponsors visa
+- Not
+- Skip
+- Filters
+- Employment type
+- Exclude companies
+- Exclude a company
+- Company name, press Enter
+- Exclude keywords
+- Exclude a keyword
+- Keyword, press Enter
+- Role types
+- Search role types
+- Search roles…
+- Role list unavailable right now — the other filters still work.
+- Leave empty to accept any role that clears the bar. A job we could not classify is excluded once you pick one.
+- Location
+- Add location
+- Add a country…
+- Salary floor
+- Salary floor in dollars
+- e.g. 180000
+- Workplace
+- Seniority
+- Lane enabled
+- Matching runs for this lane and its matches appear in your feed and activity.
+- No current matches clear this bar. Turn it on anyway?
+- Enable anyway
+- Keep editing
+- Save lane
+- Turn this lane on
+- Delete this lane
+- You can pause it any time. Matching starts within minutes.
+- Cancel
+- Delete this lane
+- You can pause it any time. Matching starts within minutes.
+- Lane name
+- Lane name
+- e.g. Senior Frontend — Remote US
+- Minimum match quality
+- A higher bar means fewer, sharper matches. The preview on the right updates as you change this.
+- Minimum match quality
+- ≈ <function:formatPerDay/>
+- a day at this bar.
+- Live preview
+- Recent matches this lane would include.
+- would match
+- below your bar
+- ≈<function:formatPerDay/>
+- per day
+- Below your bar — won’t be included
+- Nothing scored matches these filters yet.
+- Loosen a filter or lower the bar to see more.
+- This lane could not be loaded.
+- It may have been deleted. Head back to the control room and pick another.
+- Sponsors visa
+- Not
+- Skip
+- Filters
+- Employment type
+- Exclude companies
+- Exclude a company
+- Company name, press Enter
+- Exclude keywords
+- Exclude a keyword
+- Keyword, press Enter
+- Role types
+- Search role types
+- Search roles…
+- Role list unavailable right now — the other filters still work.
+- Leave empty to accept any role that clears the bar. A job we could not classify is excluded once you pick one.
+- Location
+- Add location
+- Add a country…
+- Salary floor
+- Salary floor in dollars
+- e.g. 180000
+- Workplace
+- Seniority
+- Lane enabled
+- Matching runs for this lane and its matches appear in your feed and activity.
+- No current matches clear this bar. Turn it on anyway?
+- Enable anyway
+- Keep editing
+- Save lane
+- Turn this lane on
+- Cancel
+- Delete this lane
+- You can pause it any time. Matching starts within minutes.
+- Lane name
+- Lane name
+- e.g. Senior Frontend — Remote US
+- Minimum match quality
+- A higher bar means fewer, sharper matches. The preview on the right updates as you change this.
+- Minimum match quality
+- ≈ <function:formatPerDay/>
+- a day at this bar.
+- Live preview
+- Recent matches this lane would include.
+- would match
+- below your bar
+- ≈<function:formatPerDay/>
+- per day
+- Below your bar — won’t be included
+- Nothing scored matches these filters yet.
+- Loosen a filter or lower the bar to see more.
+
+### components/dashboard/job-autopilot/preferences-v2/AutopilotOnboardingV2.tsx
+- From your profile
+- From your profile
+- From your profile
+- From your profile
+- From your profile
+- Common values
+- {days}d
+- or
+- Maximum job age in days
+- days
+- Maximum job age
+- {days}d
+- Roles & level
+- Work style & location
+- Skills
+- Maximum job age
+- {days}d
+- Maximum job age
+- {days}d
+- Roles & level
+- Work style & location
+- Skills
+- Maximum job age
+- {days}d
+- Roles & level
+- Work style & location
+- Skills
+- Connect your inbox
+- Maximum job age
+- {days}d
+- Roles & level
+- Which roles are you looking for?
+- Jobs in these roles score highest. Related roles still appear, ranked lower.
+- Experience levels
+- What level are you at?
+- Roles one level either side still match — one company's "senior" is another's "mid".
+- Work style & location
+- How do you want to work?
+- Turning one off removes those jobs from matching entirely.
+- Remote
+- Fully remote roles are considered.
+- Hybrid
+- Part-office roles are considered.
+- On-site
+- On-site roles are considered.
+- Where can you work?
+- Only places with live jobs are offered. Remote roles qualify wherever they are based; jobs stating no location still appear, ranked lower.
+- Freshness
+- A careers page lists a company's whole open inventory, much of it months old. This keeps matching to what is actually new.
+- Skills
+- What are you good at?
+- Skills carry the most weight of anything here. Press Enter to add one.
+- Type a skill and press Enter — python, sql, figma…
+- Also use skills from my resume
+- Off: jobs are matched on the skills listed above alone, and your resume is ignored when scoring.
+- Close
+- Job preferences
+- What your matches are built from.
+- Preference sections
+- Pre-filled from your profile. Anything you change here is yours — profile updates never overwrite it.
+- Back
+- <expression/> of {STEPS.length}
+- Save & close
+- Saving…
+- Continue
+- Save preferences
+- Saving…
+- Roles & level
+- Work style & location
+- Skills
+- Auto-apply settings
+- Roles & level
+- Which roles are you looking for?
+- Jobs in these roles score highest. Related roles still appear, ranked lower.
+- Experience levels
+- What level are you at?
+- Only jobs at these levels are shown. Jobs that state no level still appear unless you turn that off on the board.
+- Work style & location
+- How do you want to work?
+- Turning one off removes those jobs from matching entirely.
+- Remote
+- Fully remote roles are considered.
+- Hybrid
+- Part-office roles are considered.
+- On-site
+- On-site roles are considered.
+- Where can you work?
+- Only places with live jobs are offered. Remote roles qualify wherever they are based; jobs stating no location still appear, ranked lower.
+- Freshness
+- A careers page lists a company's whole open inventory, much of it months old. This keeps matching to what is actually new.
+- Skills
+- What are you good at?
+- Skills carry the most weight of anything here. Press Enter to add one.
+- Email me my top matches every morning
+- Your 10 best matches, once a day, in your local morning. Unsubscribe from any email or here.
+- Email me my top matches every morning
+- Your 10 best matches, once a day, in your local morning. Unsubscribe from any email or here.
+- Type a skill and press Enter — python, sql, figma…
+- Also use skills from my resume
+- Off: jobs are matched on the skills listed above alone, and your resume is ignored when scoring.
+- Close
+- Back
+- <expression/> of {STEPS.length}
+- Save & close
+- Saving…
+- Continue
+- Save preferences
+- Saving…
+- Close
+- Job preferences
+- What your matches are built from.
+- Preference sections
+- Pre-filled from your profile. Anything you change here is yours — profile updates never overwrite it.
+- Job preferences
+- What your matches are built from.
+- Preference sections
+- Pre-filled from your profile. Anything you change here is yours — profile updates never overwrite it.
+- Back
+- <expression/> of {STEPS.length}
+- Save & close
+- Saving…
+- Continue
+- Save preferences
+- Saving…
+- Roles & level
+- Work style & location
+- Skills
+- Auto-apply settings
+- Roles & level
+- Which roles are you looking for?
+- Jobs in these roles score highest. Related roles still appear, ranked lower.
+- Experience levels
+- What level are you at?
+- Only jobs at these levels are shown. Jobs that state no level still appear unless you turn that off on the board.
+- Work style & location
+- How do you want to work?
+- Turning one off removes those jobs from matching entirely.
+- Remote
+- Fully remote roles are considered.
+- Hybrid
+- Part-office roles are considered.
+- On-site
+- On-site roles are considered.
+- Where can you work?
+- Only places with live jobs are offered. Remote roles qualify wherever they are based; jobs stating no location still appear, ranked lower.
+- Freshness
+- A careers page lists a company's whole open inventory, much of it months old. This keeps matching to what is actually new.
+- Skills
+- What are you good at?
+- Skills carry the most weight of anything here. Press Enter to add one.
+- Type a skill and press Enter — python, sql, figma…
+- Also use skills from my resume
+- Off: jobs are matched on the skills listed above alone, and your resume is ignored when scoring.
+- Roles & level
+- Which roles are you looking for?
+- Jobs in these roles score highest. Related roles still appear, ranked lower.
+- Experience levels
+- What level are you at?
+- Only jobs at these levels are shown. Jobs that state no level still appear unless you turn that off on the board.
+- Work style & location
+- How do you want to work?
+- Turning one off removes those jobs from matching entirely.
+- Remote
+- Fully remote roles are considered.
+- Hybrid
+- Part-office roles are considered.
+- On-site
+- On-site roles are considered.
+- Where can you work?
+- Only places with live jobs are offered. Remote roles qualify wherever they are based; jobs stating no location still appear, ranked lower.
+- Freshness
+- A careers page lists a company's whole open inventory, much of it months old. This keeps matching to what is actually new.
+- Skills
+- What are you good at?
+- Skills carry the most weight of anything here. Press Enter to add one.
+- Type a skill and press Enter — python, sql, figma…
+- Also use skills from my resume
+- Off: jobs are matched on the skills listed above alone, and your resume is ignored when scoring.
+- Close
+- Job preferences
+- What your matches are built from.
+- Preference sections
+- Pre-filled from your profile. Anything you change here is yours — profile updates never overwrite it.
+- Back
+- <expression/> of {STEPS.length}
+- Save & close
+- Saving…
+- Continue
+- Save preferences
+- Saving…
+- Close
+- Job preferences
+- What your matches are built from.
+- Preference sections
+- Pre-filled from your profile. Anything you change here is yours — profile updates never overwrite it.
+- Back
+- <expression/> of {STEPS.length}
+- Save & close
+- Saving…
+- Continue
+- Save preferences
+- Saving…
+- Roles & level
+- Which roles are you looking for?
+- Jobs in these roles score highest. Related roles still appear, ranked lower.
+- Experience levels
+- What level are you at?
+- Only jobs at these levels are shown. Jobs that state no level still appear unless you turn that off on the board.
+- Work style & location
+- How do you want to work?
+- Turning one off removes those jobs from matching entirely.
+- Remote
+- Fully remote roles are considered.
+- Hybrid
+- Part-office roles are considered.
+- On-site
+- On-site roles are considered.
+- Where can you work?
+- Only places with live jobs are offered. Remote roles qualify wherever they are based; jobs stating no location still appear, ranked lower.
+- Freshness
+- A careers page lists a company's whole open inventory, much of it months old. This keeps matching to what is actually new.
+- Skills
+- What are you good at?
+- Skills carry the most weight of anything here. Press Enter to add one.
+- Email me my top matches every morning
+- Your 10 best matches, once a day, in your local morning. Unsubscribe from any email or here.
+- Type a skill and press Enter — python, sql, figma…
+- Also use skills from my resume
+- Off: jobs are matched on the skills listed above alone, and your resume is ignored when scoring.
+- Back
+- <expression/> of {STEPS.length}
+- Save & close
+- Saving…
+- Continue
+- Save preferences
+- Saving…
+- Close
+- Job preferences
+- What your matches are built from.
+- Preference sections
+- Pre-filled from your profile. Anything you change here is yours — profile updates never overwrite it.
+- Roles & level
+- Which roles are you looking for?
+- Jobs in these roles score highest. Related roles still appear, ranked lower.
+- Experience levels
+- What level are you at?
+- Only jobs at these levels are shown. Jobs that state no level still appear unless you turn that off on the board.
+- Work style & location
+- How do you want to work?
+- Turning one off removes those jobs from matching entirely.
+- Remote
+- Fully remote roles are considered.
+- Hybrid
+- Part-office roles are considered.
+- On-site
+- On-site roles are considered.
+- Where can you work?
+- Only places with live jobs are offered. Remote roles qualify wherever they are based; jobs stating no location still appear, ranked lower.
+- Freshness
+- A careers page lists a company's whole open inventory, much of it months old. This keeps matching to what is actually new.
+- Skills
+- What are you good at?
+- Skills carry the most weight of anything here. Press Enter to add one.
+- Email me my top matches every morning
+- Your 10 best matches, once a day, in your local morning. Unsubscribe from any email or here.
+- Type a skill and press Enter — python, sql, figma…
+- Also use skills from my resume
+- Off: jobs are matched on the skills listed above alone, and your resume is ignored when scoring.
+- Back
+- <expression/> of {STEPS.length}
+- Save & close
+- Saving…
+- Continue
+- Save preferences
+- Saving…
+- Close
+- Job preferences
+- What your matches are built from.
+- Preference sections
+- Pre-filled from your profile. Anything you change here is yours — profile updates never overwrite it.
+
+### components/dashboard/job-autopilot/preferences-v2/LocationPickerV2.tsx
+- Countries
+- Popular cities
+- Cities & regions
+- Countries
+- Search locations
+- Clear search
+- No matching places with live jobs.
+- Searching…
+- Countries
+- Popular cities
+- Cities & regions
+- Countries
+- Search locations
+- Clear search
+- No matching places with live jobs.
+- Searching…
+
+### components/dashboard/job-autopilot/preferences-v2/RoleGroupPickerV2.tsx
+- Search roles
+- Search roles — design, data, sales…
+- Clear search
+- Pick at least one role — jobs are matched against it
+- {selectedCount} selected
+- {visible.length} matching
+- Keep at least one role — your matches are built around it
+- No roles match — try a shorter word.
+- Role groups are still being prepared — try again soon.
+- Search roles
+- Search roles — design, data, sales…
+- Clear search
+- Pick at least one role — jobs are matched against it
+- {selectedCount} selected
+- {visible.length} matching
+- Clear all
+- No roles match — try a shorter word.
+- Role groups are still being prepared — try again soon.
+
+### components/dashboard/job-autopilot/preferences-v2/RolePickerV2.tsx
+- Roles are unavailable right now — try again soon.
+- Search roles
+- Search roles — ui ux, nurse, python, driver…
+- Clear search
+- Pick at least one role — jobs are matched against it
+- {selectedCount} selected
+- {matchCount} matching
+- Keep at least one role — your matches are built around it
+- Select all
+- Clear
+- No roles match — try a shorter word.
+
+### components/dashboard/job-autopilot/search/AddLinkCard.tsx
+- Missing a job?
+- Send us the posting URL — Workday, Greenhouse, Lever or Ashby — and we’ll index and score it like the rest.
+- Submit a job link
+- Add your own link
+- Paste any Workday, Greenhouse, Lever or Ashby URL — we’ll index and score it like the rest.
+- https://boards.greenhouse.io/…
+- Add
+- Adding…
+
+### components/dashboard/job-autopilot/search/BridgeBanner.tsx
+- recent matches clear your
+- “{lane.name}”
+- bar.
+- See which
+
+### components/dashboard/job-autopilot/search/FilterBar.tsx
+- Clear
+- Best match
+- Jobs that fit your filters exactly come first
+- Best score
+- Highest match score first
+- Newest
+- Most recently posted first
+- Best match
+- Jobs that fit your filters exactly come first
+- Best score
+- Highest match score first
+- Newest
+- Most recently posted first
+- No options for this search.
+- No options for this search.
+- Clear
+- Clear
+- Job type
+- Experience level
+- Any salary
+- $$<function:Math.round/>k+
+- Only jobs with pay information
+- Jobs that publish no salary are still shown.
+- Salary
+- $$<function:Math.round/>k+
+- All filters
+- Clear all
+- Date posted
+- Date posted
+- Workplace
+- Clear
+- Saved to your job preferences
+- Edit
+- Include jobs that don’t say
+- Workplace
+- Include jobs that don’t say
+- Job type
+- Include jobs with no level stated
+- Experience level
+- All filters
+- Clear all
+- Sort
+- Best match
+- Job preferences
+- Include jobs with no posting date
+- Date posted
+- Date posted
+- Include jobs that don’t say
+- Workplace
+- Include jobs that don’t say
+- Job type
+- Include jobs with no level stated
+- Experience level
+- All filters
+- Clear all
+- Sort
+- Best match
+- Saved
+- Job preferences
+- Include jobs with no posting date
+- Date posted
+- Date posted
+- Saved to your job preferences
+- Edit
+- Include jobs that don’t say
+- Workplace
+- Include jobs that don’t say
+- Job type
+- Include jobs with no level stated
+- Experience level
+- All filters
+- Clear all
+- Sort
+- Best match
+- Job preferences
+- Include jobs with no posting date
+- Past <expression/> days
+- Include jobs that don’t say
+- Workplace
+- Include jobs that don’t say
+- Job type
+- Include jobs with no level stated
+- Experience level
+- Per hour
+- Per year
+- Any salary
+- $$<function:Math.round/>+ <element:span>/hr</element:span>
+- $$<function:Math.round/>k+ <element:span>/yr</element:span>
+- Include jobs that don’t state pay
+- Compared at <function:HOURS_PER_YEAR.toLocaleString/> hours a year. Jobs are shown at the rate the employer posted.
+- Salary
+- $$<function:Math.round/>k+
+- All filters
+- Clear all
+- Sort
+- Best match
+- Saved
+- Job preferences
+- Include jobs with no posting date
+- Date posted
+- Date posted
+- Include jobs that don’t say
+- Workplace
+- Include jobs that don’t say
+- Job type
+- Include jobs with no level stated
+- Experience level
+- All filters
+- Clear all
+- Sort
+- Best match
+- Job preferences
+- Include jobs with no posting date
+- Past <expression/> days
+- Any time
+- Past 24 hours
+- Past 3 days
+- Past week
+- Past 2 weeks
+- Past month
+- Past 24 hours
+- Past 3 days
+- Past week
+- Past 2 weeks
+- Past month
+- Past 3 months
+- Past 24 hours
+- Past 3 days
+- Past week
+- Past 2 weeks
+- Past month
+- Past 3 months
+
+### components/dashboard/job-autopilot/search/JobDetailPanel.tsx
+- The employer did not publish a description. Open the posting for details.
+- The employer did not publish a description. Open the posting for details.
+- The employer did not publish a description. Open the posting for details.
+- Resume tailored
+- ·
+- Open resume
+- ·
+- In your tracker
+- Salary
+- Education
+- Industry
+- Sponsorship
+- Not offered
+- Offered
+- Clearance
+- Required
+- Workplace
+- Level
+- Experience
+- Type
+- Skills
+- Nice to have
+- Job description
+- Indexed from the employer's own careers site
+- original posting
+- Tailor my resume
+- Tailor again
+- Apply on company site
+- Save
+- Saved
+- Not for me
+- This job could not be loaded — it may have just expired.
+- The employer did not publish a description. Open the posting for details.
+- Salary
+- Workplace
+- Level
+- Experience
+- Type
+- Education
+- Industry
+- Sponsorship
+- Not offered
+- Offered
+- Clearance
+- Required
+- Resume tailored
+- ·
+- Open resume
+- ·
+- In your tracker
+- Skills
+- Nice to have
+- Job description
+- Indexed from the employer's own careers site
+- original posting
+- Tailor my resume
+- Tailor again
+- Apply on company site
+- Save
+- Saved
+- Not for me
+- This job could not be loaded — it may have just expired.
+- The employer did not publish a description. Open the posting for details.
+- Salary
+- Workplace
+- Level
+- Experience
+- Type
+- Education
+- Industry
+- Sponsorship
+- Not offered
+- Offered
+- Clearance
+- Required
+- Resume tailored
+- ·
+- Open resume
+- ·
+- In your tracker
+- Skills
+- Nice to have
+- Based on your profile and preferences, this role isn’t a close match — but you can still apply if it interests you.
+- This posting hasn’t been scored against your profile yet — check back shortly.
+- Job description
+- Indexed from the employer's own careers site
+- original posting
+- Tailor my resume
+- Tailor again
+- Apply on company site
+- Save
+- Saved
+- Not for me
+- This job could not be loaded — it may have just expired.
+- Salary
+- Workplace
+- Level
+- Experience
+- Type
+- Education
+- Industry
+- Sponsorship
+- Not offered
+- Offered
+- Clearance
+- Required
+- Salary
+- Workplace
+- Level
+- Experience
+- Type
+- Education
+- Industry
+- Sponsorship
+- Not offered
+- Offered
+- Clearance
+- Required
+- Resume tailored
+- ·
+- Open resume
+- ·
+- In your tracker
+- Skills
+- Nice to have
+- We have not scored this posting yet — it arrived recently and is still being read. It will be scored against your profile shortly.
+- Job description
+- Indexed from the employer's own careers site
+- original posting
+- Tailor my resume
+- Tailor again
+- Apply on company site
+- Save
+- Saved
+- Not for me
+- Resume tailored
+- ·
+- Open resume
+- ·
+- In your tracker
+- Skills
+- Nice to have
+- We read this posting and it does not match your preferences, so it is not scored.
+- We have not scored this posting yet — it arrived recently and is still being read. It will be scored against your profile shortly.
+- Job description
+- Indexed from the employer's own careers site
+- original posting
+- Tailor my resume
+- Tailor again
+- Apply on company site
+- Save
+- Saved
+- Not for me
+- Salary
+- Workplace
+- Level
+- Experience
+- Type
+- Education
+- Industry
+- Sponsorship
+- Not offered
+- Offered
+- Clearance
+- Required
+- Resume tailored
+- ·
+- Open resume
+- ·
+- In your tracker
+- Skills
+- Nice to have
+- Based on your profile and preferences, this role isn’t a close match — but you can still apply if it interests you.
+- This posting hasn’t been scored against your profile yet — check back shortly.
+- Job description
+- Indexed from the employer's own careers site
+- original posting
+- Tailor my resume
+- Tailor again
+- Apply on company site
+- Save
+- Saved
+- Not for me
+- This job could not be loaded — it may have just expired.
+- Salary
+- Workplace
+- Level
+- Experience
+- Type
+- Education
+- Industry
+- Sponsorship
+- Not offered
+- Offered
+- Clearance
+- Required
+- Resume tailored
+- ·
+- Open resume
+- ·
+- In your tracker
+- Skills
+- Nice to have
+- We read this posting and it does not match your preferences, so it is not scored.
+- We have not scored this posting yet — it arrived recently and is still being read. It will be scored against your profile shortly.
+- Job description
+- Indexed from the employer's own careers site
+- original posting
+- Tailor my resume
+- Tailor again
+- Apply on company site
+- Save
+- Saved
+- Not for me
+- This job could not be loaded — it may have just expired.
+- The employer did not publish a description. Open the posting for details.
+- The employer did not publish a description. Open the posting for details.
+- The employer did not publish a description. Open the posting for details.
+- Salary
+- Clearance
+- Required
+- Workplace
+- Level
+- Experience
+- Type
+- Education
+- Industry
+- Sponsorship
+- Not offered
+- Offered
+- Work authorisation
+- Required
+- ·
+- Tailor my resume
+- Tailor again
+- Apply on company site
+- Save
+- Saved
+- Not for me
+- Resume tailored
+- Open resume
+- ·
+- In your tracker
+- Skills
+- Nice to have
+- +{foldedCount} more
+- Show fewer
+- Dashed = nice to have
+- match
+- Scored against your preferences
+- Job description
+- Indexed from the employer's own careers site
+- original posting
+- This job could not be loaded — it may have just expired.
+- Salary
+- Clearance
+- Required
+- Workplace
+- Level
+- Experience
+- Type
+- Education
+- Industry
+- Sponsorship
+- Not offered
+- Offered
+- Work authorisation
+- Required
+- Salary
+- Clearance
+- Required
+- Workplace
+- Level
+- Experience
+- Type
+- Education
+- Industry
+- Sponsorship
+- Not offered
+- Offered
+- Work authorisation
+- Required
+- ·
+- Tailor my resume
+- Tailor again
+- Apply on company site
+- Apply
+- Pending
+- Started
+- Submitted
+- Save
+- Saved
+- Not for me
+- Auto-Apply needs you to answer something first.
+- Auto-Apply is filling this application now.
+- Auto-Apply already submitted this application.
+- Save
+- Saved
+- Not for me
+- Resume tailored
+- Open resume
+- ·
+- In your tracker
+- Skills
+- Nice to have
+- +{foldedCount} more
+- Show fewer
+- Dashed = nice to have
+- match
+- Scored against your preferences
+- Job description
+- Indexed from the employer's own careers site
+- original posting
+- ·
+- Tailor my resume
+- Tailor again
+- Apply
+- Pending
+- Started
+- Submitted
+- Open the original posting on the company site
+- Open the original posting
+- Auto-Apply needs you to answer something first.
+- Auto-Apply is filling this application now.
+- Auto-Apply already submitted this application.
+- Save
+- Saved
+- Not for me
+- Resume tailored
+- Open resume
+- ·
+- In your tracker
+- Skills
+- Nice to have
+- +{foldedCount} more
+- Show fewer
+- Dashed = nice to have
+- match
+- Scored against your preferences
+- Job description
+- Indexed from the employer's own careers site
+- original posting
+- This job could not be loaded — it may have just expired.
+- This job could not be loaded — it may have just expired.
+- Salary
+- Clearance
+- Required
+- Workplace
+- Level
+- Experience
+- Type
+- Education
+- Industry
+- Sponsorship
+- Not offered
+- Offered
+- Work authorisation
+- Required
+- Salary
+- Clearance
+- Required
+- Workplace
+- Level
+- Experience
+- Type
+- Education
+- Industry
+- Sponsorship
+- Not offered
+- Offered
+- Work authorisation
+- Required
+- Salary
+- Clearance
+- Required
+- Workplace
+- Level
+- Experience
+- Type
+- Education
+- Industry
+- Sponsorship
+- Not offered
+- Offered
+- Work authorisation
+- Required
+- ·
+- Tailor my resume
+- Tailor again
+- Apply
+- Pending
+- …
+- Starting
+- Applied
+- Open the original posting on the company site
+- Open the original posting
+- Auto-Apply needs you to answer something first.
+- Auto-Apply is filling this application now.
+- Auto-Apply already submitted this application.
+- Save
+- Saved
+- Not for me
+- Resume tailored
+- Open resume
+- ·
+- In your tracker
+- Skills
+- Nice to have
+- +{foldedCount} more
+- Show fewer
+- Dashed = nice to have
+- match
+- Scored against your preferences
+- Job description
+- Indexed from the employer's own careers site
+- original posting
+- ·
+- Tailor my resume
+- Tailor again
+- Apply
+- Pending
+- …
+- Starting
+- Applied
+- View application
+- Open the original posting on the company site
+- Open the original posting
+- Apply on company site
+- Apply
+- Pending
+- …
+- Starting
+- Applied
+- View application
+- Open the original posting on the company site
+- Open the original posting
+- Auto-Apply needs you to answer something first.
+- Auto-Apply is filling this application now.
+- Auto-Apply already submitted this application.
+- Save
+- Saved
+- Not for me
+- Resume tailored
+- Open resume
+- ·
+- In your tracker
+- Skills
+- Nice to have
+- +{foldedCount} more
+- Show fewer
+- Dashed = nice to have
+- match
+- Scored against your preferences
+- Job description
+- Indexed from the employer's own careers site
+- original posting
+- ·
+- Tailor my resume
+- Tailor again
+- Apply
+- View application
+- Applying…
+- Open the original posting on the company site
+- Open the original posting
+- Apply on company site
+- Save
+- Saved
+- Not for me
+- Resume tailored
+- Open resume
+- ·
+- In your tracker
+- Skills
+- Nice to have
+- +{foldedCount} more
+- Show fewer
+- Dashed = nice to have
+- match
+- Scored against your preferences
+- Job description
+- Indexed from the employer's own careers site
+- original posting
+- This job could not be loaded — it may have just expired.
+
+### components/dashboard/job-autopilot/search/JobFilterChips.tsx
+- ×
+- Remove filter
+- Clear all
+
+### components/dashboard/job-autopilot/search/JobFiltersModal.tsx
+- Any education
+- High school
+- Associate’s
+- Bachelor’s
+- Master’s
+- Doctorate
+- Any education
+- High school
+- Associate’s
+- Bachelor’s
+- Master’s
+- Doctorate
+- Any education
+- High school
+- Associate’s
+- Bachelor’s
+- Master’s
+- Doctorate
+- Nothing to filter by here yet.
+- Nothing to filter by here yet.
+- Nothing matches “<function:term.trim/>”.
+- Nothing to filter by here yet.
+- Nothing to filter by here yet.
+- Nothing matches “<function:term.trim/>”.
+- Nothing matches “<function:term.trim/>”.
+- Clear all
+- Cancel
+- Show <function:resultCount.toLocaleString/> jobs
+- Show results
+- All filters
+- Date posted
+- Workplace
+- Education
+- Requirements
+- Exclude keywords
+- Job type
+- Experience level
+- Years of experience
+- Salary
+- Role
+- Location
+- Company
+- Industry
+- Highest degree you hold
+- Hides jobs that require a higher degree. Most postings accept equivalent experience, so this is a soft cut.
+- Hide jobs that don’t sponsor visas
+- Only jobs that explicitly rule out sponsorship are hidden.
+- Hide jobs requiring a security clearance
+- clearance, crypto, on-call
+- Hides jobs whose title or description mentions any of these. Separate with commas.
+- Maximum years of experience asked for
+- e.g. 5
+- Hides jobs asking for more experience than this. Jobs that don’t state a requirement are still shown.
+- Any salary
+- $$<function:Math.round/>k+
+- Only show jobs with pay information
+- With a minimum set, jobs that publish no salary are still shown unless you also tick the box above.
+- Companies
+- Hide companies
+- Acme, Globex
+- Separate with commas. Applies on top of your blocklist.
+- Nothing to filter by here yet.
+- Nothing matches “<function:term.trim/>”.
+- Clear all
+- Cancel
+- Show <function:resultCount.toLocaleString/> jobs
+- Show results
+- All filters
+- Date posted
+- Workplace
+- Education
+- Requirements
+- Exclude keywords
+- Job type
+- Experience level
+- Years of experience
+- Salary
+- Role
+- Location
+- Company
+- Industry
+- Include jobs with no posting date
+- Include jobs that don’t say
+- Highest degree you hold
+- Hides jobs that require a higher degree. Most postings accept equivalent experience, so this is a soft cut.
+- Include jobs with no education requirement
+- Hide jobs that don’t sponsor visas
+- Only jobs that explicitly rule out sponsorship are hidden.
+- Hide jobs requiring a security clearance
+- clearance, crypto, on-call
+- Hides jobs whose title or description mentions any of these. Separate with commas.
+- Include jobs that don’t say
+- Include jobs with no level stated
+- Maximum years of experience asked for
+- e.g. 5
+- Hides jobs asking for more experience than this.
+- Include jobs that don’t state a requirement
+- Any salary
+- $$<function:Math.round/>k+
+- Include jobs that don’t state pay
+- Pay is compared on a yearly basis, so an hourly or monthly rate is measured against the same minimum. Jobs are always shown at the rate the employer posted.
+- Include jobs with no role type
+- Include jobs with no country
+- Companies
+- Hide companies
+- Acme, Globex
+- Separate with commas. Applies on top of your blocklist.
+- Include jobs with no industry
+- Include jobs with no posting date
+- Include jobs that don’t say
+- Hide jobs that don’t sponsor visas
+- Only jobs that explicitly rule out sponsorship are hidden.
+- Hide jobs requiring a security clearance
+- clearance, crypto, on-call
+- Hides jobs whose title or description mentions any of these. Separate with commas.
+- Include jobs that don’t say
+- Include jobs with no level stated
+- Maximum years of experience asked for
+- e.g. 5
+- Hides jobs asking for more experience than this.
+- Include jobs that don’t state a requirement
+- Include jobs with no role type
+- Include jobs with no location stated
+- Companies
+- Hide companies
+- Acme, Globex
+- Separate with commas. This is your company blocklist — it hides these companies everywhere, including matching.
+- Include jobs with no industry
+- Highest degree you hold
+- Hides jobs that require a higher degree. Most postings accept equivalent experience, so this is a soft cut.
+- Include jobs with no education requirement
+- Clear all
+- Cancel
+- Show <function:resultCount.toLocaleString/> jobs
+- Show results
+- All filters
+- Clears the session filters; your job preferences stay
+- Clear filters
+- Cancel
+- Show <function:resultCount.toLocaleString/> jobs
+- Show results
+- Clears the session filters; your job preferences stay
+- Clear filters
+- Cancel
+- Show <function:resultCount.toLocaleString/> jobs
+- Show results
+- All filters
+- Date posted
+- Workplace
+- Requirements
+- Exclude keywords
+- Job type
+- Experience level
+- Years of experience
+- Role
+- Location
+- Company
+- Industry
+- Education
+- Include jobs with no posting date
+- Include jobs that don’t say
+- Show only jobs that say they sponsor visas
+- A small set — most postings don’t say either way.
+- Hide jobs requiring a security clearance
+- clearance, crypto, on-call
+- Hides jobs whose title or description mentions any of these. Separate with commas.
+- Include jobs that don’t say
+- Include jobs with no level stated
+- Maximum years of experience asked for
+- e.g. 5
+- Hides jobs asking for more experience than this.
+- Include jobs that don’t state a requirement
+- Include jobs with no location stated
+- Companies
+- Hide companies
+- Acme, Globex
+- Separate with commas. This is your company blocklist — it hides these companies everywhere, including matching.
+- Include jobs with no industry
+- Highest degree you hold
+- Hides jobs that require a higher degree. Most postings accept equivalent experience, so this is a soft cut.
+- Include jobs with no education requirement
+- Date posted
+- Workplace
+- Requirements
+- Exclude keywords
+- Job type
+- Experience level
+- Years of experience
+- Role
+- Location
+- Company
+- Industry
+- Education
+- Resets every filter except your roles
+- Clear filters
+- Cancel
+- Show results
+- All filters
+- Date posted
+- Workplace
+- Requirements
+- Exclude keywords
+- Job type
+- Experience level
+- Years of experience
+- Role
+- Location
+- Company
+- Industry
+- Education
+- Include jobs with no posting date
+- Include jobs that don’t say
+- Hide jobs that don’t sponsor visas
+- Only jobs that explicitly rule out sponsorship are hidden.
+- Hide jobs requiring a security clearance
+- clearance, crypto, on-call
+- Hides jobs whose title or description mentions any of these. Separate with commas.
+- Include jobs that don’t say
+- Include jobs with no level stated
+- Maximum years of experience asked for
+- e.g. 5
+- Hides jobs asking for more experience than this.
+- Include jobs that don’t state a requirement
+- Include jobs with no role type
+- Include jobs with no location stated
+- Companies
+- Hide companies
+- Acme, Globex
+- Separate with commas. Applies on top of your blocklist.
+- Include jobs with no industry
+- Highest degree you hold
+- Hides jobs that require a higher degree. Most postings accept equivalent experience, so this is a soft cut.
+- Include jobs with no education requirement
+- Date posted
+- Workplace
+- Requirements
+- Exclude keywords
+- Job type
+- Experience level
+- Years of experience
+- Role
+- Location
+- Company
+- Industry
+- Education
+- Include jobs with no posting date
+- Include jobs that don’t say
+- Show only jobs that say they sponsor visas
+- A small set — most postings don’t say either way.
+- Hide jobs requiring a security clearance
+- clearance, crypto, on-call
+- Hides jobs whose title or description mentions any of these. Separate with commas.
+- Include jobs that don’t say
+- Include jobs with no level stated
+- Maximum years of experience asked for
+- e.g. 5
+- Hides jobs asking for more experience than this.
+- Include jobs that don’t state a requirement
+- Include jobs with no location stated
+- Companies
+- Hide companies
+- Acme, Globex
+- Separate with commas. This is your company blocklist — it hides these companies everywhere, including matching.
+- Include jobs with no industry
+- Highest degree you hold
+- Hides jobs that require a higher degree. Most postings accept equivalent experience, so this is a soft cut.
+- Include jobs with no education requirement
+- Resets every filter except your roles
+- Clear filters
+- Cancel
+- Show results
+- All filters
+- Last 24 hours
+- Last week
+- Last month
+- Any time
+- Country
+- Posted
+- Minimum salary
+- e.g. 80000
+- Jobs that publish no salary are still shown.
+- Exclude
+- clearance, crypto, on-call
+- Jobs whose title or description mention these words are hidden.
+- Hides jobs whose title or description mentions any of these. Separate with commas.
+- Workplace
+- Role type
+- Level
+- Source
+- Clear all
+- Cancel
+- Apply filters
+- Filter jobs
+- Any education
+- High school
+- Associate’s
+- Bachelor’s
+- Master’s
+- Doctorate
+
+### components/dashboard/job-autopilot/search/JobGridCard.tsx
+- Remote
+- Hybrid
+- Unknown company
+- Save
+- Saved
+- Save
+- Saved
+- Pass
+- View
+- Apply
+- Pass
+- View
+- Apply
+- Remote
+- Hybrid
+- Unknown company
+- Save
+- Saved
+- Pass
+- View
+- Apply
+- Remote
+- Hybrid
+- Unknown company
+- Save
+- Saved
+- Save
+- Saved
+- Pass
+- View
+- Apply
+- Pass
+- View
+- Apply
+- Unknown company
+- Save
+- Saved
+- Pass
+- View
+- Apply
+- Pending
+- Started
+- Submitted
+- Application started
+- Dismiss
+- Remote
+- Hybrid
+- Unknown company
+- Save
+- Saved
+- Pass
+- View
+- Apply
+- …
+- Starting
+- Pending
+- Applied
+- View
+- Agent is applying on your behalf
+- Application started
+- Dismiss
+- Remote
+- Hybrid
+- Unknown company
+- Save
+- Saved
+- Pass
+- View
+- View
+- Apply
+- …
+- Starting
+- Pending
+- Applied
+- View
+- Apply
+- Apply
+- …
+- Starting
+- Pending
+- Applied
+- View
+- Agent is applying on your behalf
+- Application started
+- View application
+- Dismiss
+- Remote
+- Hybrid
+- Unknown company
+- Save
+- Saved
+- Pass
+- View
+- Apply
+- …
+- Starting
+- Pending
+- Applied
+- View
+- Apply
+- Agent is applying on your behalf
+- Application started
+- View application
+- Dismiss
+- View application
+- Dismiss
+- Remote
+- Hybrid
+- Not scored yet
+- new
+- Remote
+- Hybrid
+- Unknown company
+- Save
+- Saved
+- Pass
+- View
+- Apply
+
+### components/dashboard/job-autopilot/search/JobSearchBar.tsx
+- Search jobs
+- Search titles, companies, keywords…
+- Clear search
+- Search jobs
+- Search titles, companies, keywords…
+- Clear search
+- Sort matches
+- Best match
+- Newest
+- Salary
+- Filters
+- Search jobs
+- Search jobs
+- Search titles, companies, keywords…
+- Clear search
+- Sort matches
+- Best match
+- Newest
+- Salary
+- Filters
+- Search mode
+- Describe it
+- Keywords
+- Search jobs
+- Sort matches
+- Best match
+- Newest
+- Salary
+- Filters
+
+### components/dashboard/job-autopilot/search/pickers.tsx
+- Search roles
+- Keep at least one role — your matches are built around it
+- Role groups are still being prepared — try again soon.
+- Role groups are still being prepared — try again soon.
+- Search roles
+- country
+- No matching places with live jobs.
+- country
+- No matching places with live jobs.
+- Searching…
+- country
+- No matching places with live jobs.
+- Searching…
+- Search roles
+- Keep at least one role — your matches are built around it
+- Role groups are still being prepared — try again soon.
+- Role groups are still being prepared — try again soon.
+- Search roles
+- Search roles
+
+### components/dashboard/job-autopilot/ui/BandLabel.tsx
+- Excellent
+- Strong
+- Good
+- Stretch
+
+### components/dashboard/job-autopilot/ui/ChipFilter.tsx
+- Remove filter
+
+### components/dashboard/job-autopilot/ui/DesignGallery.tsx
+- Foundations · dev only
+- Status — one colour per meaning, used nowhere else
+- Match bands — never a bare percentage
+- Boundary and clamp cases (90/89 · 78/77 · 65/64 · 120 clamps to 100):
+- Bands are the primary label; the number is secondary. Bands prevent score inflation from reading as precision.
+- Type scale
+- Display 26 / 700 / −2.5%
+- Micro 11.5 / 400
+- Eyebrow 10.5 / 600 / +10% tracking / uppercase
+- 0123456789 · 84 / 150
+- Section 18 / 600 / −1.5%
+- Card title 15 / 600
+- Body 14 / 400 / 1.45 line-height
+- Secondary 12.5 / 400
+- Eyebrow ink (ink-400) fails 4.5:1 on tinted surfaces — eyebrows only, never body copy.
+- Radius & elevation
+- Controls
+- Segmented — minimum match quality
+- Minimum match quality
+- Toggle — consequence is a required prop
+- Review before submit
+- Fill each application, then hold it for you to check and send. Nothing goes out until you do, so they’ll pile up if you don’t come back.
+- Compact rows
+- Chips
+- Remote · US
+- Seniority
+- Salary
+- Exclude companies
+- Meters — width animates 400ms, digits are tabular
+- Shared daily budget
+- All lanes draw from this one budget, best matches first.
+- Nearly spent
+- Open sheet
+- Design system — Job Autopilot
+- Empty state
+- Nothing is running yet
+- Set one lane and we’ll show you the exact jobs it matches — before you spend a minute searching.
+- Set up my first lane
+- Skeletons — every block’s loading state matches its final layout
+- Rules that keep this legible under load
+- Violet is for autopilot and primary action only. Never for status.
+- Never a bare centred spinner — skeletons match final layout.
+- Status colour is semantic and exclusive — green only ever means submitted.
+- Every destructive or irreversible control gets a stated consequence next to it.
+- No bare percentages in the UI — always band + number.
+- Motion under 200ms; no autopilot “thinking” animations that imply more work than happened.
+- The sheet is the browse-compare surface: job detail from the matches grid, lane config from the control room. Focus is trapped, Escape closes, the page behind cannot scroll.
+- Staff Engineer, Payments
+- Figma · San Francisco · Workday
+- Empty state inside a sheet
+- Named variant, pack order: icon, title, body, actions.
+- Sheet title
+- 220ms entrance; reduced motion drops the slide and keeps the fade.
+- Close
+- Tokens and primitives for the autopilot surfaces. Compare against the design pack’s 09-design-system mockup — if this page matches, the foundations landed.
+- Brand & neutrals
+
+### components/dashboard/job-autopilot/ui/NewBadge.tsx
+- New
+
+### components/dashboard/job-autopilot/ui/NoMatchBadge.tsx
+- Not a match
+
+### components/dashboard/job-autopilot/ui/ProfileSetupBanner.tsx
+- Find the roles made for you.
+- Add your profile and this list narrows to your fit.
+
+### components/dashboard/job-autopilot/ui/ProfileUnlockActions.tsx
+- Upload resume
+- Fill in manually
+
+### components/dashboard/job-autopilot/ui/Sheet.tsx
+- Close
+- Close
+- Close
+
+### components/dashboard/job-autopilot/ui/Skeleton.tsx
+- Loading
+- Loading
+- Loading
+
+### components/dashboard/job-autopilot/ui/StatusPill.tsx
+- Submitted
+- Needs you
+- Couldn’t submit
+- Skipped
+- In conversation
+- Autopilot
+- Gone quiet

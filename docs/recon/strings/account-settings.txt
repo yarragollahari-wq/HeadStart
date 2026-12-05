@@ -1,0 +1,29 @@
+
+### components/dashboard/account-settings/AccountSettingsPage.tsx
+- General
+- Subscription
+- Others
+- General
+- Subscription
+- Others
+- Delete Account
+- DealFuel Admin
+- Preferences
+- Preferences
+- General
+- Subscription
+- MCP Server
+- Others
+- Delete Account
+- DealFuel Admin
+- Twinny emails
+- Preferences
+- <element:ArrowLongLeftIcon></element:ArrowLongLeftIcon> Logout
+- Settings sections
+- MCP Server
+- Twinny emails
+- <element:ArrowLongLeftIcon></element:ArrowLongLeftIcon> Logout
+- Settings sections
+- <element:ArrowLongLeftIcon></element:ArrowLongLeftIcon> Logout
+- Settings sections
+- Referrals

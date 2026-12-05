@@ -1,0 +1,490 @@
+
+### components/dashboard/jobs/details/ChecklistComponent.tsx
+- Check List
+
+### components/dashboard/jobs/details/Contacts.tsx
+- Contacts (<expression/>)
+- LinkedIn Profile
+- Attach new contact
+- Contacts (<expression/>)
+- No contact attached yet
+- Attach your contact for better communcation
+- <element:svg><element:path></element:path></element:svg> Attach first contact
+- Contacts (<expression/>)
+- Fetching your contacts...
+
+### components/dashboard/jobs/details/Emails.tsx
+- Email Templates
+- Preview
+- Email Templates
+- No emails found
+- we didn't find any emails for you.
+- Email Templates
+- Fetching email templates...
+
+### components/dashboard/jobs/details/ExternalDocumentsModel.tsx
+- External Documents
+- Link Documents
+- Linked Documents
+- Documents
+- External Document
+- Cover Letter
+- Resume
+-  • Uploaded on <function:formatDate/>
+- View
+- Edit
+- Delete
+- Upload External Document
+- Drag and drop or click to browse
+- <element:Plus></element:Plus> Choose File
+- 1 selected
+- <element:Plus></element:Plus> Create New Cover Letter
+- {selectedExternalIds.length} selected
+- External Document
+- 1 selected
+- <element:Plus></element:Plus> Create New Resume
+- Fetching document...
+- Selected: <expression/> Resume,  <expression/> Cover Letter,  {selectedExternalIds.length} External Documents
+- Cancel
+- Link Documents
+- Uploading document...
+- External Documents ({externalDocuments.length})
+- Resumes (<expression/>)
+- Cover Letters ({coverLetters.length})
+
+### components/dashboard/jobs/details/Interviews.tsx
+- Interviews (<expression/>)
+- <element:RiAddFill></element:RiAddFill> Add New Interview
+- No interviews found
+- Date
+- Interview Format
+- Interview Type
+- Notes
+- Interviews (<expression/>)
+- No interviews found
+- we didn't find any interviews for you.
+- <element:svg><element:path></element:path></element:svg> Add interview
+- Interviews (<expression/>)
+- Fetching your interviews...
+
+### components/dashboard/jobs/details/InterviewsPopScreenFirst.tsx
+- Add interview
+- Edit interview
+- Interview Details
+- Questions
+- Interviewers
+- Cancel
+- Save
+- Update
+- Next
+- Previous
+- Saving interview...
+- <element:RiAddFill></element:RiAddFill> Add Question
+- Interview Date
+- Interview Format
+- Interview Type
+- Notes
+- Enter interview notes here...
+
+### components/dashboard/jobs/details/InterviewsPopScreenSecond.tsx
+- Are you sure want to delete the interview?
+- Yes
+- Deleting interview...
+
+### components/dashboard/jobs/details/Interviwers.tsx
+- Email not added yet
+- Phone not added yet
+- <element:MdArrowBack></element:MdArrowBack> Back
+- Search contacts
+- Searching contacts...
+- Search results for <element:span>{searchQuery}</element:span>
+- <element:RiAddFill></element:RiAddFill> Add Interviewer
+
+### components/dashboard/jobs/details/JobDetails.tsx
+- <element:Sparkles></element:Sparkles> Build Resume
+- Edit
+- Job Title
+- Application status
+- Resume
+- Add
+- View Resume
+- Cover Letter
+- Add
+- View Cover Letter
+- Application Deadline
+- Salary Offering
+- Original job post URL
+- Notes
+- Job Description
+- Employment Type
+- Company
+- Location
+
+### components/dashboard/jobs/details/LinkedDocuments.tsx
+- Linked Documents
+- Documents
+- External Document
+- Cover Letter
+- Resume
+-  • Uploaded on <function:formatDate/>
+- View
+- Edit
+- Delete
+- View and manage documents linked to this job application.
+- <element:svg><element:path></element:path></element:svg> Link Documents
+- Fetching documents...
+- Uploading document...
+- <element:svg><element:path></element:path></element:svg> Link Documents
+- External Documents ({externalDocuments.length})
+- Resumes (<expression/>)
+- Cover Letters ({coverLetters.length})
+
+### components/dashboard/jobs/details/NotesComponent.tsx
+- Loading notes...
+- Edit note
+- Delete note
+- Created on <function:formatDate/>
+- Save
+- Cancel
+- No notes yet
+- Add your first note above to keep track of important information about this job.
+- Notes (<expression/>)
+- Add Notes
+- Add
+- Add a new note...
+- Add Note
+- Add
+
+### components/dashboard/jobs/details/QuestionAnswerBlock.tsx
+- Question {questionNumber}
+- Done
+- Enter question here...
+- Enter answer here...
+
+### components/dashboard/jobs/display/DashboardJobTrackers.tsx
+- Select a resume
+- Updating...
+- <element:svg><element:path></element:path></element:svg> Create New Resume
+- Select a resume
+- Updating...
+- <element:svg><element:path></element:path></element:svg> Create New Resume
+- Select a cover letter
+- Updating...
+- <element:svg><element:path></element:path></element:svg> Create New Cover Letter
+- Select a cover letter
+- Updating...
+- <element:svg><element:path></element:path></element:svg> Create New Cover Letter
+- Job Tracker
+- LinkedIn Profile
+- Add new job
+- Search by job title, company name, or location
+- Filters
+- Columns
+- List
+- Fetching your jobs...
+- Gone quiet
+- Applied jobs with no movement in 14 days. A nudge email usually helps.
+- Job title
+- Cover Letter
+- Excitement Level
+- Actions
+- Company
+- Saved date
+- Status
+- Resume
+- Add
+- Loading cover letters...
+- Add
+- Loading resumes...
+- <element:svg><element:path></element:path></element:svg> Add first job
+- No jobs added yet
+- Track your job applications and manage follow-ups.
+- Fetching your jobs...
+- Add new job
+- Search by job title, company name, or location
+- Filters
+- Columns
+- List
+- Search by job title, company name, or location
+- Filters
+- Columns
+- List
+- Fetching your jobs...
+- Gone quiet
+- Fetching your jobs...
+- Applied jobs with no movement in 14 days. A nudge email usually helps.
+- Job title
+- Cover Letter
+- Excitement Level
+- Actions
+- Company
+- Saved date
+- Status
+- Resume
+- Add
+- Loading cover letters...
+- Add
+- Loading resumes...
+- <element:svg><element:path></element:path></element:svg> Add first job
+- No jobs added yet
+- Track your job applications and manage follow-ups.
+- Fetching your jobs...
+- Gone quiet
+- Applied jobs with no movement in 14 days. A nudge email usually helps.
+- Job title
+- Cover Letter
+- Excitement Level
+- Actions
+- Company
+- Saved date
+- Status
+- Resume
+- Add
+- Loading cover letters...
+- Add
+- Loading resumes...
+- <element:svg><element:path></element:path></element:svg> Add first job
+- No jobs added yet
+- Track your job applications and manage follow-ups.
+- Fetching your jobs...
+- Select a resume
+- Updating...
+- <element:svg><element:path></element:path></element:svg> Create New Resume
+- Select a cover letter
+- Updating...
+- <element:svg><element:path></element:path></element:svg> Create New Cover Letter
+- Job Tracker
+- LinkedIn Profile
+- Add new job
+- Search by job title, company name, or location
+- Filters
+- Columns
+- List
+- Fetching your jobs...
+- Gone quiet
+- Applied jobs with no movement in 14 days. A nudge email usually helps.
+- Job title
+- Cover Letter
+- Excitement Level
+- Actions
+- Company
+- Saved date
+- Status
+- Resume
+- Add
+- Loading cover letters...
+- Add
+- Loading resumes...
+- <element:svg><element:path></element:path></element:svg> Add first job
+- No jobs added yet
+- Track your job applications and manage follow-ups.
+- Fetching your jobs...
+
+### components/dashboard/jobs/display/FunnelBand.tsx
+- Saved
+- Applied
+- Interviewing
+- Offers
+- Pipeline
+-  → 
+- interviewing
+-  → 
+- offers
+- saved
+-  → 
+- applied
+
+### components/dashboard/jobs/display/JobDeleteModel.jsx
+- Are you sure want to delete the job?
+- Yes
+- Deleting job...
+
+### components/dashboard/jobs/display/JobTrackerFilterPop.jsx
+- Apply Filters
+- Saved Date Rage
+- Location
+- Enter location
+- Reset
+- Cancel
+- Apply Filters
+
+### components/dashboard/jobs/flow-pop-screens/AddJobStepper.tsx
+- Job Details
+- Additional Details
+
+### components/dashboard/jobs/flow-pop-screens/JobTrackerCombinedModal.tsx
+- Add a new job
+- Edit Job details
+- Save
+- Update
+- Job Details
+- Job Title*
+- e.g. Software Engineer
+- Company*
+- e.g. Google
+- Location*
+- e.g. New York, NY
+- Application Status*
+- Choose Application Status
+- Job Description (Optional)
+- Enter job description here...
+- Linked Documents
+- No documents linked
+- ✓ Resume linked
+- ✓ Cover Letter linked
+- ✓ {linkedDocuments.externalDocumentIds.length} External Document(s) linked
+- <element:Link></element:Link> Link Documents
+- Additional Details (Optional)
+- Employment Type
+- e.g. Full-time
+- Application Deadline
+- Select a date
+- Excitement Level
+- Salary Range
+- Min ($100000)
+- Max ($150000)
+- Original Job Post URL
+- https://example.com/job-posting
+- Notes
+- Add any additional notes or comments here...
+
+### components/dashboard/jobs/flow-pop-screens/JobTrackerPopScreenFirst.tsx
+- Add a new job
+- Edit Job details
+- Job Title*
+- e.g. Software Engineer
+- Company*
+- e.g. Google
+- Next
+- Location*
+- e.g. New York, NY
+- Application Status*
+- Choose Application Status
+- Job Description (Optional)
+- Enter job description here...
+- Linked Documents
+- No documents linked
+- ✓ Resume linked
+- ✓ Cover Letter linked
+- ✓ {linkedDocuments.externalDocumentIds.length} External Document(s) linked
+- <element:Link></element:Link> Link Documents
+
+### components/dashboard/jobs/flow-pop-screens/JobTrackerPopScreenSecond.tsx
+- Add a new job
+- Edit Job details
+- Employment Type
+- e.g. Full-time
+- Application Deadline
+- Select a date
+- Back
+- Save
+- Update
+- Excitement Level
+- Minimum Salary
+- $$100000
+- Maximum Salary
+- $$150000
+- Original Job Post URL
+- https://example.com/job-posting
+- Notes
+- Add any additional notes or comments here...
+
+### components/dashboard/jobs/kanban/ErrorBoundary.tsx
+- Something went wrong
+- An error occurred while rendering the Kanban board. This might be due to invalid data or a temporary issue.
+- <element:RefreshCw></element:RefreshCw> Try Again
+- Error Details (Development)
+
+### components/dashboard/jobs/kanban/JobCard.tsx
+- /5 excitement
+- Saved {formattedDate}
+- Due <function:Date.toLocaleDateString/>
+
+### components/dashboard/jobs/kanban/JobDetailsModal.tsx
+- Saved
+- Applied
+- Interviewing
+- Negotiating
+- Offer Accepted
+- Overview
+- Checklist
+- Notes
+- Contacts
+- Interviews
+- Email Templates
+- Linked Documents
+- Location Not Specified
+-  Salary: 
+- Build Resume
+- Build Cover Letter
+- View Job Link
+- Link
+- More actions
+- Edit
+- Delete
+- Job Description
+- This job does not have any description
+- You can edit this job to add a description to it. You can also import jobs using our chrome extension from various job portals. Once you add a description you will also be able to see skill related information.
+- <element:svg><element:path></element:path></element:svg> Add Description
+- Loading...
+- Timeline
+- Job Details
+- Timeline
+- Saved
+- Applied
+- Interviewing
+- Negotiating
+- Offer Accepted
+- Overview
+- Checklist
+- Notes
+- Contacts
+- Interviews
+- Email Templates
+- Linked Documents
+- Location Not Specified
+-  Salary: 
+- Build Resume
+- Build Cover Letter
+- View Job Link
+- Link
+- More actions
+- Edit
+- Delete
+- Job Description
+- This job does not have any description
+- You can edit this job to add a description to it. You can also import jobs using our chrome extension from various job portals. Once you add a description you will also be able to see skill related information.
+- <element:svg><element:path></element:path></element:svg> Add Description
+- Loading...
+- Timeline
+- Job Details
+- Timeline
+
+### components/dashboard/jobs/kanban/Kanban.tsx
+- Fetching your jobs...
+- ⚠️
+- Error:
+- ✕
+- Retry
+
+### components/dashboard/jobs/kanban/KanbanBoard.tsx
+- Job tracking Kanban board
+- Kanban columns
+- 📋
+- No columns visible
+- Configure visible columns to see your jobs
+
+### components/dashboard/jobs/kanban/KanbanColumn.tsx
+- No jobs yet
+
+### components/dashboard/jobs/kanban/VisibleColumnsDropdown.tsx
+- <element:React.Fragment>Manage Statuses</element:React.Fragment> ({visibleCount})<element:ChevronDown></element:ChevronDown>
+- Manage Statuses
+- Create new status
+- Close
+- Create Status
+- Name
+- Enter status name
+- Choose color
+- Create Status
+- Cancel
